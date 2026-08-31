@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maths 5ème — Cours complet + Exercices</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+  :root{--b:#1a56db;--bl:#e8effc;--g:#047857;--gl:#ecfdf5;--o:#c2410c;--ol:#fff7ed;--r:#b91c1c;--rl:#fef2f2;--p:#7c3aed;--pl:#f5f3ff;--t:#0f766e;--tl:#f0fdfa;--g50:#f9fafb;--g200:#e5e7eb;--g600:#4b5563;--g800:#1f2937;}
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{font-family:'Inter',sans-serif;color:var(--g800);line-height:1.8;background:#fff;max-width:920px;margin:0 auto;padding:40px 30px 80px;}
+  h1{font-size:2rem;text-align:center;color:var(--b);margin-bottom:6px;}
+  .sub{text-align:center;color:var(--g600);margin-bottom:40px;}
+  h2{font-size:1.45rem;color:var(--b);border-bottom:3px solid var(--b);padding-bottom:6px;margin:50px 0 20px;}
+  h3{font-size:1.15rem;color:var(--g800);margin:26px 0 10px;padding-left:12px;border-left:4px solid var(--b);}
+  p{margin-bottom:12px;}
+  .f{background:var(--bl);border:1px solid #bfdbfe;border-radius:8px;padding:14px 20px;margin:16px 0;text-align:center;font-weight:500;}
+  .d{background:var(--gl);border-left:4px solid var(--g);border-radius:0 8px 8px 0;padding:14px 20px;margin:16px 0;} .d strong{color:var(--g);}
+  .w{background:var(--ol);border-left:4px solid var(--o);border-radius:0 8px 8px 0;padding:14px 20px;margin:16px 0;} .w strong{color:var(--o);}
+  .dm{background:var(--tl);border-left:4px solid var(--t);border-radius:0 8px 8px 0;padding:14px 20px;margin:16px 0;} .dm strong{color:var(--t);}
+  .ex{background:var(--pl);border-left:4px solid var(--p);border-radius:0 8px 8px 0;padding:14px 20px;margin:16px 0;}
+  .E{background:var(--g50);border:1px solid var(--g200);border-radius:10px;padding:20px 24px;margin:20px 0;} .E h4{color:var(--r);margin-top:0;}
+  .C{background:var(--rl);border-radius:8px;padding:14px 20px;margin-top:12px;} .C strong{color:var(--r);}
+  table{width:100%;border-collapse:collapse;margin:16px 0;font-size:.95rem;}
+  th,td{border:1px solid var(--g200);padding:10px 14px;text-align:center;}
+  th{background:var(--bl);font-weight:600;color:var(--b);}
+  .part{background:var(--b);color:#fff;text-align:center;padding:20px;border-radius:10px;margin:60px 0 30px;font-size:1.35rem;font-weight:700;}
+  @media print{.part{break-before:page;}.E{break-inside:avoid;}}
+</style>
+</head>
+<body>
+<h1>Mathématiques — 5ème</h1>
+<p class="sub">Cours complet avec démonstrations + Exercices corrigés</p>
+
+<div class="part">PARTIE 1 — NOMBRES & CALCULS</div>
+
+<h2 id="c1">Chapitre 1 — Nombres relatifs</h2>
+
+<h3>1.1 Définition</h3>
+<div class="d"><strong>Nombre relatif :</strong> Nombre muni d'un signe (+ ou −). +5 et −3 sont des relatifs. L'ensemble des relatifs est ℤ = {…, −3, −2, −1, 0, 1, 2, 3, …}.</div>
+<div class="d"><strong>Valeur absolue :</strong> Distance à zéro. |+7| = 7, |−7| = 7. Deux nombres opposés ont la même valeur absolue.</div>
+
+<h3>1.2 Addition de relatifs</h3>
+<div class="f">Même signe : on additionne les valeurs absolues, on garde le signe.<br>(+3) + (+5) = +8 &nbsp;|&nbsp; (−4) + (−6) = −10</div>
+<div class="f">Signes contraires : on soustrait la plus petite valeur absolue de la plus grande, on garde le signe de la plus grande.<br>(+7) + (−3) = +4 &nbsp;|&nbsp; (−8) + (+5) = −3</div>
+
+<h3>1.3 Soustraction de relatifs</h3>
+<div class="f">Soustraire un nombre = additionner son opposé<br>a − b = a + (−b)</div>
+<div class="ex"><strong>Exemples :</strong> (+5) − (+8) = (+5) + (−8) = −3. (−3) − (−7) = (−3) + (+7) = +4. (−2) − (+5) = (−2) + (−5) = −7.</div>
+
+<div class="dm"><strong>Justification :</strong> Si a − b = c, alors c + b = a. Par exemple, 5 − 8 = −3 car (−3) + 8 = 5. C'est la même chose que 5 + (−8) = −3. ∎</div>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 :</strong> Calculer (+4) + (−9).</p>
+  <div class="C"><strong>Rép :</strong> 9−4 = 5, signe du plus grand (−) → <strong>−5</strong>.</div>
+  <p><strong>Ex 2 :</strong> Calculer (−6) − (−11).</p>
+  <div class="C"><strong>Rép :</strong> (−6) + (+11) = <strong>+5</strong>.</div>
+  <p><strong>Ex 3 :</strong> Calculer A = (+3) − (+7) + (−2) − (−8).</p>
+  <div class="C"><strong>Rép :</strong> 3 − 7 − 2 + 8 = (3+8) − (7+2) = 11 − 9 = <strong>+2</strong>.</div>
+  <p><strong>Ex 4 ⭐ :</strong> La température est de −5 °C le matin. Elle augmente de 12 °C dans la journée puis baisse de 8 °C la nuit. Température finale ?</p>
+  <div class="C"><strong>Rép :</strong> −5 + 12 − 8 = <strong>−1 °C</strong>.</div>
+  <p><strong>Ex 5 ⭐ :</strong> Ranger dans l'ordre croissant : −7, +3, −1, 0, +5, −5.</p>
+  <div class="C"><strong>Rép :</strong> <strong>−7 < −5 < −1 < 0 < +3 < +5</strong>.</div>
+  <p><strong>Ex 6 ⭐⭐ :</strong> Trouver x tel que x + (−4) = −9.</p>
+  <div class="C"><strong>Rép :</strong> x = −9 − (−4) = −9 + 4 = <strong>−5</strong>.</div>
+  <p><strong>Ex 7 :</strong> Distance entre −3 et +5 sur la droite graduée.</p>
+  <div class="C"><strong>Rép :</strong> |5 − (−3)| = |8| = <strong>8</strong>.</div>
+  <p><strong>Ex 8 ⭐ :</strong> Un sous-marin est à −120 m. Il remonte de 45 m puis replonge de 30 m. Profondeur ?</p>
+  <div class="C"><strong>Rép :</strong> −120 + 45 − 30 = <strong>−105 m</strong>.</div>
+  <p><strong>Ex 9 ⭐ :</strong> Calculer |−7| + |+3| − |−2|.</p>
+  <div class="C"><strong>Rép :</strong> 7 + 3 − 2 = <strong>8</strong>.</div>
+  <p><strong>Ex 10 ⭐⭐ :</strong> Trouver deux nombres relatifs dont la somme est −3 et la différence est 11.</p>
+  <div class="C"><strong>Rép :</strong> a+b = −3 et a−b = 11. En additionnant : 2a = 8 → a = 4. b = −7. Vérif : 4+(−7) = −3 ✓.</div>
+</div>
+
+<h2 id="c2">Chapitre 2 — Opérations sur les fractions</h2>
+
+<h3>2.1 Addition et soustraction</h3>
+<div class="f">Même dénominateur : a/n + b/n = (a + b)/n<br>
+Dénominateurs différents : réduire au même dénominateur d'abord</div>
+
+<div class="ex"><strong>Exemples détaillés :</strong><br>
+2/7 + 3/7 = 5/7 &nbsp;(même dén → on additionne les numérateurs)<br>
+1/3 + 1/4 : PPCM(3,4) = 12. 1/3 = 4/12, 1/4 = 3/12. Somme = 7/12.<br>
+5/6 − 2/9 : PPCM(6,9) = 18. 5/6 = 15/18, 2/9 = 4/18. Différence = 11/18.</div>
+
+<div class="dm"><strong>Pourquoi on ne peut pas additionner directement :</strong> 1/3 + 1/4 ≠ 2/7 ! Contre-exemple : 1/3 ≈ 0,333 et 1/4 = 0,25, donc la somme ≈ 0,583. Or 2/7 ≈ 0,286, ce qui est faux. La bonne réponse est 7/12 ≈ 0,583. ∎</div>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 :</strong> 3/5 + 1/5.</p><div class="C"><strong>Rép :</strong> <strong>4/5</strong>.</div>
+  <p><strong>Ex 2 :</strong> 2/3 + 3/4.</p><div class="C"><strong>Rép :</strong> 8/12 + 9/12 = <strong>17/12</strong>.</div>
+  <p><strong>Ex 3 :</strong> 7/8 − 1/6.</p><div class="C"><strong>Rép :</strong> 21/24 − 4/24 = <strong>17/24</strong>.</div>
+  <p><strong>Ex 4 ⭐ :</strong> 1/2 + 1/3 + 1/6.</p><div class="C"><strong>Rép :</strong> 3/6 + 2/6 + 1/6 = 6/6 = <strong>1</strong>.</div>
+  <p><strong>Ex 5 ⭐ :</strong> 5/4 − 3/4 + 1/2.</p><div class="C"><strong>Rép :</strong> 2/4 + 1/2 = 1/2 + 1/2 = <strong>1</strong>.</div>
+  <p><strong>Ex 6 ⭐⭐ :</strong> Résoudre x + 2/3 = 5/6.</p><div class="C"><strong>Rép :</strong> x = 5/6 − 2/3 = 5/6 − 4/6 = <strong>1/6</strong>.</div>
+  <p><strong>Ex 7 :</strong> 5/6 − 1/4.</p><div class="C"><strong>Rép :</strong> 10/12 − 3/12 = <strong>7/12</strong>.</div>
+  <p><strong>Ex 8 :</strong> 1 − 3/7.</p><div class="C"><strong>Rép :</strong> 7/7 − 3/7 = <strong>4/7</strong>.</div>
+  <p><strong>Ex 9 ⭐ :</strong> 2/3 + 1/4 − 1/6.</p><div class="C"><strong>Rép :</strong> 8/12 + 3/12 − 2/12 = <strong>9/12 = 3/4</strong>.</div>
+  <p><strong>Ex 10 ⭐⭐ :</strong> Résoudre 1/2 + x = 7/10.</p><div class="C"><strong>Rép :</strong> x = 7/10 − 5/10 = <strong>2/10 = 1/5</strong>.</div>
+</div>
+
+<h2 id="c3">Chapitre 3 — Proportionnalité</h2>
+
+<h3>3.1 Reconnaître</h3>
+<div class="d"><strong>Proportionnel :</strong> Le rapport y/x est constant pour toutes les paires. Ce rapport constant s'appelle le <strong>coefficient de proportionnalité</strong>.</div>
+
+<h3>3.2 Produit en croix</h3>
+<div class="f">a/b = c/d ⟺ a × d = b × c</div>
+
+<div class="dm"><strong>Démonstration du produit en croix :</strong><br>
+a/b = c/d. On multiplie les deux côtés par b×d :<br>
+(a/b) × b × d = (c/d) × b × d → a × d = c × b. ∎</div>
+
+<h3>3.3 Pourcentages</h3>
+<div class="f">t % de N = (t/100) × N &nbsp;&nbsp;|&nbsp;&nbsp; Fraction → pourcentage : multiplier par 100</div>
+
+<h3>3.4 Échelle</h3>
+<div class="f">Échelle = distance sur le plan / distance réelle</div>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 :</strong> 8 cahiers coûtent 12 €. Combien coûtent 5 cahiers ?</p>
+  <div class="C"><strong>Rép :</strong> Prix unitaire = 12/8 = 1,50 €. 5 × 1,50 = <strong>7,50 €</strong>.</div>
+  <p><strong>Ex 2 :</strong> 25 % de 80.</p><div class="C"><strong>Rép :</strong> 80 × 25/100 = <strong>20</strong>.</div>
+  <p><strong>Ex 3 :</strong> Quelle fraction représente 35 % ?</p><div class="C"><strong>Rép :</strong> 35/100 = <strong>7/20</strong>.</div>
+  <p><strong>Ex 4 ⭐ :</strong> Sur une carte au 1/50 000, deux villes sont distantes de 6 cm. Distance réelle ?</p>
+  <div class="C"><strong>Rép :</strong> 6 × 50 000 = 300 000 cm = 3 000 m = <strong>3 km</strong>.</div>
+  <p><strong>Ex 5 ⭐ :</strong> Dans une classe de 28 élèves, 21 ont la moyenne. Quel pourcentage ?</p>
+  <div class="C"><strong>Rép :</strong> 21/28 × 100 = <strong>75 %</strong>.</div>
+  <p><strong>Ex 6 ⭐⭐ :</strong> Un article passe de 40 € à 50 €. Pourcentage d'augmentation ?</p>
+  <div class="C"><strong>Rép :</strong> 10/40 × 100 = <strong>25 %</strong>.</div>
+  <p><strong>Ex 7 :</strong> 40 % de 250.</p><div class="C"><strong>Rép :</strong> 250 × 0,4 = <strong>100</strong>.</div>
+  <p><strong>Ex 8 ⭐ :</strong> Un terrain mesure 80 m en réalité. Sur un plan au 1/200, quelle longueur ?</p>
+  <div class="C"><strong>Rép :</strong> 80 m = 8000 cm. 8000/200 = <strong>40 cm</strong>.</div>
+  <p><strong>Ex 9 ⭐⭐ :</strong> 15 ouvriers construisent un mur en 12 jours. Combien de jours avec 20 ouvriers ?</p>
+  <div class="C"><strong>Rép :</strong> Proportionnalité inverse. 15×12 = 180 journées-ouvrier. 180/20 = <strong>9 jours</strong>.</div>
+</div>
+
+<div class="part">PARTIE 2 — GÉOMÉTRIE</div>
+
+<h2 id="c4">Chapitre 4 — Angles</h2>
+
+<h3>4.1 Angles complémentaires et supplémentaires</h3>
+<div class="f">Complémentaires : α + β = 90° &nbsp;|&nbsp; Supplémentaires : α + β = 180°</div>
+
+<h3>4.2 Angles et parallèles</h3>
+<div class="d"><strong>Angles alternes-internes :</strong> Si deux droites sont <strong>parallèles</strong> et coupées par une sécante, les angles alternes-internes sont <strong>égaux</strong>.</div>
+<div class="d"><strong>Angles correspondants :</strong> Même position par rapport à la sécante et aux parallèles → <strong>égaux</strong>.</div>
+
+<div class="dm"><strong>Réciproque :</strong> Si deux angles alternes-internes formés par une sécante coupant deux droites sont égaux, alors les deux droites sont parallèles. ∎</div>
+
+<h3>4.3 Somme des angles d'un triangle</h3>
+<div class="f">Dans tout triangle : α + β + γ = 180°</div>
+
+<div class="dm"><strong>Démonstration :</strong> Soit ABC un triangle. On trace la parallèle à (BC) passant par A. Par les angles alternes-internes : l'angle entre cette parallèle et [AB] = angle B, et l'angle entre cette parallèle et [AC] = angle C. L'angle A et ces deux copies forment un angle plat = 180°. Donc A + B + C = 180°. ∎</div>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 :</strong> Un angle mesure 37°. Son complémentaire ? Son supplémentaire ?</p>
+  <div class="C"><strong>Rép :</strong> Complémentaire : 90−37 = <strong>53°</strong>. Supplémentaire : 180−37 = <strong>143°</strong>.</div>
+  <p><strong>Ex 2 :</strong> Triangle avec deux angles de 55° et 70°. Le troisième ?</p>
+  <div class="C"><strong>Rép :</strong> 180 − 55 − 70 = <strong>55°</strong>. Triangle isocèle (deux angles égaux).</div>
+  <p><strong>Ex 3 ⭐ :</strong> Dans un triangle rectangle, un angle aigu mesure 32°. L'autre ?</p>
+  <div class="C"><strong>Rép :</strong> 180 − 90 − 32 = <strong>58°</strong>. Les deux angles aigus sont complémentaires.</div>
+  <p><strong>Ex 4 ⭐ :</strong> Deux droites parallèles sont coupées par une sécante. Un angle mesure 115°. Trouver tous les autres angles.</p>
+  <div class="C"><strong>Rép :</strong> Angles : 115° (alternes-internes et correspondants) et 180−115 = 65° (supplémentaires). Il y a 4 angles de <strong>115°</strong> et 4 angles de <strong>65°</strong>.</div>
+  <p><strong>Ex 5 ⭐⭐ :</strong> Montrer que la somme des angles d'un quadrilatère = 360°.</p>
+  <div class="C"><strong>Rép :</strong> Diagonale → deux triangles. 2 × 180° = <strong>360°</strong>. ∎</div>
+  <p><strong>Ex 6 :</strong> Un triangle a des angles de 40° et 40°. Nature ?</p>
+  <div class="C"><strong>Rép :</strong> 3ᵉ angle = 100°. Triangle <strong>isocèle obtus</strong>.</div>
+  <p><strong>Ex 7 ⭐ :</strong> Un hexagone régulier. Somme de ses angles ? Chaque angle ?</p>
+  <div class="C"><strong>Rép :</strong> Somme = (6−2)×180° = 720°. Chaque angle = 720/6 = <strong>120°</strong>.</div>
+  <p><strong>Ex 8 ⭐⭐ :</strong> ABC triangle, angle A = 50°. La bissectrice de A coupe [BC] en D. Angle ABD = 70°. Angle ADB ?</p>
+  <div class="C"><strong>Rép :</strong> Bissectrice → angle BAD = 25°. Dans ABD : 25° + 70° + ADB = 180° → ADB = <strong>85°</strong>.</div>
+</div>
+
+<h2 id="c5">Chapitre 5 — Symétrie centrale</h2>
+
+<h3>5.1 Définition</h3>
+<div class="d"><strong>Symétrique de M par rapport à O :</strong> Le point M' tel que O est le <strong>milieu</strong> de [MM'].</div>
+
+<h3>5.2 Propriétés</h3>
+<div class="f">La symétrie centrale conserve : les longueurs, les angles, le parallélisme, les aires.</div>
+
+<div class="d"><strong>Centre de symétrie d'une figure :</strong> Le parallélogramme a un centre de symétrie (l'intersection des diagonales). Le cercle aussi (son centre).</div>
+
+<div class="dm"><strong>Démonstration que le parallélogramme a un centre de symétrie :</strong><br>
+Soit ABCD un parallélogramme et O l'intersection des diagonales. Les diagonales se coupent en leur milieu (propriété du parallélogramme). Donc O est le milieu de [AC] et de [BD]. Le symétrique de A par rapport à O est C, celui de B est D, et inversement. Donc la symétrie de centre O envoie ABCD sur CDAB = ABCD. ∎</div>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 :</strong> A(2, 3) et O(0, 0). Symétrique de A par rapport à O ?</p>
+  <div class="C"><strong>Rép :</strong> A' = (−2, −3). (O milieu de [AA'] : (2+(−2))/2 = 0, (3+(−3))/2 = 0 ✓)</div>
+  <p><strong>Ex 2 ⭐ :</strong> Le rectangle a-t-il un centre de symétrie ?</p>
+  <div class="C"><strong>Rép :</strong> <strong>Oui</strong>, c'est un parallélogramme particulier. Son centre de symétrie est l'intersection des diagonales.</div>
+  <p><strong>Ex 3 ⭐ :</strong> Symétrique de B(5, 1) par rapport à O(3, 4).</p>
+  <div class="C"><strong>Rép :</strong> B' = (2×3−5, 2×4−1) = <strong>(1, 7)</strong>.</div>
+</div>
+
+<h2 id="c6">Chapitre 6 — Triangles et quadrilatères</h2>
+
+<h3>6.1 Triangles particuliers</h3>
+<div class="d"><strong>Isocèle :</strong> Deux côtés égaux. <strong>Équilatéral :</strong> Trois côtés égaux (tous les angles = 60°). <strong>Rectangle :</strong> Un angle droit.</div>
+
+<h3>6.2 Inégalité triangulaire</h3>
+<div class="f">Dans tout triangle : chaque côté < somme des deux autres.<br>a + b > c &nbsp;et&nbsp; a + c > b &nbsp;et&nbsp; b + c > a</div>
+
+<div class="dm"><strong>Application :</strong> Peut-on construire un triangle de côtés 3, 5 et 9 ? 3 + 5 = 8 < 9 : <strong>non</strong>, l'inégalité triangulaire n'est pas vérifiée. Côtés 3, 5, 7 ? 3+5=8>7 ✓, 3+7=10>5 ✓, 5+7=12>3 ✓ : <strong>oui</strong>.</div>
+
+<h3>6.3 Quadrilatères particuliers</h3>
+<table>
+  <tr><th>Figure</th><th>Propriétés</th></tr>
+  <tr><td>Parallélogramme</td><td>Côtés opposés parallèles et égaux, diagonales se coupent en leur milieu</td></tr>
+  <tr><td>Rectangle</td><td>Parallélogramme + 4 angles droits + diagonales de même longueur</td></tr>
+  <tr><td>Losange</td><td>Parallélogramme + 4 côtés égaux + diagonales perpendiculaires</td></tr>
+  <tr><td>Carré</td><td>Rectangle + losange (4 angles droits + 4 côtés égaux)</td></tr>
+</table>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 :</strong> Peut-on construire un triangle de côtés 4, 6, 11 ?</p>
+  <div class="C"><strong>Rép :</strong> 4 + 6 = 10 < 11. <strong>Non</strong>.</div>
+  <p><strong>Ex 2 :</strong> Un triangle équilatéral a un côté de 8 cm. Ses angles ?</p>
+  <div class="C"><strong>Rép :</strong> Trois angles de <strong>60°</strong> chacun.</div>
+  <p><strong>Ex 3 ⭐ :</strong> ABCD est un parallélogramme avec AB = 7 cm et BC = 5 cm. Que valent CD et AD ?</p>
+  <div class="C"><strong>Rép :</strong> CD = AB = <strong>7 cm</strong>, AD = BC = <strong>5 cm</strong> (côtés opposés égaux).</div>
+  <p><strong>Ex 4 ⭐⭐ :</strong> Un quadrilatère a des diagonales qui se coupent en leur milieu. Quelle est sa nature ?</p>
+  <div class="C"><strong>Rép :</strong> C'est un <strong>parallélogramme</strong> (propriété caractéristique).</div>
+</div>
+
+<h2 id="c7">Chapitre 7 — Aires et volumes</h2>
+
+<h3>7.1 Nouvelles formules d'aires</h3>
+<div class="f">Trapèze : A = (B + b) × h / 2 &nbsp;(B = grande base, b = petite base)<br>
+Losange : A = d₁ × d₂ / 2 &nbsp;(d₁, d₂ = diagonales)</div>
+
+<div class="dm"><strong>Démonstration de l'aire du trapèze :</strong><br>
+On double le trapèze en lui accolant son retourné : on obtient un parallélogramme de base (B+b) et hauteur h. Aire du parallélogramme = (B+b)×h. L'aire du trapèze = la moitié = (B+b)×h/2. ∎</div>
+
+<h3>7.2 Volumes</h3>
+<div class="f">Prisme droit : V = Aire de la base × h<br>Cylindre : V = π × r² × h</div>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 :</strong> Aire d'un trapèze de bases 8 cm et 5 cm, hauteur 4 cm.</p>
+  <div class="C"><strong>Rép :</strong> (8+5)×4/2 = 52/2 = <strong>26 cm²</strong>.</div>
+  <p><strong>Ex 2 :</strong> Aire d'un losange de diagonales 10 cm et 6 cm.</p>
+  <div class="C"><strong>Rép :</strong> 10×6/2 = <strong>30 cm²</strong>.</div>
+  <p><strong>Ex 3 :</strong> Volume d'un cylindre de rayon 5 cm et hauteur 12 cm.</p>
+  <div class="C"><strong>Rép :</strong> π×25×12 = 300π ≈ <strong>942,5 cm³</strong>.</div>
+  <p><strong>Ex 4 ⭐ :</strong> Un prisme droit a pour base un triangle de base 6 cm et hauteur 4 cm. Sa longueur est 10 cm. Volume ?</p>
+  <div class="C"><strong>Rép :</strong> Aire base = 6×4/2 = 12 cm². V = 12×10 = <strong>120 cm³</strong>.</div>
+  <p><strong>Ex 5 ⭐⭐ :</strong> Un réservoir cylindrique a un diamètre de 1 m et une hauteur de 2 m. Litres ?</p>
+  <div class="C"><strong>Rép :</strong> V = π×0,25×2 ≈ 1,571 m³ = <strong>1 571 L</strong>.</div>
+  <p><strong>Ex 6 :</strong> Aire d'un trapèze de bases 10 et 6 cm, hauteur 5 cm.</p>
+  <div class="C"><strong>Rép :</strong> (10+6)×5/2 = <strong>40 cm²</strong>.</div>
+  <p><strong>Ex 7 ⭐ :</strong> Aire d'un losange de diagonales 8 et 14 cm.</p>
+  <div class="C"><strong>Rép :</strong> 8×14/2 = <strong>56 cm²</strong>.</div>
+  <p><strong>Ex 8 ⭐ :</strong> Volume d'un prisme à base triangulaire (base 5 cm, hauteur triangle 4 cm) et longueur 15 cm.</p>
+  <div class="C"><strong>Rép :</strong> Aire base = 5×4/2 = 10. V = 10×15 = <strong>150 cm³</strong>.</div>
+  <p><strong>Ex 9 ⭐⭐ :</strong> On remplit un cylindre (r=3cm, h=20cm) avec de l'eau. Volume d'eau en mL ?</p>
+  <div class="C"><strong>Rép :</strong> V = π×9×20 = 180π ≈ 565,5 cm³ = <strong>≈ 565 mL</strong>.</div>
+</div>
+
+<p style="text-align:center;margin-top:40px;color:var(--g600);font-style:italic;">Fin du programme de 5ème — Bon courage ! 💪</p>
+
+<div class="part">PARTIE 3 — COMPLÉMENTS</div>
+
+<h2 id="c8">Chapitre 8 — Calcul littéral (introduction)</h2>
+
+<h3>8.1 Expressions littérales</h3>
+<div class="d"><strong>Expression littérale :</strong> Expression contenant des lettres (variables). Ex : 3x + 5, 2a − b, x².</div>
+
+<h3>8.2 Distributivité simple</h3>
+<div class="f">k × (a + b) = k×a + k×b &nbsp;&nbsp;|&nbsp;&nbsp; k × (a − b) = k×a − k×b</div>
+
+<div class="ex"><strong>Exemples :</strong> 3(x + 4) = 3x + 12. 5(2x − 3) = 10x − 15. 2(a + b + c) = 2a + 2b + 2c.</div>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 :</strong> Développer 4(x + 3) et 7(2x − 1).</p><div class="C"><strong>Rép :</strong> <strong>4x + 12</strong> et <strong>14x − 7</strong>.</div>
+  <p><strong>Ex 2 :</strong> Calculer 3x + 5 pour x = 4.</p><div class="C"><strong>Rép :</strong> 3×4 + 5 = <strong>17</strong>.</div>
+  <p><strong>Ex 3 ⭐ :</strong> Réduire 5x + 3 − 2x + 7.</p><div class="C"><strong>Rép :</strong> <strong>3x + 10</strong>.</div>
+</div>
+
+<h2 id="c9">Chapitre 9 — Statistiques</h2>
+
+<h3>9.1 Effectifs et fréquences</h3>
+<div class="f">Fréquence = effectif / effectif total &nbsp;&nbsp;(souvent en %)</div>
+<div class="f">Moyenne = somme des valeurs / nombre de valeurs</div>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 :</strong> Notes : 12, 8, 15, 10, 15. Moyenne ?</p><div class="C"><strong>Rép :</strong> 60/5 = <strong>12</strong>.</div>
+  <p><strong>Ex 2 ⭐ :</strong> 30 élèves : 12 filles. Fréquence des filles en % ?</p><div class="C"><strong>Rép :</strong> 12/30 = 0,4 = <strong>40 %</strong>.</div>
+</div>
+
+<h2 id="c10">Chapitre 10 — Probabilités</h2>
+
+<h3>10.1 Vocabulaire</h3>
+<div class="d"><strong>Événement certain :</strong> P = 1. <strong>Impossible :</strong> P = 0. <strong>Événement contraire :</strong> P(Ā) = 1 − P(A).</div>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 :</strong> On lance un dé. P(obtenir un nombre ≤ 6) ? P(obtenir 7) ?</p><div class="C"><strong>Rép :</strong> <strong>1</strong> (certain). <strong>0</strong> (impossible).</div>
+  <p><strong>Ex 2 ⭐ :</strong> Roue de loterie avec 8 secteurs égaux : 3 rouges, 2 bleus, 2 verts, 1 jaune. P(rouge) ? P(pas jaune) ?</p><div class="C"><strong>Rép :</strong> P(R) = <strong>3/8</strong>. P(pas J) = 1 − 1/8 = <strong>7/8</strong>.</div>
+</div>
+
+<h2 id="c11">Chapitre 11 — Algorithmique (Scratch)</h2>
+
+<h3>11.1 Notions de base</h3>
+<div class="d"><strong>Scratch :</strong> Langage de programmation visuel par blocs. On empile des instructions pour créer des programmes.<br>
+<strong>Séquence :</strong> Suite d'instructions exécutées dans l'ordre.<br>
+<strong>Boucle :</strong> Répéter des instructions (« répéter 10 fois »).<br>
+<strong>Condition :</strong> Si … alors … sinon …</div>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 :</strong> Un lutin avance de 50 pas, tourne de 90°, et répète 4 fois. Quelle figure trace-t-il ?</p><div class="C"><strong>Rép :</strong> Un <strong>carré</strong> de côté 50.</div>
+  <p><strong>Ex 2 ⭐ :</strong> Même chose avec un angle de 60° et 6 répétitions.</p><div class="C"><strong>Rép :</strong> Un <strong>hexagone</strong> régulier.</div>
+</div>
+
+
+
+<div class="part" style="background:#f59e0b;">SCRATCH — Programmation</div>
+
+<h2>Scratch — Variables et boucles</h2>
+
+<h3>Variables</h3>
+<div class="d"><strong>Variable :</strong> Boîte qui stocke une valeur. On peut la créer, la modifier, la lire.<br>
+<em>Mettre [score] à 0. Ajouter 10 à [score]. Dire (score).</em></div>
+
+<h3>Boucle « Répéter jusqu'à »</h3>
+<div class="d"><strong>Boucle conditionnelle :</strong> Répète tant qu'une condition n'est PAS remplie.<br>
+<em>Répéter jusqu'à (score > 100) : [ajouter 5 à score]</em></div>
+
+<h3>Programme : table de multiplication</h3>
+<div class="ex"><strong>Algorithme :</strong><br>
+Demander « Quelle table ? » → stocker dans [n].<br>
+Mettre [i] à 1.<br>
+Répéter 10 fois : [Dire (regrouper n « × » i « = » n×i). Ajouter 1 à i.]</div>
+
+<div class="E">
+  <h4>✏️ Exercices Scratch</h4>
+  <p><strong>Ex 1 :</strong> Programme : n ← 1, S ← 0. Répéter 10 fois : [S ← S + n, n ← n + 1]. Que vaut S ?</p>
+  <div class="C"><strong>Rép :</strong> S = 1+2+…+10 = <strong>55</strong>.</div>
+  <p><strong>Ex 2 :</strong> Programme : n ← 7, compteur ← 0. Répéter jusqu'à (n = 1) : [Si n pair : n ← n/2, sinon : n ← 3n+1. Ajouter 1 à compteur]. Valeur de compteur ?</p>
+  <div class="C"><strong>Rép :</strong> 7→22→11→34→17→52→26→13→40→20→10→5→16→8→4→2→1. Compteur = <strong>16</strong> (suite de Syracuse).</div>
+  <p><strong>Ex 3 ⭐ :</strong> Écrire un algorithme Scratch qui dessine une étoile à 5 branches.</p>
+  <div class="C"><strong>Rép :</strong> Répéter 5 fois : [avancer 100, tourner 144°]. L'angle est 180° − 36° = <strong>144°</strong>.</div>
+  <p><strong>Ex 4 ⭐⭐ :</strong> Dessiner un cercle approché avec Scratch.</p>
+  <div class="C"><strong>Rép :</strong> Répéter 360 fois : [avancer 1, tourner 1°]. Ou répéter 36 fois : [avancer 10, tourner 10°].</div>
+</div>
+
+</body>
+</html>

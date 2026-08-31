@@ -1,0 +1,787 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maths Première Spécialité — Cours détaillé + Bac Blancs</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+  :root{--b:#1a56db;--bl:#e8effc;--g:#047857;--gl:#ecfdf5;--o:#c2410c;--ol:#fff7ed;--r:#b91c1c;--rl:#fef2f2;--p:#7c3aed;--pl:#f5f3ff;--t:#0f766e;--tl:#f0fdfa;--g50:#f9fafb;--g200:#e5e7eb;--g600:#4b5563;--g800:#1f2937;}
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{font-family:'Inter',sans-serif;color:var(--g800);line-height:1.8;background:#fff;max-width:920px;margin:0 auto;padding:40px 30px 80px;}
+  h1{font-size:2rem;text-align:center;color:var(--b);margin-bottom:6px;}
+  .sub{text-align:center;color:var(--g600);margin-bottom:40px;}
+  h2{font-size:1.45rem;color:var(--b);border-bottom:3px solid var(--b);padding-bottom:6px;margin:50px 0 20px;}
+  h3{font-size:1.15rem;color:var(--g800);margin:26px 0 10px;padding-left:12px;border-left:4px solid var(--b);}
+  p{margin-bottom:12px;}
+  .f{background:var(--bl);border:1px solid #bfdbfe;border-radius:8px;padding:14px 20px;margin:16px 0;text-align:center;font-weight:500;}
+  .d{background:var(--gl);border-left:4px solid var(--g);border-radius:0 8px 8px 0;padding:14px 20px;margin:16px 0;} .d strong{color:var(--g);}
+  .w{background:var(--ol);border-left:4px solid var(--o);border-radius:0 8px 8px 0;padding:14px 20px;margin:16px 0;} .w strong{color:var(--o);}
+  .dm{background:var(--tl);border-left:4px solid var(--t);border-radius:0 8px 8px 0;padding:14px 20px;margin:16px 0;} .dm strong{color:var(--t);}
+  .ex{background:var(--pl);border-left:4px solid var(--p);border-radius:0 8px 8px 0;padding:14px 20px;margin:16px 0;}
+  .E{background:var(--g50);border:1px solid var(--g200);border-radius:10px;padding:20px 24px;margin:20px 0;} .E h4{color:var(--r);margin-top:0;}
+  .C{background:var(--rl);border-radius:8px;padding:14px 20px;margin-top:12px;} .C strong{color:var(--r);}
+  table{width:100%;border-collapse:collapse;margin:16px 0;font-size:.95rem;}
+  th,td{border:1px solid var(--g200);padding:10px 14px;text-align:center;}
+  th{background:var(--bl);font-weight:600;color:var(--b);}
+  ul,ol{margin:8px 0 12px 24px;} li{margin-bottom:6px;}
+  .toc{background:var(--g50);border:1px solid var(--g200);border-radius:10px;padding:24px 30px;margin-bottom:40px;}
+  .toc h3{border:none;padding:0;margin-top:0;}
+  .toc ol{list-style:none;padding-left:0;} .toc>ol>li{font-weight:600;margin-bottom:6px;}
+  .toc ol ol{padding-left:20px;margin:4px 0;} .toc ol ol li{font-weight:400;font-size:.93rem;}
+  .toc a{color:var(--b);text-decoration:none;}
+  .part{background:var(--b);color:#fff;text-align:center;padding:20px;border-radius:10px;margin:60px 0 30px;font-size:1.35rem;font-weight:700;}
+  .bb{background:#fef3c7;border:2px solid #f59e0b;border-radius:10px;padding:24px;margin:30px 0;}
+  .bb h3{border-left:4px solid #f59e0b;color:#92400e;}
+  @media print{.part{break-before:page;}.E,.bb{break-inside:avoid;}}
+</style>
+</head>
+<body>
+<h1>Mathématiques — Première Spécialité</h1>
+<p class="sub">Cours détaillé avec démonstrations + 4 Bac Blancs corrigés</p>
+
+<div class="part">PARTIE 1 — ALGÈBRE & ANALYSE</div>
+
+<h2 id="c1">Chapitre 1 — Second degré</h2>
+
+<h3>1.1 Trinôme du second degré</h3>
+<div class="d"><strong>Définition :</strong> Un trinôme du second degré est une fonction f définie sur ℝ par f(x) = ax² + bx + c, avec a, b, c réels et a ≠ 0. Sa représentation graphique est une parabole, tournée vers le haut si a > 0, vers le bas si a < 0.</div>
+
+<h3>1.2 Forme canonique</h3>
+<div class="d"><strong>Théorème :</strong> Tout trinôme ax² + bx + c peut s'écrire sous la forme <strong>a(x − α)² + β</strong> avec α = −b/(2a) et β = f(α) = −Δ/(4a).</div>
+
+<div class="dm"><strong>Démonstration :</strong> On factorise par a :<br>
+ax² + bx + c = a[x² + (b/a)x] + c = a[x² + (b/a)x + b²/(4a²) − b²/(4a²)] + c<br>
+= a[(x + b/(2a))² − b²/(4a²)] + c = a(x + b/(2a))² − b²/(4a) + c<br>
+= a(x + b/(2a))² + (4ac − b²)/(4a)<br>
+En posant α = −b/(2a) et β = (4ac − b²)/(4a) = −Δ/(4a), on obtient <strong>f(x) = a(x − α)² + β</strong>. ∎</div>
+
+<div class="ex"><strong>Exemple :</strong> f(x) = 2x² − 12x + 7. α = 12/4 = 3. β = f(3) = 18 − 36 + 7 = −11. Donc f(x) = 2(x − 3)² − 11. Le sommet est S(3, −11), c'est un minimum car a = 2 > 0.</div>
+
+<h3>1.3 Discriminant et racines</h3>
+<div class="d"><strong>Théorème :</strong> Soit Δ = b² − 4ac le discriminant du trinôme ax² + bx + c.</div>
+
+<table>
+  <tr><th>Cas</th><th>Racines</th><th>Factorisation</th></tr>
+  <tr><td>Δ > 0</td><td>x₁ = (−b − √Δ)/(2a), x₂ = (−b + √Δ)/(2a)</td><td>a(x − x₁)(x − x₂)</td></tr>
+  <tr><td>Δ = 0</td><td>x₀ = −b/(2a) (racine double)</td><td>a(x − x₀)²</td></tr>
+  <tr><td>Δ < 0</td><td>Aucune racine réelle</td><td>Pas de factorisation dans ℝ</td></tr>
+</table>
+
+<div class="dm"><strong>Démonstration de la formule des racines :</strong><br>
+On part de la forme canonique : a(x − α)² + β = 0<br>
+⟺ (x − α)² = −β/a = Δ/(4a²)<br>
+Si Δ ≥ 0 : x − α = ±√(Δ/(4a²)) = ±√Δ/(2|a|) = ±√Δ/(2a) (si a > 0) ou ∓√Δ/(2a) (si a < 0).<br>
+Dans tous les cas : x = α ± √Δ/(2a) = −b/(2a) ± √Δ/(2a) = <strong>(−b ± √Δ)/(2a)</strong>. ∎</div>
+
+<h3>1.4 Signe du trinôme</h3>
+<div class="d"><strong>Théorème :</strong> Si Δ > 0 et x₁ < x₂ sont les racines, le trinôme est du <strong>signe de a à l'extérieur</strong> des racines (x < x₁ ou x > x₂) et du <strong>signe opposé à a entre les racines</strong> (x₁ < x < x₂).</div>
+
+<div class="dm"><strong>Démonstration :</strong> On écrit f(x) = a(x − x₁)(x − x₂). Le signe de f dépend des signes de a, (x − x₁) et (x − x₂). En dressant le tableau de signes :<br>
+— Si x < x₁ : (x−x₁) < 0 et (x−x₂) < 0 → produit > 0 → f est du signe de a.<br>
+— Si x₁ < x < x₂ : (x−x₁) > 0 et (x−x₂) < 0 → produit < 0 → f est du signe opposé à a.<br>
+— Si x > x₂ : les deux facteurs sont > 0 → f est du signe de a. ∎</div>
+
+<h3>1.5 Somme et produit des racines</h3>
+<div class="f">x₁ + x₂ = −b/a &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; x₁ × x₂ = c/a</div>
+
+<div class="dm"><strong>Démonstration :</strong> x₁ + x₂ = (−b−√Δ)/(2a) + (−b+√Δ)/(2a) = −2b/(2a) = <strong>−b/a</strong>.<br>
+x₁ × x₂ = [(−b)² − (√Δ)²]/(2a)² = (b² − Δ)/(4a²) = (b² − b² + 4ac)/(4a²) = 4ac/(4a²) = <strong>c/a</strong>. ∎</div>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 :</strong> Résoudre 3x² + 7x − 6 = 0.</p>
+  <div class="C"><strong>Correction :</strong> Δ = 49 + 72 = 121 = 11². x₁ = (−7−11)/6 = −3. x₂ = (−7+11)/6 = 2/3. Vérification : somme = −3 + 2/3 = −7/3 = −b/a ✓. Produit = −3 × 2/3 = −2 = c/a ✓.</div>
+  <p><strong>Ex 2 ⭐ :</strong> Déterminer m pour que 2x² − (m+1)x + m − 1 = 0 ait une racine double.</p>
+  <div class="C"><strong>Correction :</strong> Racine double ⟺ Δ = 0. Δ = (m+1)² − 4(2)(m−1) = m² + 2m + 1 − 8m + 8 = m² − 6m + 9 = (m−3)². Δ = 0 ⟺ <strong>m = 3</strong>. La racine double est x₀ = (m+1)/4 = 1.</div>
+  <p><strong>Ex 3 ⭐⭐ :</strong> Résoudre x⁴ − 5x² + 4 = 0 (poser X = x²).</p>
+  <div class="C"><strong>Correction :</strong> X² − 5X + 4 = 0. Δ = 25−16 = 9. X₁ = 1, X₂ = 4. Retour : x² = 1 → x = ±1. x² = 4 → x = ±2. S = {<strong>−2, −1, 1, 2</strong>}.</div>
+</div>
+
+<h2 id="c2">Chapitre 2 — Dérivation</h2>
+
+<h3>2.1 Nombre dérivé</h3>
+<div class="d"><strong>Définition :</strong> Le nombre dérivé de f en a est f'(a) = lim<sub>h→0</sub> [f(a+h) − f(a)] / h, s'il existe. C'est le <strong>coefficient directeur de la tangente</strong> à la courbe en x = a.</div>
+
+<div class="dm"><strong>Démonstration pour f(x) = x² :</strong><br>
+[f(a+h) − f(a)] / h = [(a+h)² − a²] / h = [a² + 2ah + h² − a²] / h = (2ah + h²)/h = 2a + h.<br>
+Quand h → 0, on obtient f'(a) = <strong>2a</strong>. Donc (x²)' = 2x. ∎</div>
+
+<div class="dm"><strong>Démonstration pour f(x) = x³ :</strong><br>
+[(a+h)³ − a³] / h = [a³ + 3a²h + 3ah² + h³ − a³] / h = 3a² + 3ah + h² → <strong>3a²</strong>. Donc (x³)' = 3x². ∎</div>
+
+<h3>2.2 Tangente</h3>
+<div class="f">Équation de la tangente en a : y = f'(a)(x − a) + f(a)</div>
+
+<h3>2.3 Opérations sur les dérivées</h3>
+
+<div class="d"><strong>Dérivée d'un produit :</strong> (u × v)' = u'v + uv'</div>
+<div class="dm"><strong>Démonstration :</strong> Posons p(x) = u(x)·v(x).<br>
+p(x+h) − p(x) = u(x+h)v(x+h) − u(x)v(x)<br>
+= u(x+h)v(x+h) − u(x)v(x+h) + u(x)v(x+h) − u(x)v(x) &nbsp;&nbsp;(on ajoute et retire u(x)v(x+h))<br>
+= [u(x+h) − u(x)]·v(x+h) + u(x)·[v(x+h) − v(x)]<br>
+On divise par h : [u(x+h)−u(x)]/h · v(x+h) + u(x) · [v(x+h)−v(x)]/h<br>
+Quand h → 0 : u'(x)·v(x) + u(x)·v'(x). ∎</div>
+
+<div class="d"><strong>Dérivée d'un quotient :</strong> (u/v)' = (u'v − uv') / v²</div>
+<div class="dm"><strong>Démonstration :</strong> On pose p = u/v, donc u = pv. En dérivant : u' = p'v + pv'. Donc p' = (u' − pv')/v = (u' − (u/v)v')/v = (u'v − uv')/v². ∎</div>
+
+<h3>2.4 Tableau complet des dérivées</h3>
+<table>
+  <tr><th>f(x)</th><th>f'(x)</th><th>Domaine</th></tr>
+  <tr><td>k (constante)</td><td>0</td><td>ℝ</td></tr>
+  <tr><td>x</td><td>1</td><td>ℝ</td></tr>
+  <tr><td>x<sup>n</sup></td><td>nx<sup>n−1</sup></td><td>ℝ</td></tr>
+  <tr><td>1/x</td><td>−1/x²</td><td>ℝ*</td></tr>
+  <tr><td>√x</td><td>1/(2√x)</td><td>]0, +∞[</td></tr>
+  <tr><td>e<sup>x</sup></td><td>e<sup>x</sup></td><td>ℝ</td></tr>
+</table>
+
+<div class="dm"><strong>Démonstration de (1/x)' = −1/x² :</strong><br>
+[1/(x+h) − 1/x] / h = [x − (x+h)] / [hx(x+h)] = −h / [hx(x+h)] = −1/[x(x+h)]<br>
+Quand h → 0 : −1/x². ∎</div>
+
+<div class="dm"><strong>Démonstration de (√x)' = 1/(2√x) :</strong><br>
+[√(x+h) − √x] / h = [√(x+h) − √x][√(x+h) + √x] / [h(√(x+h) + √x)]<br>
+= (x+h−x) / [h(√(x+h) + √x)] = 1 / (√(x+h) + √x) → 1/(2√x). ∎</div>
+
+<h3>2.5 Lien dérivée ↔ variations</h3>
+<div class="d"><strong>Théorème :</strong> Si f' > 0 sur un intervalle I, alors f est strictement croissante sur I. Si f' < 0 sur I, alors f est strictement décroissante sur I.</div>
+
+<div class="ex"><strong>Méthode d'étude de variations :</strong><br>
+1. Calculer f'(x).<br>
+2. Résoudre f'(x) = 0 pour trouver les points critiques.<br>
+3. Étudier le signe de f' (souvent un trinôme ou un produit).<br>
+4. Dresser le tableau de variations.<br>
+5. Calculer f aux points critiques pour obtenir les extremums.</div>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 :</strong> Calculer la dérivée de f(x) = (2x+1)(x²−3) en utilisant la formule du produit.</p>
+  <div class="C"><strong>Correction :</strong> u = 2x+1, u' = 2. v = x²−3, v' = 2x. f' = 2(x²−3) + (2x+1)(2x) = 2x²−6+4x²+2x = <strong>6x² + 2x − 6</strong>.</div>
+  <p><strong>Ex 2 ⭐ :</strong> Étude complète de f(x) = x³/3 − x²/2 − 2x + 1.</p>
+  <div class="C"><strong>Correction :</strong> f'(x) = x² − x − 2 = (x−2)(x+1). f' > 0 sur ]−∞,−1[ ∪ ]2,+∞[, f' < 0 sur ]−1,2[. f(−1) = −1/3 − 1/2 + 2 + 1 = 13/6. f(2) = 8/3 − 2 − 4 + 1 = −7/3. Maximum local <strong>13/6</strong> en x = −1, minimum local <strong>−7/3</strong> en x = 2.</div>
+  <p><strong>Ex 3 ⭐⭐ :</strong> Soit f(x) = (x²+1)/(x−1) pour x ≠ 1. Calculer f', étudier les variations.</p>
+  <div class="C"><strong>Correction :</strong> f' = [2x(x−1) − (x²+1)·1] / (x−1)² = (2x²−2x−x²−1)/(x−1)² = (x²−2x−1)/(x−1)². Numérateur : Δ = 4+4 = 8. Racines : x = 1±√2. f' > 0 pour x < 1−√2 ≈ −0,41 ou x > 1+√2 ≈ 2,41. f' < 0 entre les racines (sauf en 1). f(1−√2) = (4−2√2)/(−√2) = −2√2+2 ≈ −0,83 (max local). f(1+√2) = (4+2√2)/√2 = 2√2+2 ≈ 4,83 (min local).</div>
+</div>
+
+<h2 id="c3">Chapitre 3 — Suites numériques</h2>
+
+<h3>3.1 Suite arithmétique</h3>
+<div class="d"><strong>Définition :</strong> (u<sub>n</sub>) est arithmétique de raison r si u<sub>n+1</sub> = u<sub>n</sub> + r pour tout n.</div>
+
+<div class="dm"><strong>Démonstration du terme général u<sub>n</sub> = u₀ + nr :</strong><br>
+u₁ = u₀ + r, u₂ = u₁ + r = u₀ + 2r, u₃ = u₀ + 3r, … Par récurrence immédiate : u<sub>n</sub> = u₀ + nr. ∎</div>
+
+<div class="dm"><strong>Démonstration de la somme S = u₀ + u₁ + … + u<sub>n</sub> = (n+1)(u₀+u<sub>n</sub>)/2 :</strong><br>
+On écrit S dans les deux sens :<br>
+S = u₀ + u₁ + u₂ + … + u<sub>n</sub><br>
+S = u<sub>n</sub> + u<sub>n−1</sub> + … + u₀<br>
+En additionnant terme à terme : 2S = (u₀+u<sub>n</sub>) + (u₁+u<sub>n−1</sub>) + … = (n+1)(u₀+u<sub>n</sub>)<br>
+Car u<sub>k</sub> + u<sub>n−k</sub> = (u₀+kr) + (u₀+(n−k)r) = 2u₀+nr = u₀+u<sub>n</sub> (constant).<br>
+Donc <strong>S = (n+1)(u₀+u<sub>n</sub>)/2</strong>. ∎</div>
+
+<h3>3.2 Suite géométrique</h3>
+<div class="d"><strong>Définition :</strong> (u<sub>n</sub>) est géométrique de raison q si u<sub>n+1</sub> = q · u<sub>n</sub> pour tout n.</div>
+
+<div class="dm"><strong>Démonstration de la somme S = u₀(1 − q<sup>n+1</sup>)/(1 − q) :</strong><br>
+S = u₀ + u₀q + u₀q² + … + u₀q<sup>n</sup> = u₀(1 + q + q² + … + q<sup>n</sup>).<br>
+On utilise l'identité : (1 − q)(1 + q + q² + … + q<sup>n</sup>) = 1 − q<sup>n+1</sup>.<br>
+<em>Preuve de l'identité :</em> En développant, chaque terme q<sup>k</sup> apparaît en +1 et en −q·q<sup>k−1</sup> = −q<sup>k</sup>, sauf 1 (pas de −) et −q<sup>n+1</sup> (pas de +). Il reste 1 − q<sup>n+1</sup>.<br>
+Donc 1 + q + … + q<sup>n</sup> = (1 − q<sup>n+1</sup>)/(1 − q) et <strong>S = u₀(1 − q<sup>n+1</sup>)/(1 − q)</strong>. ∎</div>
+
+<h3>3.3 Sens de variation et suite auxiliaire</h3>
+<p>Pour une suite définie par u<sub>n+1</sub> = au<sub>n</sub> + b (suite arithmético-géométrique), on cherche le point fixe ℓ vérifiant ℓ = aℓ + b, soit ℓ = b/(1−a). Puis on pose v<sub>n</sub> = u<sub>n</sub> − ℓ et on montre que (v<sub>n</sub>) est géométrique de raison a.</p>
+
+<div class="dm"><strong>Démonstration :</strong> v<sub>n+1</sub> = u<sub>n+1</sub> − ℓ = au<sub>n</sub> + b − ℓ = a(u<sub>n</sub> − ℓ) + (aℓ + b − ℓ). Or aℓ + b − ℓ = 0 par définition de ℓ. Donc v<sub>n+1</sub> = a · v<sub>n</sub> : géométrique de raison a. ∎</div>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 :</strong> Calculer 1 + 2 + 3 + … + 100.</p>
+  <div class="C"><strong>Correction :</strong> Suite arithmétique, u₀ = 1, u₁₀₀ = 100 (attention : on commence à 1 ici, donc 100 termes). S = 100 × (1 + 100)/2 = <strong>5 050</strong>.</div>
+  <p><strong>Ex 2 ⭐ :</strong> Calculer S = 1 + 2 + 4 + 8 + … + 2¹⁰.</p>
+  <div class="C"><strong>Correction :</strong> Géométrique, u₀ = 1, q = 2, 11 termes. S = 1 × (1 − 2¹¹)/(1 − 2) = (2¹¹ − 1) = <strong>2 047</strong>.</div>
+  <p><strong>Ex 3 ⭐⭐ :</strong> u₀ = 10, u<sub>n+1</sub> = 0,8u<sub>n</sub> + 6. Trouver u<sub>n</sub> et sa limite.</p>
+  <div class="C"><strong>Correction :</strong> Point fixe : ℓ = 0,8ℓ + 6 → 0,2ℓ = 6 → ℓ = 30. v<sub>n</sub> = u<sub>n</sub> − 30. v<sub>n+1</sub> = 0,8v<sub>n</sub>, géom q = 0,8. v₀ = −20. v<sub>n</sub> = −20 × 0,8<sup>n</sup>. <strong>u<sub>n</sub> = 30 − 20 × 0,8<sup>n</sup></strong>. |q| < 1 → 0,8<sup>n</sup> → 0 → <strong>lim u<sub>n</sub> = 30</strong>.</div>
+</div>
+
+<h2 id="c4">Chapitre 4 — Fonction exponentielle</h2>
+
+<h3>4.1 Définition et construction</h3>
+<div class="d"><strong>Théorème (admis) :</strong> Il existe une unique fonction f dérivable sur ℝ telle que f' = f et f(0) = 1. On la note exp, et on pose e = exp(1) ≈ 2,71828.</div>
+
+<h3>4.2 Propriété fondamentale</h3>
+<div class="d"><strong>Théorème :</strong> Pour tous réels a et b : exp(a + b) = exp(a) × exp(b).</div>
+
+<div class="dm"><strong>Démonstration :</strong> Fixons a et posons g(x) = exp(a+x)/exp(x). Calculons g'(x) :<br>
+g'(x) = [exp(a+x)·exp(x) − exp(a+x)·exp(x)] / [exp(x)]² = 0.<br>
+Donc g est constante. g(0) = exp(a)/exp(0) = exp(a)/1 = exp(a).<br>
+Donc pour tout x : exp(a+x)/exp(x) = exp(a), d'où <strong>exp(a+x) = exp(a) × exp(x)</strong>. ∎</div>
+
+<p>Conséquences immédiates :</p>
+<div class="f">
+  e<sup>−x</sup> = 1/e<sup>x</sup> &nbsp;|&nbsp; e<sup>a−b</sup> = e<sup>a</sup>/e<sup>b</sup> &nbsp;|&nbsp; (e<sup>a</sup>)<sup>n</sup> = e<sup>na</sup> &nbsp;|&nbsp; e<sup>x</sup> > 0 pour tout x
+</div>
+
+<h3>4.3 Variations et limites</h3>
+<p>exp'(x) = exp(x) > 0 pour tout x → exp est <strong>strictement croissante</strong> sur ℝ.</p>
+<div class="f">lim<sub>x→+∞</sub> e<sup>x</sup> = +∞ &nbsp;&nbsp;|&nbsp;&nbsp; lim<sub>x→−∞</sub> e<sup>x</sup> = 0</div>
+
+<h3>4.4 Équations et inéquations</h3>
+<div class="f">e<sup>a</sup> = e<sup>b</sup> ⟺ a = b &nbsp;&nbsp;|&nbsp;&nbsp; e<sup>a</sup> ≤ e<sup>b</sup> ⟺ a ≤ b &nbsp;&nbsp;(car exp est strictement croissante)</div>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 :</strong> Simplifier : e<sup>3</sup> × e<sup>−5</sup> × e<sup>2</sup>, et (e<sup>2x</sup>)³ / e<sup>x</sup>.</p>
+  <div class="C"><strong>Correction :</strong> e<sup>3−5+2</sup> = e⁰ = <strong>1</strong>. (e<sup>2x</sup>)³/e<sup>x</sup> = e<sup>6x</sup>/e<sup>x</sup> = e<sup>5x</sup>.</div>
+  <p><strong>Ex 2 ⭐ :</strong> Résoudre e<sup>2x</sup> − 3e<sup>x</sup> + 2 = 0.</p>
+  <div class="C"><strong>Correction :</strong> Poser X = e<sup>x</sup> > 0. X² − 3X + 2 = 0 → (X−1)(X−2) = 0 → X = 1 ou X = 2. e<sup>x</sup> = 1 → x = 0. e<sup>x</sup> = 2 → x = ln 2. S = {<strong>0, ln 2</strong>}.</div>
+  <p><strong>Ex 3 ⭐⭐ :</strong> f(x) = x²e<sup>−x</sup>. Montrer que f'(x) = x(2−x)e<sup>−x</sup>. Variations, limites, allure.</p>
+  <div class="C"><strong>Correction :</strong> f' = 2xe<sup>−x</sup> + x²(−e<sup>−x</sup>) = e<sup>−x</sup>(2x − x²) = x(2−x)e<sup>−x</sup>. e<sup>−x</sup> > 0, donc signe de f' = signe de x(2−x). f' > 0 sur ]0, 2[, f' < 0 sinon. Min f(0) = 0, max f(2) = 4e<sup>−2</sup> ≈ 0,54. lim<sub>+∞</sub> x²e<sup>−x</sup> = 0 (croiss. comparées). lim<sub>−∞</sub> = +∞.</div>
+</div>
+
+<h2 id="c5">Chapitre 5 — Trigonométrie</h2>
+
+<h3>5.1 Cercle trigonométrique et radians</h3>
+<div class="d"><strong>Définition :</strong> Le radian est l'unité d'angle telle que 2π rad = 360°. Le cercle trigonométrique est le cercle de centre O et de rayon 1. Un point M du cercle a pour coordonnées (cos θ, sin θ) où θ est l'angle en radians.</div>
+
+<h3>5.2 Valeurs remarquables</h3>
+<table>
+  <tr><th>θ</th><td>0</td><td>π/6</td><td>π/4</td><td>π/3</td><td>π/2</td><td>π</td></tr>
+  <tr><th>cos θ</th><td>1</td><td>√3/2</td><td>√2/2</td><td>1/2</td><td>0</td><td>−1</td></tr>
+  <tr><th>sin θ</th><td>0</td><td>1/2</td><td>√2/2</td><td>√3/2</td><td>1</td><td>0</td></tr>
+</table>
+
+<h3>5.3 Formule fondamentale</h3>
+<div class="f">cos²(x) + sin²(x) = 1</div>
+<div class="dm"><strong>Démonstration :</strong> Le point M(cos x, sin x) est sur le cercle de rayon 1 centré en O. Par le théorème de Pythagore : OM² = cos²x + sin²x = 1² = 1. ∎</div>
+
+<h3>5.4 Formules d'addition</h3>
+<div class="f">cos(a + b) = cos a · cos b − sin a · sin b<br>sin(a + b) = sin a · cos b + cos a · sin b</div>
+
+<div class="dm"><strong>Démonstration géométrique de cos(a−b) :</strong><br>
+Soient M₁(cos a, sin a) et M₂(cos b, sin b) sur le cercle unité.<br>
+M₁M₂² = (cos a − cos b)² + (sin a − sin b)²<br>
+= cos²a − 2cos a cos b + cos²b + sin²a − 2sin a sin b + sin²b<br>
+= (cos²a + sin²a) + (cos²b + sin²b) − 2(cos a cos b + sin a sin b)<br>
+= 2 − 2(cos a cos b + sin a sin b).<br>
+Mais M₁M₂² peut aussi se calculer via l'angle (a−b) entre les deux rayons : en utilisant le point N(cos(a−b), sin(a−b)) et le point A(1,0), on a NA² = M₁M₂² (rotation). NA² = (cos(a−b)−1)² + sin²(a−b) = 2 − 2cos(a−b).<br>
+Donc 2 − 2cos(a−b) = 2 − 2(cos a cos b + sin a sin b), d'où <strong>cos(a−b) = cos a cos b + sin a sin b</strong>.<br>
+En remplaçant b par −b : cos(a+b) = cos a cos(−b) + sin a sin(−b) = cos a cos b − sin a sin b. ∎</div>
+
+<h3>5.5 Formules de duplication</h3>
+<div class="f">cos(2x) = cos²x − sin²x = 2cos²x − 1 = 1 − 2sin²x<br>sin(2x) = 2 sin x cos x</div>
+<div class="dm"><strong>Démonstration :</strong> On applique les formules d'addition avec a = b = x.<br>
+cos(2x) = cos²x − sin²x. En remplaçant sin²x = 1 − cos²x : cos(2x) = 2cos²x − 1. En remplaçant cos²x = 1 − sin²x : cos(2x) = 1 − 2sin²x. ∎</div>
+
+<h3>5.6 Résolution d'équations trigonométriques</h3>
+<div class="f">cos x = cos a ⟺ x = a + 2kπ ou x = −a + 2kπ &nbsp;&nbsp;(k ∈ ℤ)<br>
+sin x = sin a ⟺ x = a + 2kπ ou x = π − a + 2kπ</div>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 :</strong> Résoudre sin(x) = √3/2 sur [0, 2π].</p>
+  <div class="C"><strong>Correction :</strong> sin(x) = sin(π/3). Donc x = π/3 + 2kπ ou x = π − π/3 + 2kπ = 2π/3 + 2kπ. Sur [0, 2π] : S = {<strong>π/3, 2π/3</strong>}.</div>
+  <p><strong>Ex 2 ⭐ :</strong> Montrer que cos(π/12) = (√6 + √2)/4.</p>
+  <div class="C"><strong>Correction :</strong> π/12 = π/3 − π/4. cos(π/12) = cos(π/3)cos(π/4) + sin(π/3)sin(π/4) = ½ · √2/2 + √3/2 · √2/2 = √2/4 + √6/4 = <strong>(√6 + √2)/4</strong>.</div>
+  <p><strong>Ex 3 ⭐⭐ :</strong> Linéariser cos²(x) (exprimer sans carré).</p>
+  <div class="C"><strong>Correction :</strong> De cos(2x) = 2cos²x − 1, on tire <strong>cos²x = (1 + cos(2x))/2</strong>.</div>
+</div>
+
+<h2 id="c6">Chapitre 6 — Produit scalaire</h2>
+
+<h3>6.1 Définitions équivalentes</h3>
+<div class="d"><strong>Définition 1 (analytique) :</strong> Si u⃗(x,y) et v⃗(x',y') en repère orthonormé : u⃗·v⃗ = xx' + yy'.</div>
+<div class="d"><strong>Définition 2 (géométrique) :</strong> u⃗·v⃗ = ‖u⃗‖ · ‖v⃗‖ · cos(u⃗, v⃗).</div>
+<div class="d"><strong>Définition 3 (avec projeté) :</strong> u⃗·v⃗ = ‖u⃗‖ · ‖v⃗‖ · cos θ = ‖u⃗‖ × (projeté orthogonal de v⃗ sur u⃗).</div>
+
+<div class="dm"><strong>Démonstration de l'équivalence (Déf. 1 ⟺ Déf. 2) :</strong><br>
+Soient u⃗(x,y) et v⃗(x',y'). Posons u⃗ = (‖u⃗‖cos α, ‖u⃗‖sin α) et v⃗ = (‖v⃗‖cos β, ‖v⃗‖sin β).<br>
+xx' + yy' = ‖u⃗‖‖v⃗‖(cos α cos β + sin α sin β) = ‖u⃗‖‖v⃗‖ cos(α − β) = ‖u⃗‖‖v⃗‖ cos(u⃗, v⃗). ∎</div>
+
+<h3>6.2 Propriétés</h3>
+<div class="f">u⃗·v⃗ = v⃗·u⃗ &nbsp;|&nbsp; u⃗·(v⃗+w⃗) = u⃗·v⃗ + u⃗·w⃗ &nbsp;|&nbsp; (ku⃗)·v⃗ = k(u⃗·v⃗) &nbsp;|&nbsp; u⃗·u⃗ = ‖u⃗‖²</div>
+
+<h3>6.3 Orthogonalité</h3>
+<div class="f">u⃗ ⊥ v⃗ ⟺ u⃗·v⃗ = 0</div>
+
+<h3>6.4 Formule d'Al-Kashi (loi des cosinus)</h3>
+<div class="f">BC² = AB² + AC² − 2·AB·AC·cos(Â)</div>
+
+<div class="dm"><strong>Démonstration :</strong> BC⃗ = AC⃗ − AB⃗. BC² = ‖BC⃗‖² = (AC⃗ − AB⃗)·(AC⃗ − AB⃗) = AC² + AB² − 2 AB⃗·AC⃗ = AB² + AC² − 2·AB·AC·cos Â. ∎</div>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 :</strong> Triangle ABC avec AB = 5, AC = 8, Â = 60°. Calculer BC.</p>
+  <div class="C"><strong>Correction :</strong> BC² = 25 + 64 − 2×5×8×cos 60° = 89 − 80×½ = 89 − 40 = 49. BC = <strong>7</strong>.</div>
+  <p><strong>Ex 2 ⭐ :</strong> A(1,3), B(4,7), C(6,1). Calculer l'angle en A.</p>
+  <div class="C"><strong>Correction :</strong> AB⃗=(3,4), AC⃗=(5,−2). AB⃗·AC⃗ = 15−8 = 7. ‖AB⃗‖ = 5, ‖AC⃗‖ = √29. cos Â = 7/(5√29) ≈ 0,260. <strong>Â ≈ 75°</strong>.</div>
+  <p><strong>Ex 3 ⭐⭐ :</strong> Montrer que dans un losange, les diagonales sont perpendiculaires.</p>
+  <div class="C"><strong>Correction :</strong> Soit ABCD un losange (AB = BC = CD = DA = a). Diagonales AC et BD. AC⃗ = AB⃗ + BC⃗. BD⃗ = BC⃗ − AB⃗ (ou BA⃗ + AD⃗). AC⃗·BD⃗ = (AB⃗+BC⃗)·(BC⃗−AB⃗) = BC⃗·BC⃗ − AB⃗·AB⃗ = ‖BC⃗‖² − ‖AB⃗‖² = a² − a² = 0. Donc <strong>AC ⊥ BD</strong>. ∎</div>
+</div>
+
+<h2 id="c7">Chapitre 7 — Probabilités conditionnelles</h2>
+
+<h3>7.1 Définition</h3>
+<div class="d"><strong>Probabilité conditionnelle :</strong> P<sub>A</sub>(B) = P(A ∩ B) / P(A), avec P(A) > 0. C'est la probabilité de B <em>sachant que</em> A est réalisé.</div>
+
+<h3>7.2 Formule des probabilités totales</h3>
+<div class="d"><strong>Théorème :</strong> Si {A, Ā} est une partition de Ω : P(B) = P(A)·P<sub>A</sub>(B) + P(Ā)·P<sub>Ā</sub>(B).</div>
+
+<div class="dm"><strong>Démonstration :</strong> B = (B ∩ A) ∪ (B ∩ Ā) (partition de B). Les deux événements sont incompatibles, donc P(B) = P(B ∩ A) + P(B ∩ Ā) = P(A)·P<sub>A</sub>(B) + P(Ā)·P<sub>Ā</sub>(B). ∎</div>
+
+<h3>7.3 Indépendance</h3>
+<div class="d"><strong>Définition :</strong> A et B sont indépendants si P(A ∩ B) = P(A) × P(B). Cela équivaut à P<sub>A</sub>(B) = P(B).</div>
+
+<div class="w"><strong>Attention :</strong> Indépendance ≠ incompatibilité. Deux événements incompatibles (A ∩ B = ∅) sont au contraire très dépendants : si A se réalise, B ne peut pas se réaliser.</div>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 ⭐ :</strong> 5 % de la population a une maladie. Un test a 98 % de sensibilité et 95 % de spécificité. P(malade | test positif) ?</p>
+  <div class="C"><strong>Correction :</strong> P(+) = 0,05×0,98 + 0,95×0,05 = 0,049 + 0,0475 = 0,0965. P(M|+) = 0,049/0,0965 ≈ <strong>0,508 ≈ 50,8 %</strong>. Avec 5 % de prévalence et ce test, un positif a à peine 1 chance sur 2 d'être malade.</div>
+  <p><strong>Ex 2 ⭐⭐ :</strong> On tire 2 cartes successivement sans remise dans un jeu de 32 cartes. A = « 1ʳᵉ carte est un as » et B = « 2ᵉ carte est un as ». A et B sont-ils indépendants ?</p>
+  <div class="C"><strong>Correction :</strong> P(A) = 4/32 = 1/8. P<sub>A</sub>(B) = 3/31 (il reste 3 as sur 31 cartes). P(B) par la formule totale : P(B) = P(A)·P<sub>A</sub>(B) + P(Ā)·P<sub>Ā</sub>(B) = 1/8 × 3/31 + 7/8 × 4/31 = (3+28)/(8×31) = 31/248 = 1/8. Donc P<sub>A</sub>(B) = 3/31 ≠ 1/8 = P(B). <strong>Non indépendants</strong> (le tirage sans remise crée de la dépendance).</div>
+</div>
+
+<h2 id="c8">Chapitre 8 — Variables aléatoires</h2>
+
+<h3>8.1 Définitions</h3>
+<div class="d"><strong>Variable aléatoire X :</strong> Fonction qui associe un nombre réel à chaque issue d'une expérience aléatoire. Sa <strong>loi de probabilité</strong> est le tableau {x<sub>i</sub>, P(X = x<sub>i</sub>)} avec ΣP(X = x<sub>i</sub>) = 1.</div>
+
+<h3>8.2 Espérance</h3>
+<div class="f">E(X) = Σ x<sub>i</sub> · P(X = x<sub>i</sub>)</div>
+<p>L'espérance est la <strong>valeur moyenne</strong> de X sur un grand nombre de répétitions (loi des grands nombres).</p>
+
+<h3>8.3 Variance et écart-type</h3>
+<div class="f">V(X) = E(X²) − [E(X)]² = Σ x<sub>i</sub>² · P(X = x<sub>i</sub>) − [E(X)]²</div>
+<div class="f">σ(X) = √V(X)</div>
+
+<div class="dm"><strong>Démonstration de V(X) = E(X²) − [E(X)]² :</strong><br>
+V(X) = E[(X − E(X))²] = E[X² − 2X·E(X) + E(X)²]<br>
+= E(X²) − 2E(X)·E(X) + [E(X)]² (par linéarité de E)<br>
+= E(X²) − 2[E(X)]² + [E(X)]² = <strong>E(X²) − [E(X)]²</strong>. ∎</div>
+
+<h3>8.4 Propriétés de linéarité</h3>
+<div class="f">E(aX + b) = aE(X) + b &nbsp;&nbsp;|&nbsp;&nbsp; V(aX + b) = a²V(X)</div>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 ⭐ :</strong> On lance 2 dés. X = valeur absolue de la différence. Déterminer la loi de X, E(X), V(X).</p>
+  <div class="C"><strong>Correction :</strong> X ∈ {0,1,2,3,4,5}. P(X=0) = 6/36. P(X=1) = 10/36. P(X=2) = 8/36. P(X=3) = 6/36. P(X=4) = 4/36. P(X=5) = 2/36. E(X) = (0+10+16+18+16+10)/36 = 70/36 = <strong>35/18 ≈ 1,94</strong>. E(X²) = (0+10+32+54+64+50)/36 = 210/36 = 35/6. V = 35/6 − (35/18)² = 35/6 − 1225/324 = 1890/324 − 1225/324 = 665/324 ≈ <strong>2,05</strong>.</div>
+</div>
+
+<h2 id="c9">Chapitre 9 — Géométrie repérée</h2>
+
+<h3>9.1 Équation de droite</h3>
+<div class="d"><strong>Formes :</strong> y = mx + p (réduite, m = pente) ou ax + by + c = 0 (cartésienne). Vecteur directeur : u⃗(−b, a). Vecteur normal : n⃗(a, b).</div>
+
+<div class="dm"><strong>Démonstration que n⃗(a,b) est normal à ax+by+c=0 :</strong><br>
+Soient M₁(x₁,y₁) et M₂(x₂,y₂) deux points de la droite. M₁M₂⃗ = (x₂−x₁, y₂−y₁).<br>
+Comme ax₁+by₁+c = 0 et ax₂+by₂+c = 0, on a a(x₂−x₁) + b(y₂−y₁) = 0.<br>
+Soit n⃗(a,b) · M₁M₂⃗ = 0. Donc n⃗ est orthogonal à tout vecteur de la droite : il est <strong>normal</strong> à la droite. ∎</div>
+
+<h3>9.2 Équation de cercle</h3>
+<div class="f">(x − a)² + (y − b)² = r²</div>
+<div class="dm"><strong>Démonstration :</strong> M(x,y) ∈ cercle ⟺ OM' = r, où Ω(a,b) est le centre. ΩM² = r² ⟺ (x−a)² + (y−b)² = r². ∎</div>
+
+<h3>9.3 Distance d'un point à une droite</h3>
+<div class="f">d(M₀, D) = |ax₀ + by₀ + c| / √(a² + b²)</div>
+
+<div class="dm"><strong>Démonstration :</strong> Soit H le projeté orthogonal de M₀ sur D. M₀H⃗ = t · n⃗ pour un certain t (M₀H est colinéaire à n⃗). H ∈ D : a(x₀+ta) + b(y₀+tb) + c = 0 → t(a²+b²) = −(ax₀+by₀+c) → t = −(ax₀+by₀+c)/(a²+b²). d = |M₀H| = |t|·‖n⃗‖ = |ax₀+by₀+c|/(a²+b²) × √(a²+b²) = <strong>|ax₀+by₀+c|/√(a²+b²)</strong>. ∎</div>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 :</strong> Déterminer l'équation du cercle de centre C(2,−1) passant par A(5,3).</p>
+  <div class="C"><strong>Correction :</strong> r = CA = √(9+16) = 5. Équation : <strong>(x−2)² + (y+1)² = 25</strong>.</div>
+  <p><strong>Ex 2 ⭐ :</strong> Montrer que x² + y² − 6x + 4y − 12 = 0 est un cercle. Trouver centre et rayon.</p>
+  <div class="C"><strong>Correction :</strong> (x²−6x) + (y²+4y) = 12. (x−3)² − 9 + (y+2)² − 4 = 12. (x−3)² + (y+2)² = 25. Centre <strong>(3,−2)</strong>, rayon <strong>5</strong>.</div>
+  <p><strong>Ex 3 ⭐⭐ :</strong> Distance du point M(3,7) à la droite D : 3x − 4y + 2 = 0.</p>
+  <div class="C"><strong>Correction :</strong> d = |3(3)−4(7)+2|/√(9+16) = |9−28+2|/5 = 17/5 = <strong>3,4</strong>.</div>
+</div>
+
+<h2 id="c10">Chapitre 10 — Études complètes de fonctions</h2>
+
+<h3>10.1 Méthode complète</h3>
+<div class="d"><strong>Plan d'étude :</strong> 1) Domaine de définition. 2) Dérivée. 3) Signe de la dérivée. 4) Tableau de variations. 5) Limites aux bornes. 6) Asymptotes. 7) Points remarquables. 8) Courbe.</div>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 ⭐⭐ :</strong> Étude complète de f(x) = (x² − 4)/(x − 1).</p>
+  <div class="C"><strong>Correction :</strong><br>
+  <strong>Domaine :</strong> ℝ \ {1}.<br>
+  <strong>Limites :</strong> En ±∞ : division euclidienne f(x) = x + 1 − 3/(x−1). Asymptote oblique y = x + 1. En 1⁺ : numérateur → −3, dénominateur → 0⁺ → −∞. En 1⁻ → +∞. Asymptote verticale x = 1.<br>
+  <strong>Dérivée :</strong> f'(x) = [2x(x−1)−(x²−4)]/(x−1)² = (x²−2x+4)/(x−1)². Numérateur : Δ = 4−16 = −12 < 0, et coefficient > 0, donc toujours > 0. Dénominateur > 0 aussi. f' > 0 partout → <strong>f strictement croissante</strong> sur chaque intervalle.]</div>
+  <p><strong>Ex 2 ⭐⭐ :</strong> Étude de g(x) = xe<sup>−x</sup> + 1.</p>
+  <div class="C"><strong>Correction :</strong><br>
+  D = ℝ. g'(x) = e<sup>−x</sup> + x(−e<sup>−x</sup>) = (1−x)e<sup>−x</sup>. e<sup>−x</sup> > 0, donc signe de g' = signe de (1−x). g' > 0 si x < 1, g' < 0 si x > 1. Maximum en x = 1 : g(1) = e<sup>−1</sup> + 1 ≈ 1,37. lim<sub>+∞</sub> : xe<sup>−x</sup> → 0 donc g → 1 (asymptote y = 1). lim<sub>−∞</sub> : xe<sup>−x</sup> = x/e<sup>−x</sup>... Quand x→−∞, e<sup>−x</sup>→+∞ et x→−∞, donc xe<sup>−x</sup>→−∞. g→−∞.</div>
+</div>
+
+<div class="part" id="bb">4 BAC BLANCS CORRIGÉS — PREMIÈRE</div>
+<!-- ═══════════════════════════════════════════════════════ -->
+
+<!-- ─── BB1 ─── -->
+<div class="bb">
+<h3>📝 BAC BLANC N°1 — Durée : 2h</h3>
+
+<p><strong>Exercice 1 (5 pts) — Second degré</strong><br>
+Soit f(x) = 2x² − 8x + 6.<br>
+1) Calculer le discriminant et les racines.<br>
+2) Donner la forme canonique.<br>
+3) Dresser le tableau de signes de f(x).<br>
+4) Résoudre f(x) ≤ 0.</p>
+
+<p><strong>Exercice 2 (5 pts) — Dérivation</strong><br>
+Soit g(x) = x³ − 3x² − 9x + 5.<br>
+1) Calculer g'(x).<br>
+2) Étudier le signe de g'(x).<br>
+3) Dresser le tableau de variations de g.<br>
+4) Déterminer l'équation de la tangente à la courbe en x = 0.</p>
+
+<p><strong>Exercice 3 (5 pts) — Suites</strong><br>
+On place 2 000 € à 3 % d'intérêts composés annuels. Soit u<sub>n</sub> le capital après n années.<br>
+1) Exprimer u<sub>n+1</sub> en fonction de u<sub>n</sub>. Quelle est la nature de la suite ?<br>
+2) Exprimer u<sub>n</sub> en fonction de n.<br>
+3) Au bout de combien d'années le capital dépasse-t-il 3 000 € ?</p>
+
+<p><strong>Exercice 4 (5 pts) — Probabilités</strong><br>
+Un magasin a 70 % de clients fidèles. Parmi les fidèles, 80 % achètent. Parmi les non-fidèles, 30 % achètent.<br>
+1) Construire l'arbre pondéré.<br>
+2) Calculer P(achat).<br>
+3) Un client a acheté. Quelle probabilité qu'il soit fidèle ?</p>
+</div>
+
+<div class="E">
+<h4>✅ Corrigé — Bac Blanc N°1</h4>
+
+<p><strong>Exercice 1 :</strong> a=2, b=−8, c=6. Δ = 64−48 = 16. x₁ = (8−4)/4 = 1, x₂ = (8+4)/4 = 3. Forme canonique : 2(x−2)² − 2. Signe : f > 0 sur ]−∞,1[ ∪ ]3,+∞[, f < 0 sur ]1,3[. f(x) ≤ 0 ⟺ <strong>x ∈ [1, 3]</strong>.</p>
+
+<p><strong>Exercice 2 :</strong> g'(x) = 3x² − 6x − 9 = 3(x²−2x−3) = 3(x−3)(x+1). g' > 0 sur ]−∞,−1[ ∪ ]3,+∞[, g' < 0 sur ]−1,3[. g(−1) = −1−3+9+5 = 10 (max). g(3) = 27−27−27+5 = −22 (min). Tangente en 0 : g(0) = 5, g'(0) = −9. T : <strong>y = −9x + 5</strong>.</p>
+
+<p><strong>Exercice 3 :</strong> u<sub>n+1</sub> = 1,03 u<sub>n</sub> → géométrique q = 1,03. u<sub>n</sub> = 2000 × 1,03<sup>n</sup>. On veut 2000 × 1,03<sup>n</sup> > 3000 → 1,03<sup>n</sup> > 1,5 → n > ln(1,5)/ln(1,03) ≈ 13,7 → <strong>n = 14 ans</strong>.</p>
+
+<p><strong>Exercice 4 :</strong> P(A) = 0,7×0,8 + 0,3×0,3 = 0,56 + 0,09 = 0,65. P<sub>A</sub>(F) = P(F∩A)/P(A) = 0,56/0,65 ≈ <strong>0,862</strong>.</p>
+</div>
+
+<!-- ─── BB2 ─── -->
+<div class="bb">
+<h3>📝 BAC BLANC N°2 — Durée : 2h</h3>
+
+<p><strong>Exercice 1 (5 pts) — Exponentielle</strong><br>
+Soit f(x) = (x+2)e<sup>x</sup>.<br>
+1) Calculer f'(x).<br>
+2) Étudier les variations de f.<br>
+3) Calculer f(−3) et f(0). En déduire que f s'annule sur [−3, 0].</p>
+
+<p><strong>Exercice 2 (6 pts) — Trigonométrie</strong><br>
+1) Résoudre sur [0, 2π] : cos(x) = −√3/2.<br>
+2) Résoudre sur [0, 2π] : 2cos²(x) − 1 = 0.<br>
+3) Simplifier cos(π/3 + x) + cos(π/3 − x).</p>
+
+<p><strong>Exercice 3 (4 pts) — Produit scalaire</strong><br>
+A(2,1), B(5,5), C(−1,4).<br>
+1) Calculer AB⃗·AC⃗ et en déduire l'angle BAC (arrondi au degré).<br>
+2) Le triangle ABC est-il rectangle ?</p>
+
+<p><strong>Exercice 4 (5 pts) — Suites</strong><br>
+u₀ = 10, u<sub>n+1</sub> = 0,5u<sub>n</sub> + 3.<br>
+1) Calculer u₁, u₂, u₃.<br>
+2) Poser v<sub>n</sub> = u<sub>n</sub> − 6. Montrer que (v<sub>n</sub>) est géométrique.<br>
+3) Exprimer u<sub>n</sub>. Que vaut lim u<sub>n</sub> ?</p>
+</div>
+
+<div class="E">
+<h4>✅ Corrigé — Bac Blanc N°2</h4>
+
+<p><strong>Ex 1 :</strong> f' = e<sup>x</sup> + (x+2)e<sup>x</sup> = (x+3)e<sup>x</sup>. e<sup>x</sup> > 0 → signe de f' = signe de x+3. f décroissante sur ]−∞,−3], croissante sur [−3,+∞[. Min en x=−3 : f(−3) = −e<sup>−3</sup> ≈ −0,05. f(0) = 2 > 0. f(−3) < 0 < f(0) → par le TVI, f s'annule sur [−3, 0].</p>
+
+<p><strong>Ex 2 :</strong> 1) cos x = −√3/2 → x = 5π/6 ou x = 7π/6. 2) 2cos²x − 1 = 0 → cos²x = 1/2 → cos x = ±√2/2 → x = π/4, 3π/4, 5π/4, 7π/4. 3) cos(π/3+x) + cos(π/3−x) = 2cos(π/3)cos(x) = 2 × ½ × cos x = <strong>cos x</strong>.</p>
+
+<p><strong>Ex 3 :</strong> AB⃗=(3,4), AC⃗=(−3,3). AB⃗·AC⃗ = −9+12 = 3. ‖AB⃗‖ = 5, ‖AC⃗‖ = 3√2. cos(BAC) = 3/(5×3√2) = 1/(5√2) ≈ 0,141. BAC ≈ <strong>82°</strong>. Pas rectangle (aucun produit scalaire nul, à vérifier pour les 3 sommets).</p>
+
+<p><strong>Ex 4 :</strong> u₁=8, u₂=7, u₃=6,5. v<sub>n+1</sub> = u<sub>n+1</sub>−6 = 0,5u<sub>n</sub>+3−6 = 0,5(u<sub>n</sub>−6) = 0,5v<sub>n</sub>. Géom q=0,5. v₀=4. v<sub>n</sub>=4×0,5<sup>n</sup>. <strong>u<sub>n</sub> = 4×0,5<sup>n</sup> + 6</strong>. lim 0,5<sup>n</sup> = 0 → <strong>lim u<sub>n</sub> = 6</strong>.</p>
+</div>
+
+<!-- ─── BB3 ─── -->
+<div class="bb">
+<h3>📝 BAC BLANC N°3 — Durée : 2h</h3>
+
+<p><strong>Exercice 1 (6 pts) — Étude complète</strong><br>
+f(x) = −x³ + 3x + 2.<br>
+1) Limites en ±∞. 2) f'(x), signe, tableau de variations. 3) f admet-elle un maximum ? 4) Montrer que f(x) = 0 admet exactement 3 solutions. 5) Équation de la tangente en x = 1.</p>
+
+<p><strong>Exercice 2 (5 pts) — Probabilités & VA</strong><br>
+Un sac contient 4 jetons rouges (gain 3 €), 3 bleus (gain 1 €), 3 noirs (perte 2 €). On tire un jeton.<br>
+1) Loi de probabilité de X (gain). 2) E(X), V(X). 3) Le jeu est-il favorable ? 4) On joue 100 fois. Gain moyen espéré ?</p>
+
+<p><strong>Exercice 3 (5 pts) — Géométrie repérée</strong><br>
+A(−1,2), B(3,4), C(5,0).<br>
+1) Montrer que le triangle est isocèle. 2) Équation de la médiatrice de [AB]. 3) Coordonnées du centre du cercle circonscrit.</p>
+
+<p><strong>Exercice 4 (4 pts) — Exponentielle</strong><br>
+Résoudre : 1) e<sup>2x</sup> − 5e<sup>x</sup> + 6 = 0 (poser X = e<sup>x</sup>). 2) e<sup>x</sup> ≥ 4.</p>
+</div>
+
+<div class="E">
+<h4>✅ Corrigé — Bac Blanc N°3</h4>
+
+<p><strong>Ex 1 :</strong> lim<sub>−∞</sub> = +∞, lim<sub>+∞</sub> = −∞. f' = −3x²+3 = −3(x²−1) = −3(x−1)(x+1). f'>0 sur ]−1,1[. f(−1) = 1−3+2 = 0, f(1) = −1+3+2 = 4. Max = 4 en x=1. f(−1)=0 (racine), f change de signe autour de x=1 (positif) et tend vers −∞ → 2 autres racines. Total : <strong>3 solutions</strong>. Tangente en 1 : f(1)=4, f'(1)=0 → <strong>y = 4</strong> (tangente horizontale).</p>
+
+<p><strong>Ex 2 :</strong> P(X=3)=4/10, P(X=1)=3/10, P(X=−2)=3/10. E(X) = 12/10+3/10−6/10 = 9/10 = <strong>0,9 €</strong>. E(X²) = 36/10+3/10+12/10 = 51/10 = 5,1. V = 5,1−0,81 = 4,29. Jeu favorable (E > 0). Gain sur 100 parties ≈ 100×0,9 = <strong>90 €</strong>.</p>
+
+<p><strong>Ex 3 :</strong> AB = √(16+4) = √20. BC = √(4+16) = √20. AB = BC → isocèle en B. Milieu de AB : I(1,3). Pente AB = 2/4 = 1/2. Pente médiatrice = −2. Médiatrice : y−3 = −2(x−1) → <strong>y = −2x+5</strong>. Centre : intersection des médiatrices de AB et BC. Milieu BC : J(4,2), pente BC = −4/2 = −2, médiatrice : y−2 = ½(x−4) → y = x/2. Système : −2x+5 = x/2 → x = 2, y = 1. Centre : <strong>(2, 1)</strong>.</p>
+
+<p><strong>Ex 4 :</strong> 1) X²−5X+6 = 0 → X=2 ou X=3. e<sup>x</sup>=2 → x=ln 2. e<sup>x</sup>=3 → x=ln 3. S={<strong>ln 2, ln 3</strong>}. 2) e<sup>x</sup> ≥ 4 → x ≥ <strong>ln 4 = 2 ln 2</strong>.</p>
+</div>
+
+<!-- ─── BB4 ─── -->
+<div class="bb">
+<h3>📝 BAC BLANC N°4 — Durée : 2h</h3>
+
+<p><strong>Exercice 1 (6 pts) — Second degré + Dérivation</strong><br>
+Un agriculteur veut clôturer un enclos rectangulaire de 60 m de périmètre.<br>
+1) Si x est la largeur, exprimer la longueur puis l'aire A(x) en fonction de x.<br>
+2) Étudier les variations de A. Quelles dimensions maximisent l'aire ?<br>
+3) Quelle est l'aire maximale ?</p>
+
+<p><strong>Exercice 2 (5 pts) — Trigonométrie + Produit scalaire</strong><br>
+1) Montrer que cos(2x) + 2sin²(x) = 1.<br>
+2) u⃗(cos θ, sin θ) et v⃗(cos α, sin α). Calculer u⃗·v⃗ et en déduire une formule de cos(θ−α).</p>
+
+<p><strong>Exercice 3 (5 pts) — Suite + Somme</strong><br>
+u₁ = 2 et u<sub>n+1</sub> = u<sub>n</sub> + 4.<br>
+1) Nature ? Terme général u<sub>n</sub> (attention : premier terme u₁).<br>
+2) Calculer S = u₁ + u₂ + … + u₅₀.<br>
+3) À partir de quel rang u<sub>n</sub> > 1000 ?</p>
+
+<p><strong>Exercice 4 (4 pts) — Probabilités</strong><br>
+On répète 3 fois une épreuve de Bernoulli avec p = 0,4.<br>
+1) Combien d'issues possibles ? 2) P(exactement 2 succès). 3) P(au moins 1 succès).</p>
+</div>
+
+<div class="E">
+<h4>✅ Corrigé — Bac Blanc N°4</h4>
+
+<p><strong>Ex 1 :</strong> Périmètre 2(x+L)=60 → L=30−x. A(x) = x(30−x) = −x²+30x. A'(x) = −2x+30 = 0 → x=15. A''=−2<0 → max. L = 30−15 = 15 → <strong>carré 15×15</strong>. A<sub>max</sub> = <strong>225 m²</strong>.</p>
+
+<p><strong>Ex 2 :</strong> 1) cos(2x) = 1−2sin²x → cos(2x)+2sin²x = 1−2sin²x+2sin²x = <strong>1</strong>. ✓ 2) u⃗·v⃗ = cosθ·cosα + sinθ·sinα. Mais aussi u⃗·v⃗ = ‖u⃗‖·‖v⃗‖·cos(θ−α) = 1×1×cos(θ−α). Donc <strong>cos(θ−α) = cosθ cosα + sinθ sinα</strong>.</p>
+
+<p><strong>Ex 3 :</strong> Arithmétique r=4. u<sub>n</sub> = u₁ + (n−1)×4 = 4n−2. S = 50×(u₁+u₅₀)/2 = 50×(2+198)/2 = 50×100 = <strong>5 000</strong>. u<sub>n</sub> > 1000 → 4n−2 > 1000 → n > 250,5 → <strong>n = 251</strong>.</p>
+
+<p><strong>Ex 4 :</strong> 2³ = <strong>8 issues</strong>. P(X=2) = C(3,2)×0,4²×0,6 = 3×0,16×0,6 = <strong>0,288</strong>. P(X≥1) = 1−P(X=0) = 1−0,6³ = 1−0,216 = <strong>0,784</strong>.</p>
+</div>
+
+<p style="text-align:center;margin-top:40px;color:var(--g600);font-style:italic;">Bon courage ! 💪</p>
+
+
+
+<div class="part" style="background:#7c3aed;">EXERCICES SUPPLÉMENTAIRES — Types variés</div>
+
+<h2>Calcul littéral & Fractions algébriques</h2>
+<div class="E">
+  <h4>✏️ Exercices intensifs</h4>
+  <p><strong>Ex 1 :</strong> Simplifier (x²−1)/(x+1) pour x ≠ −1.</p>
+  <div class="C"><strong>Rép :</strong> (x−1)(x+1)/(x+1) = <strong>x − 1</strong>.</div>
+  <p><strong>Ex 2 :</strong> Calculer 2/(x+1) + 3/(x−1). Dénominateur commun.</p>
+  <div class="C"><strong>Rép :</strong> [2(x−1)+3(x+1)] / (x²−1) = <strong>(5x+1)/(x²−1)</strong>.</div>
+  <p><strong>Ex 3 :</strong> Factoriser x²+4x+4−9y².</p>
+  <div class="C"><strong>Rép :</strong> (x+2)²−(3y)² = <strong>(x+2+3y)(x+2−3y)</strong>.</div>
+  <p><strong>Ex 4 :</strong> Développer (x+1)(x−1)(x+2).</p>
+  <div class="C"><strong>Rép :</strong> (x²−1)(x+2) = <strong>x³+2x²−x−2</strong>.</div>
+  <p><strong>Ex 5 :</strong> Factoriser x³−x.</p>
+  <div class="C"><strong>Rép :</strong> x(x²−1) = <strong>x(x−1)(x+1)</strong>.</div>
+  <p><strong>Ex 6 :</strong> Simplifier (x²−5x+6)/(x²−4).</p>
+  <div class="C"><strong>Rép :</strong> (x−2)(x−3)/[(x−2)(x+2)] = <strong>(x−3)/(x+2)</strong> pour x ≠ 2.</div>
+</div>
+
+<h2>Équations & Inéquations avancées</h2>
+<div class="E">
+  <h4>✏️ Exercices intensifs</h4>
+  <p><strong>Ex 1 :</strong> Résoudre (2x−1)/3 = (x+4)/2.</p>
+  <div class="C"><strong>Rép :</strong> 2(2x−1) = 3(x+4) → 4x−2 = 3x+12 → <strong>x = 14</strong>.</div>
+  <p><strong>Ex 2 :</strong> Résoudre 3(x−2)+4 < 2(x+1)−5.</p>
+  <div class="C"><strong>Rép :</strong> 3x−6+4 < 2x+2−5 → 3x−2 < 2x−3 → <strong>x < −1</strong>.</div>
+  <p><strong>Ex 3 :</strong> Résoudre (x+1)/(x−2) = 3 (x ≠ 2).</p>
+  <div class="C"><strong>Rép :</strong> x+1 = 3(x−2) → x+1 = 3x−6 → 7 = 2x → <strong>x = 7/2</strong>.</div>
+  <p><strong>Ex 4 :</strong> Résoudre 2|x−3|+1 = 7.</p>
+  <div class="C"><strong>Rép :</strong> |x−3| = 3. x−3 = 3 → x = 6. x−3 = −3 → x = 0. S = {<strong>0, 6</strong>}.</div>
+  <p><strong>Ex 5 :</strong> Rectangle : périmètre 38 cm, L = l + 5. Dimensions ?</p>
+  <div class="C"><strong>Rép :</strong> 2(l+l+5) = 38 → 4l = 28 → l = 7. L = 12. <strong>7 × 12 cm</strong>.</div>
+</div>
+
+<h2>🔍 Vrai/Faux — Testez vos réflexes</h2>
+<div class="E">
+  <h4>Répondre Vrai ou Faux et justifier</h4>
+  <p><strong>1.</strong> (a+b)² = a² + b².</p>
+  <div class="C"><strong>FAUX.</strong> (a+b)² = a² + <strong>2ab</strong> + b². Contre-exemple : (3+2)² = 25 ≠ 9+4 = 13.</div>
+  <p><strong>2.</strong> Si f'(a) = 0, alors f admet un extremum en a.</p>
+  <div class="C"><strong>FAUX.</strong> f'(a) = 0 est nécessaire mais pas suffisant. Exemple : f(x) = x³, f'(0) = 0 mais pas d'extremum en 0 (point d'inflexion).</div>
+  <p><strong>3.</strong> √(a²) = a pour tout réel a.</p>
+  <div class="C"><strong>FAUX.</strong> √(a²) = |a|. Si a = −3, √(9) = 3 ≠ −3.</div>
+  <p><strong>4.</strong> e^(a+b) = e^a + e^b.</p>
+  <div class="C"><strong>FAUX.</strong> e^(a+b) = e^a <strong>×</strong> e^b. Contre-exemple : e^(1+1) = e² ≈ 7,39 mais e+e ≈ 5,44.</div>
+  <p><strong>5.</strong> Deux événements incompatibles sont indépendants.</p>
+  <div class="C"><strong>FAUX.</strong> C'est l'inverse ! Si A ∩ B = ∅, alors P(A∩B) = 0 ≠ P(A)·P(B) en général. Ils sont très dépendants.</div>
+  <p><strong>6.</strong> Si u<sub>n+1</sub> > u<sub>n</sub> pour tout n, alors lim u<sub>n</sub> = +∞.</p>
+  <div class="C"><strong>FAUX.</strong> Une suite croissante peut converger si elle est majorée. Exemple : u<sub>n</sub> = 1 − 1/n est croissante mais converge vers 1.</div>
+  <p><strong>7.</strong> cos(a−b) = cos a − cos b.</p>
+  <div class="C"><strong>FAUX.</strong> cos(a−b) = cos a cos b + sin a sin b.</div>
+  <p><strong>8.</strong> La dérivée de 1/x est −1/x.</p>
+  <div class="C"><strong>FAUX.</strong> (1/x)' = <strong>−1/x²</strong>, pas −1/x.</div>
+</div>
+
+<h2>🔎 Trouver l'erreur</h2>
+<div class="E">
+  <h4>Chaque calcul contient UNE erreur. La trouver et corriger.</h4>
+  <p><strong>1.</strong> « f(x) = x²−4x+3. f'(x) = 2x−4. f'(x) = 0 → x = 2. Donc f(2) = 4−8+3 = −1 est un <em>maximum</em>. »</p>
+  <div class="C"><strong>Erreur :</strong> C'est un <strong>minimum</strong>, pas un maximum (a = 1 > 0, la parabole est tournée vers le haut).</div>
+  <p><strong>2.</strong> « (u/v)' = u'/v'. Avec u = x², v = x+1 : (x²/(x+1))' = 2x/1 = 2x. »</p>
+  <div class="C"><strong>Erreur :</strong> La formule est (u'v−uv')/v² = (2x(x+1)−x²)/(x+1)² = <strong>(x²+2x)/(x+1)²</strong>.</div>
+  <p><strong>3.</strong> « Suite u₀ = 1000, q = 1,03. u₁₀ = 1000 + 10 × 0,03 = 1000,3. »</p>
+  <div class="C"><strong>Erreur :</strong> C'est une suite géométrique, pas arithmétique ! u₁₀ = 1000 × 1,03¹⁰ ≈ <strong>1 343,92</strong>.</div>
+  <p><strong>4.</strong> « P(A∪B) = P(A) + P(B) = 0,6 + 0,5 = 1,1. »</p>
+  <div class="C"><strong>Erreur :</strong> Il faut retrancher P(A∩B). P(A∪B) = P(A)+P(B)−P(A∩B). De plus, une probabilité ne peut pas dépasser 1.</div>
+  <p><strong>5.</strong> « sin(π/3) = 1/2. »</p>
+  <div class="C"><strong>Erreur :</strong> sin(π/3) = <strong>√3/2</strong> ≈ 0,866. C'est cos(π/3) qui vaut 1/2.</div>
+</div>
+
+<h2>💡 Problèmes concrets</h2>
+<div class="E">
+  <h4>✏️ Problèmes de mise en situation</h4>
+  <p><strong>Ex 1 :</strong> Un capital de 5 000 € est placé à 3 % annuel. Écrire C(n) et trouver quand le capital dépasse 7 000 €.</p>
+  <div class="C"><strong>Rép :</strong> C(n) = 5000 × 1,03ⁿ. 1,03ⁿ > 1,4 → n > ln(1,4)/ln(1,03) ≈ 11,4. <strong>Après 12 ans</strong>.</div>
+  <p><strong>Ex 2 :</strong> Test médical : sensibilité 95 %, spécificité 90 %, prévalence 1 %. P(malade | test +) ?</p>
+  <div class="C"><strong>Rép :</strong> P(+) = 0,01×0,95 + 0,99×0,10 = 0,1085. P(M|+) = 0,0095/0,1085 ≈ <strong>8,8 %</strong> (seulement !).</div>
+  <p><strong>Ex 3 :</strong> Un taxi facture 3 € de prise en charge + 1,50 €/km. f(x) = ? Pour 12 km ?</p>
+  <div class="C"><strong>Rép :</strong> f(x) = 1,5x + 3. f(12) = 18 + 3 = <strong>21 €</strong>.</div>
+  <p><strong>Ex 4 :</strong> Programme de calcul : n → ×3 → +6 → ÷3 → −n. Résultat ?</p>
+  <div class="C"><strong>Rép :</strong> (3n+6)/3 − n = n+2−n = <strong>2</strong>. Toujours 2, quel que soit n.</div>
+</div>
+
+<h2>🐍 Algorithmique Python</h2>
+<div class="E">
+  <h4>✏️ Exercices de programmation</h4>
+  <p><strong>Ex 1 :</strong> Écrire un algorithme qui calcule la somme 1 + 2 + … + n.</p>
+  <div class="C"><strong>Rép :</strong><pre style="background:var(--rl);padding:12px;border-radius:8px;font-family:monospace;">def somme(n):
+    S = 0
+    for i in range(1, n+1):
+        S += i
+    return S</pre></div>
+  <p><strong>Ex 2 :</strong> Écrire une fonction qui teste si un nombre est premier.</p>
+  <div class="C"><strong>Rép :</strong><pre style="background:var(--rl);padding:12px;border-radius:8px;font-family:monospace;">def premier(n):
+    if n < 2: return False
+    for d in range(2, int(n**0.5)+1):
+        if n % d == 0: return False
+    return True</pre></div>
+  <p><strong>Ex 3 :</strong> Prix après n augmentations de 5 % (départ 100 €). Trouver n pour dépasser 200 €.</p>
+  <div class="C"><strong>Rép :</strong><pre style="background:var(--rl);padding:12px;border-radius:8px;font-family:monospace;">P = 100
+n = 0
+while P <= 200:
+    P *= 1.05
+    n += 1
+print(n)  # n = 15</pre></div>
+  <p><strong>Ex 4 :</strong> Compter les diviseurs d'un entier n.</p>
+  <div class="C"><strong>Rép :</strong><pre style="background:var(--rl);padding:12px;border-radius:8px;font-family:monospace;">def nb_div(n):
+    c = 0
+    for d in range(1, n+1):
+        if n % d == 0: c += 1
+    return c</pre></div>
+</div>
+
+<p style="text-align:center;margin-top:40px;color:var(--g600);font-style:italic;">Bon courage pour le bac ! 💪</p>
+
+<div class="part" style="background:#f59e0b;">PYTHON — Programmation Première</div>
+
+<h2>Python — Algorithmes de Première</h2>
+
+<h3>Suites par récurrence</h3>
+<pre style="background:var(--g50);padding:16px;border-radius:8px;font-family:monospace;">
+# Suite arithmético-géométrique
+u = 10  # u_0
+for n in range(20):
+    print(f"u_{n} = {u:.4f}")
+    u = 0.8 * u + 6
+# Converge vers 30
+</pre>
+
+<h3>Dichotomie</h3>
+<pre style="background:var(--g50);padding:16px;border-radius:8px;font-family:monospace;">
+# Trouver x tel que f(x) = 0 sur [a, b]
+def f(x):
+    return x**3 - 2*x - 5
+
+a, b = 2, 3
+for _ in range(50):  # 50 itérations → précision 10^-15
+    m = (a + b) / 2
+    if f(a) * f(m) <= 0:
+        b = m
+    else:
+        a = m
+print(f"Racine ≈ {m:.10f}")  # ≈ 2.0945514815
+</pre>
+
+<h3>Dérivée numérique approchée</h3>
+<pre style="background:var(--g50);padding:16px;border-radius:8px;font-family:monospace;">
+def derivee(f, x, h=1e-8):
+    return (f(x+h) - f(x)) / h
+
+import math
+print(derivee(math.sin, 0))   # ≈ 1.0 = cos(0) ✓
+print(derivee(math.exp, 1))   # ≈ e ≈ 2.718 ✓
+</pre>
+
+<h3>Simulation de probabilités conditionnelles</h3>
+<pre style="background:var(--g50);padding:16px;border-radius:8px;font-family:monospace;">
+from random import random
+
+# Test médical : sensibilité 95%, spécificité 90%, prévalence 1%
+N = 100000
+malades_positifs = 0
+total_positifs = 0
+for _ in range(N):
+    malade = random() < 0.01
+    if malade:
+        positif = random() < 0.95  # sensibilité
+    else:
+        positif = random() < 0.10  # 1 - spécificité
+    if positif:
+        total_positifs += 1
+        if malade:
+            malades_positifs += 1
+print(f"P(malade|positif) ≈ {malades_positifs/total_positifs:.3f}")  # ≈ 0.088
+</pre>
+
+<div class="E">
+  <h4>✏️ Exercices Python</h4>
+  <p><strong>Ex 1 :</strong> Écrire une fonction qui calcule le discriminant et les racines d'un trinôme ax²+bx+c.</p>
+  <div class="C"><strong>Rép :</strong><pre style="background:var(--rl);padding:12px;border-radius:8px;font-family:monospace;">import math
+def trinome(a, b, c):
+    delta = b**2 - 4*a*c
+    if delta > 0:
+        return (-b-math.sqrt(delta))/(2*a), (-b+math.sqrt(delta))/(2*a)
+    elif delta == 0:
+        return -b/(2*a),
+    else:
+        return "Pas de racine réelle"</pre></div>
+  <p><strong>Ex 2 :</strong> Trouver le plus petit n tel que 1+1/2+1/3+…+1/n > 10.</p>
+  <div class="C"><strong>Rép :</strong><pre style="background:var(--rl);padding:12px;border-radius:8px;font-family:monospace;">S, n = 0, 0
+while S <= 10:
+    n += 1
+    S += 1/n
+print(n)  # 12367</pre></div>
+  <p><strong>Ex 3 ⭐ :</strong> Tracer f(x) = sin(x) sur [−2π, 2π] avec matplotlib.</p>
+  <div class="C"><strong>Rép :</strong><pre style="background:var(--rl);padding:12px;border-radius:8px;font-family:monospace;">import numpy as np, matplotlib.pyplot as plt
+x = np.linspace(-2*np.pi, 2*np.pi, 1000)
+plt.plot(x, np.sin(x))
+plt.grid(); plt.axhline(0,color='k'); plt.show()</pre></div>
+  <p><strong>Ex 4 ⭐⭐ :</strong> Méthode de Newton pour résoudre f(x) = 0.</p>
+  <div class="C"><strong>Rép :</strong><pre style="background:var(--rl);padding:12px;border-radius:8px;font-family:monospace;">def newton(f, fp, x0, n=20):
+    x = x0
+    for _ in range(n):
+        x = x - f(x)/fp(x)
+    return x
+# Exemple : x² - 2 = 0 → √2
+print(newton(lambda x: x**2-2, lambda x: 2*x, 1))  # 1.4142135...</pre></div>
+</div>
+
+</body>
+</html>

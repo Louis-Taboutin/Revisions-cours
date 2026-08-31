@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maths 4ème — Cours complet + Exercices</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+  :root{--b:#1a56db;--bl:#e8effc;--g:#047857;--gl:#ecfdf5;--o:#c2410c;--ol:#fff7ed;--r:#b91c1c;--rl:#fef2f2;--p:#7c3aed;--pl:#f5f3ff;--t:#0f766e;--tl:#f0fdfa;--g50:#f9fafb;--g200:#e5e7eb;--g600:#4b5563;--g800:#1f2937;}
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{font-family:'Inter',sans-serif;color:var(--g800);line-height:1.8;background:#fff;max-width:920px;margin:0 auto;padding:40px 30px 80px;}
+  h1{font-size:2rem;text-align:center;color:var(--b);margin-bottom:6px;}
+  .sub{text-align:center;color:var(--g600);margin-bottom:40px;}
+  h2{font-size:1.45rem;color:var(--b);border-bottom:3px solid var(--b);padding-bottom:6px;margin:50px 0 20px;}
+  h3{font-size:1.15rem;color:var(--g800);margin:26px 0 10px;padding-left:12px;border-left:4px solid var(--b);}
+  p{margin-bottom:12px;}
+  .f{background:var(--bl);border:1px solid #bfdbfe;border-radius:8px;padding:14px 20px;margin:16px 0;text-align:center;font-weight:500;}
+  .d{background:var(--gl);border-left:4px solid var(--g);border-radius:0 8px 8px 0;padding:14px 20px;margin:16px 0;} .d strong{color:var(--g);}
+  .w{background:var(--ol);border-left:4px solid var(--o);border-radius:0 8px 8px 0;padding:14px 20px;margin:16px 0;} .w strong{color:var(--o);}
+  .dm{background:var(--tl);border-left:4px solid var(--t);border-radius:0 8px 8px 0;padding:14px 20px;margin:16px 0;} .dm strong{color:var(--t);}
+  .ex{background:var(--pl);border-left:4px solid var(--p);border-radius:0 8px 8px 0;padding:14px 20px;margin:16px 0;}
+  .E{background:var(--g50);border:1px solid var(--g200);border-radius:10px;padding:20px 24px;margin:20px 0;} .E h4{color:var(--r);margin-top:0;}
+  .C{background:var(--rl);border-radius:8px;padding:14px 20px;margin-top:12px;} .C strong{color:var(--r);}
+  table{width:100%;border-collapse:collapse;margin:16px 0;font-size:.95rem;}
+  th,td{border:1px solid var(--g200);padding:10px 14px;text-align:center;}
+  th{background:var(--bl);font-weight:600;color:var(--b);}
+  .part{background:var(--b);color:#fff;text-align:center;padding:20px;border-radius:10px;margin:60px 0 30px;font-size:1.35rem;font-weight:700;}
+  @media print{.part{break-before:page;}.E{break-inside:avoid;}}
+</style>
+</head>
+<body>
+<h1>Mathématiques — 4ème</h1>
+<p class="sub">Cours complet avec démonstrations + Exercices corrigés</p>
+
+<div class="part">PARTIE 1 — NOMBRES & CALCULS</div>
+
+<h2 id="c1">Chapitre 1 — Nombres relatifs : multiplication et division</h2>
+
+<h3>1.1 Règle des signes</h3>
+<div class="f">(+) × (+) = (+) &nbsp;|&nbsp; (−) × (−) = (+)<br>(+) × (−) = (−) &nbsp;|&nbsp; (−) × (+) = (−)</div>
+<div class="f">Même signe → produit <strong>positif</strong>. Signes différents → produit <strong>négatif</strong>.</div>
+
+<div class="dm"><strong>Pourquoi (−1) × (−1) = +1 :</strong><br>
+On sait que (−1) + (+1) = 0. Multiplions les deux côtés par (−1) :<br>
+(−1) × (−1) + (−1) × (+1) = (−1) × 0 = 0.<br>
+Or (−1) × (+1) = −1. Donc (−1) × (−1) + (−1) = 0, soit (−1) × (−1) = +1. ∎</div>
+
+<h3>1.2 Produit de plusieurs facteurs</h3>
+<div class="d"><strong>Règle :</strong> On multiplie les valeurs absolues, puis on compte le nombre de signes négatifs. Nombre pair de « − » → résultat positif. Nombre impair → résultat négatif.</div>
+
+<div class="ex"><strong>Exemples :</strong> (−2) × (−3) × (+4) = +24 (2 signes −, pair → +). (−1) × (−2) × (−3) = −6 (3 signes −, impair → −).</div>
+
+<h3>1.3 Division de relatifs</h3>
+<div class="f">Même règle des signes que la multiplication.<br>
+(−12) ÷ (+4) = −3 &nbsp;|&nbsp; (−15) ÷ (−3) = +5</div>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 :</strong> (−5) × (+7).</p><div class="C"><strong>Rép :</strong> <strong>−35</strong>.</div>
+  <p><strong>Ex 2 :</strong> (−4) × (−9).</p><div class="C"><strong>Rép :</strong> <strong>+36</strong>.</div>
+  <p><strong>Ex 3 :</strong> (−2)³.</p><div class="C"><strong>Rép :</strong> (−2)×(−2)×(−2) = 4×(−2) = <strong>−8</strong> (exposant impair → négatif).</div>
+  <p><strong>Ex 4 :</strong> (−3)² et −3².</p><div class="C"><strong>Rép :</strong> (−3)² = <strong>9</strong>. −3² = −(3²) = <strong>−9</strong>. Attention à la différence !</div>
+  <p><strong>Ex 5 ⭐ :</strong> (−1)¹⁰⁰ et (−1)¹⁰¹.</p><div class="C"><strong>Rép :</strong> 100 pair → <strong>+1</strong>. 101 impair → <strong>−1</strong>.</div>
+  <p><strong>Ex 6 ⭐ :</strong> Calculer A = (−2) × 5 × (−3) × (−1) × 4.</p><div class="C"><strong>Rép :</strong> Valeurs absolues : 2×5×3×1×4 = 120. Trois signes −, impair → <strong>−120</strong>.</div>
+  <p><strong>Ex 7 ⭐⭐ :</strong> Trouver x tel que (−3) × x = 15.</p><div class="C"><strong>Rép :</strong> x = 15 ÷ (−3) = <strong>−5</strong>.</div>
+  <p><strong>Ex 8 :</strong> (−6) ÷ (−2).</p><div class="C"><strong>Rép :</strong> <strong>+3</strong>.</div>
+  <p><strong>Ex 9 :</strong> (−2)⁴ et (−2)⁵.</p><div class="C"><strong>Rép :</strong> <strong>+16</strong> et <strong>−32</strong>.</div>
+  <p><strong>Ex 10 ⭐ :</strong> Calculer (−1)²⁰ + (−1)²¹.</p><div class="C"><strong>Rép :</strong> 1 + (−1) = <strong>0</strong>.</div>
+  <p><strong>Ex 11 ⭐ :</strong> Signe de (−3)×(+2)×(−4)×(−1)×(+5) ?</p><div class="C"><strong>Rép :</strong> 3 signes −, impair → <strong>négatif</strong>. Valeur : −120.</div>
+  <p><strong>Ex 12 ⭐⭐ :</strong> Trouver tous les entiers x tels que x² = 25.</p><div class="C"><strong>Rép :</strong> x = <strong>5 ou −5</strong>.</div>
+</div>
+
+<h2 id="c2">Chapitre 2 — Fractions : multiplication et division</h2>
+
+<h3>2.1 Multiplication</h3>
+<div class="f">a/b × c/d = (a × c) / (b × d)</div>
+<div class="ex"><strong>Exemples :</strong> 3/5 × 2/7 = 6/35. 4/9 × 3/8 = 12/72 = 1/6 (on simplifie par 12).</div>
+
+<div class="w"><strong>Astuce :</strong> Simplifier <strong>avant</strong> de multiplier. 4/9 × 3/8 : on simplifie 4 et 8 par 4 (→1/2), et 3 et 9 par 3 (→1/3). Résultat direct : 1/6.</div>
+
+<h3>2.2 Division</h3>
+<div class="f">a/b ÷ c/d = a/b × d/c &nbsp;&nbsp;(on multiplie par l'inverse)</div>
+
+<div class="dm"><strong>Justification :</strong> Diviser par c/d revient à chercher x tel que x × c/d = a/b. On multiplie les deux côtés par d/c : x = a/b × d/c. ∎</div>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 :</strong> 2/3 × 5/7.</p><div class="C"><strong>Rép :</strong> <strong>10/21</strong>.</div>
+  <p><strong>Ex 2 :</strong> 4/5 ÷ 2/3.</p><div class="C"><strong>Rép :</strong> 4/5 × 3/2 = 12/10 = <strong>6/5</strong>.</div>
+  <p><strong>Ex 3 :</strong> 7/12 × 8/21 (simplifier avant).</p><div class="C"><strong>Rép :</strong> 7 et 21 → ÷7 (1 et 3). 8 et 12 → ÷4 (2 et 3). 1/3 × 2/3 = <strong>2/9</strong>.</div>
+  <p><strong>Ex 4 ⭐ :</strong> Calculer A = 2/3 × 9/4 ÷ 3/2.</p><div class="C"><strong>Rép :</strong> 2/3 × 9/4 = 18/12 = 3/2. Puis 3/2 ÷ 3/2 = <strong>1</strong>.</div>
+  <p><strong>Ex 5 ⭐⭐ :</strong> Résoudre (3/4) × x = 9/8.</p><div class="C"><strong>Rép :</strong> x = 9/8 × 4/3 = <strong>3/2</strong>.</div>
+  <p><strong>Ex 6 :</strong> (−2/3) × (6/5).</p><div class="C"><strong>Rép :</strong> −12/15 = <strong>−4/5</strong>.</div>
+  <p><strong>Ex 7 ⭐ :</strong> Calculer 1/2 + 1/3 × 1/4.</p><div class="C"><strong>Rép :</strong> Priorité à × : 1/2 + 1/12 = 6/12 + 1/12 = <strong>7/12</strong>.</div>
+  <p><strong>Ex 8 ⭐ :</strong> Inverse de 2/5 ? Vérifier.</p><div class="C"><strong>Rép :</strong> <strong>5/2</strong>. Vérif : 2/5 × 5/2 = 10/10 = 1 ✓.</div>
+  <p><strong>Ex 9 ⭐⭐ :</strong> Simplifier (3/4)² ÷ (9/16).</p><div class="C"><strong>Rép :</strong> 9/16 ÷ 9/16 = <strong>1</strong>.</div>
+</div>
+
+<h2 id="c3">Chapitre 3 — Puissances</h2>
+
+<h3>3.1 Définition</h3>
+<div class="f">a<sup>n</sup> = a × a × … × a &nbsp;(n facteurs) &nbsp;|&nbsp; a<sup>1</sup> = a &nbsp;|&nbsp; a<sup>0</sup> = 1 (pour a ≠ 0)</div>
+
+<h3>3.2 Puissances négatives</h3>
+<div class="f">a<sup>−n</sup> = 1 / a<sup>n</sup></div>
+<div class="ex"><strong>Exemples :</strong> 2<sup>−3</sup> = 1/8. 10<sup>−2</sup> = 0,01. 5<sup>−1</sup> = 1/5 = 0,2.</div>
+
+<h3>3.3 Règles de calcul</h3>
+<div class="f">a<sup>n</sup> × a<sup>m</sup> = a<sup>n+m</sup> &nbsp;|&nbsp; a<sup>n</sup> / a<sup>m</sup> = a<sup>n−m</sup> &nbsp;|&nbsp; (a<sup>n</sup>)<sup>m</sup> = a<sup>n×m</sup> &nbsp;|&nbsp; (a×b)<sup>n</sup> = a<sup>n</sup> × b<sup>n</sup></div>
+
+<div class="dm"><strong>Démonstration de a<sup>n</sup> × a<sup>m</sup> = a<sup>n+m</sup> :</strong><br>
+a<sup>n</sup> × a<sup>m</sup> = (a×a×…×a) × (a×a×…×a) = a×a×…×a avec n+m facteurs = a<sup>n+m</sup>. ∎</div>
+
+<div class="dm"><strong>Démonstration de a<sup>0</sup> = 1 :</strong><br>
+a<sup>n</sup> × a<sup>0</sup> = a<sup>n+0</sup> = a<sup>n</sup>. Donc a<sup>0</sup> = a<sup>n</sup>/a<sup>n</sup> = 1. ∎</div>
+
+<h3>3.4 Notation scientifique</h3>
+<div class="f">a × 10<sup>n</sup> avec 1 ≤ a < 10</div>
+<div class="ex"><strong>Exemples :</strong> 45 000 = 4,5 × 10⁴. 0,00032 = 3,2 × 10<sup>−4</sup>. Distance Terre-Soleil ≈ 1,5 × 10⁸ km.</div>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 :</strong> Calculer 3⁴ et 2⁵.</p><div class="C"><strong>Rép :</strong> 3⁴ = <strong>81</strong>. 2⁵ = <strong>32</strong>.</div>
+  <p><strong>Ex 2 :</strong> Simplifier 5³ × 5⁴ / 5².</p><div class="C"><strong>Rép :</strong> 5<sup>3+4−2</sup> = <strong>5⁵ = 3 125</strong>.</div>
+  <p><strong>Ex 3 :</strong> Écrire en notation scientifique : 72 300 et 0,0056.</p><div class="C"><strong>Rép :</strong> <strong>7,23 × 10⁴</strong> et <strong>5,6 × 10<sup>−3</sup></strong>.</div>
+  <p><strong>Ex 4 ⭐ :</strong> Simplifier (2³)² × 2⁻⁴.</p><div class="C"><strong>Rép :</strong> 2⁶ × 2⁻⁴ = 2² = <strong>4</strong>.</div>
+  <p><strong>Ex 5 ⭐ :</strong> Calculer (3 × 10⁴) × (2 × 10⁻²).</p><div class="C"><strong>Rép :</strong> 6 × 10² = <strong>600</strong>.</div>
+  <p><strong>Ex 6 ⭐⭐ :</strong> Combien d'atomes pour 1 mm ?</p><div class="C"><strong>Rép :</strong> 10<sup>−3</sup> / (1,2×10<sup>−10</sup>) ≈ <strong>8,3 × 10⁶</strong>.</div>
+  <p><strong>Ex 7 :</strong> Écrire 0,00045 et 123 000 en notation scientifique.</p><div class="C"><strong>Rép :</strong> <strong>4,5 × 10<sup>−4</sup></strong> et <strong>1,23 × 10⁵</strong>.</div>
+  <p><strong>Ex 8 ⭐ :</strong> Calculer (5×10³)² .</p><div class="C"><strong>Rép :</strong> 25 × 10⁶ = <strong>2,5 × 10⁷</strong>.</div>
+  <p><strong>Ex 9 ⭐ :</strong> Simplifier 4⁵ × 4⁻³ / 4.</p><div class="C"><strong>Rép :</strong> 4<sup>5−3−1</sup> = 4¹ = <strong>4</strong>.</div>
+  <p><strong>Ex 10 ⭐⭐ :</strong> Masse Terre ≈ 6×10²⁴ kg, masse fourmi ≈ 10⁻⁶ kg. Combien de fourmis pour égaler la Terre ?</p><div class="C"><strong>Rép :</strong> 6×10²⁴ / 10⁻⁶ = <strong>6 × 10³⁰</strong> fourmis.</div>
+</div>
+
+<div class="part">PARTIE 2 — ALGÈBRE</div>
+
+<h2 id="c4">Chapitre 4 — Calcul littéral</h2>
+
+<h3>4.1 Développer</h3>
+<div class="f">Simple : k(a + b) = ka + kb<br>Double : (a+b)(c+d) = ac + ad + bc + bd</div>
+
+<div class="dm"><strong>Démonstration de la distributivité :</strong><br>
+k(a+b) représente k groupes de (a+b). Chaque groupe contient a et b, donc au total on a k×a + k×b = ka + kb. ∎</div>
+
+<h3>4.2 Réduire</h3>
+<div class="d"><strong>Réduire :</strong> Regrouper les termes de même nature (les termes en x² ensemble, les termes en x ensemble, les constantes ensemble).</div>
+<div class="ex"><strong>Exemple :</strong> 5x² − 3x + 2x² + 7x − 4 = (5+2)x² + (−3+7)x − 4 = <strong>7x² + 4x − 4</strong>.</div>
+
+<h3>4.3 Factoriser</h3>
+<div class="d"><strong>Factoriser :</strong> Écrire une somme sous forme de produit en trouvant le <strong>facteur commun</strong>.</div>
+<div class="ex"><strong>Exemples :</strong> 6x + 15 = 3(2x + 5). 4x² − 12x = 4x(x − 3). 2x(x+1) + 3(x+1) = (x+1)(2x+3).</div>
+
+<h3>4.4 Tester une égalité</h3>
+<div class="d"><strong>Méthode :</strong> Pour vérifier si une expression est correcte pour une valeur de x, on remplace x par cette valeur et on calcule chaque membre.</div>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 :</strong> Développer 5(3x − 2).</p><div class="C"><strong>Rép :</strong> <strong>15x − 10</strong>.</div>
+  <p><strong>Ex 2 :</strong> Développer (2x + 3)(x − 4).</p><div class="C"><strong>Rép :</strong> 2x²−8x+3x−12 = <strong>2x² − 5x − 12</strong>.</div>
+  <p><strong>Ex 3 :</strong> Réduire 3x − 7 + 5x + 2 − x.</p><div class="C"><strong>Rép :</strong> (3+5−1)x + (−7+2) = <strong>7x − 5</strong>.</div>
+  <p><strong>Ex 4 :</strong> Factoriser 8x + 20.</p><div class="C"><strong>Rép :</strong> <strong>4(2x + 5)</strong>.</div>
+  <p><strong>Ex 5 ⭐ :</strong> Factoriser 6x² − 9x.</p><div class="C"><strong>Rép :</strong> <strong>3x(2x − 3)</strong>.</div>
+  <p><strong>Ex 6 ⭐ :</strong> Développer et réduire (x+5)(x−3) − (x+1)².</p><div class="C"><strong>Rép :</strong> (x²+2x−15) − (x²+2x+1) = <strong>−16</strong>. Le résultat est constant !</div>
+  <p><strong>Ex 7 ⭐⭐ :</strong> Factoriser (3x−1)(x+2) + (3x−1)(2x−5).</p><div class="C"><strong>Rép :</strong> = <strong>3(3x−1)(x−1)</strong>.</div>
+  <p><strong>Ex 8 :</strong> Développer −2(3x − 4).</p><div class="C"><strong>Rép :</strong> <strong>−6x + 8</strong>.</div>
+  <p><strong>Ex 9 :</strong> Réduire 2x² + 5x − 3x² + x − 7.</p><div class="C"><strong>Rép :</strong> <strong>−x² + 6x − 7</strong>.</div>
+  <p><strong>Ex 10 ⭐ :</strong> Développer (x + 1)(x + 2)(x + 3). (Faire en deux étapes.)</p><div class="C"><strong>Rép :</strong> (x+1)(x+2) = x²+3x+2. Puis (x²+3x+2)(x+3) = x³+3x²+3x²+9x+2x+6 = <strong>x³+6x²+11x+6</strong>.</div>
+  <p><strong>Ex 11 ⭐⭐ :</strong> Montrer que pour tout x : (x+1)² − (x−1)² = 4x.</p><div class="C"><strong>Rép :</strong> (x²+2x+1) − (x²−2x+1) = 4x ✓. Ou par a²−b² : [(x+1)−(x−1)][(x+1)+(x−1)] = 2 × 2x = 4x. ∎</div>
+</div>
+
+<h2 id="c5">Chapitre 5 — Équations du premier degré</h2>
+
+<h3>5.1 Définition</h3>
+<div class="d"><strong>Équation :</strong> Égalité contenant une inconnue x. Résoudre = trouver la ou les valeurs de x qui rendent l'égalité vraie.</div>
+
+<h3>5.2 Méthode de résolution</h3>
+<div class="d"><strong>Principe :</strong> On peut ajouter, soustraire, multiplier ou diviser les deux membres par le <strong>même nombre</strong> (non nul pour ×÷). Le but est d'isoler x d'un côté.</div>
+
+<div class="ex"><strong>Exemple détaillé :</strong><br>
+5x − 3 = 2x + 9<br>
+5x − 2x = 9 + 3 &nbsp;(on met les x à gauche, les nombres à droite)<br>
+3x = 12<br>
+x = 4</div>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 :</strong> 3x + 7 = 22.</p><div class="C"><strong>Rép :</strong> 3x = 15 → <strong>x = 5</strong>.</div>
+  <p><strong>Ex 2 :</strong> 4x − 5 = 2x + 11.</p><div class="C"><strong>Rép :</strong> 2x = 16 → <strong>x = 8</strong>.</div>
+  <p><strong>Ex 3 :</strong> 7 − 3x = x + 3.</p><div class="C"><strong>Rép :</strong> 7−3 = x+3x → 4 = 4x → <strong>x = 1</strong>.</div>
+  <p><strong>Ex 4 ⭐ :</strong> 2(3x − 1) = 5x + 4.</p><div class="C"><strong>Rép :</strong> 6x − 2 = 5x + 4 → x = <strong>6</strong>.</div>
+  <p><strong>Ex 5 ⭐ :</strong> (x+3)/2 = 5.</p><div class="C"><strong>Rép :</strong> x+3 = 10 → <strong>x = 7</strong>.</div>
+  <p><strong>Ex 6 ⭐⭐ :</strong> Paul = triple de Léa. Dans 10 ans, double. Âges ?</p><div class="C"><strong>Rép :</strong> Léa <strong>10 ans</strong>, Paul <strong>30 ans</strong>.</div>
+  <p><strong>Ex 7 :</strong> x/3 = 7.</p><div class="C"><strong>Rép :</strong> <strong>x = 21</strong>.</div>
+  <p><strong>Ex 8 :</strong> 3(2x + 1) = 2(x − 3) + 1.</p><div class="C"><strong>Rép :</strong> 6x+3 = 2x−6+1 → 4x = −8 → <strong>x = −2</strong>.</div>
+  <p><strong>Ex 9 ⭐ :</strong> Un rectangle a un périmètre de 34 cm. Sa longueur dépasse sa largeur de 3 cm. Dimensions ?</p><div class="C"><strong>Rép :</strong> L = l+3. 2(l+3+l)=34 → 2l+3=17 → l=7, L=10. <strong>10 cm × 7 cm</strong>.</div>
+  <p><strong>Ex 10 ⭐⭐ :</strong> 2/(x−1) = 3 (x ≠ 1).</p><div class="C"><strong>Rép :</strong> 2 = 3(x−1) → 2 = 3x−3 → 3x=5 → <strong>x = 5/3</strong>.</div>
+</div>
+
+<div class="part">PARTIE 3 — GÉOMÉTRIE</div>
+
+<h2 id="c6">Chapitre 6 — Théorème de Pythagore</h2>
+
+<h3>6.1 Énoncé</h3>
+<div class="d"><strong>Théorème de Pythagore :</strong> Si ABC est un triangle <strong>rectangle en A</strong>, alors BC² = AB² + AC². L'hypoténuse (BC) est le côté le plus long, opposé à l'angle droit.</div>
+
+<div class="dm"><strong>Démonstration (par les aires) :</strong><br>
+On construit un carré de côté (a+b) et on place 4 copies du triangle rectangle (côtés a, b, hypoténuse c) dans les coins. Le carré extérieur a pour aire (a+b)². Il contient un carré central de côté c (aire c²) et les 4 triangles (aire totale 4 × ab/2 = 2ab).<br>
+(a+b)² = c² + 2ab → a² + 2ab + b² = c² + 2ab → <strong>a² + b² = c²</strong>. ∎</div>
+
+<h3>6.2 Applications</h3>
+<div class="ex"><strong>Calculer l'hypoténuse :</strong> AB = 6, AC = 8. BC² = 36 + 64 = 100. BC = 10.<br>
+<strong>Calculer un côté :</strong> BC = 13, AB = 5. AC² = 169 − 25 = 144. AC = 12.</div>
+
+<h3>6.3 Réciproque</h3>
+<div class="d"><strong>Réciproque :</strong> Si BC² = AB² + AC², alors le triangle est rectangle en A.</div>
+
+<div class="ex"><strong>Exemple :</strong> Triangle de côtés 7, 24, 25. 7² + 24² = 49 + 576 = 625 = 25². <strong>Rectangle</strong> (hypoténuse = 25).</div>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 :</strong> Triangle rectangle, côtés de l'angle droit : 5 et 12. Hypoténuse ?</p><div class="C"><strong>Rép :</strong> √(25+144) = √169 = <strong>13</strong>.</div>
+  <p><strong>Ex 2 :</strong> Hypoténuse = 10, un côté = 6. L'autre côté ?</p><div class="C"><strong>Rép :</strong> √(100−36) = √64 = <strong>8</strong>.</div>
+  <p><strong>Ex 3 :</strong> Triangle de côtés 8, 15, 17. Rectangle ?</p><div class="C"><strong>Rép :</strong> 8²+15² = 64+225 = 289 = 17². <strong>Oui</strong>.</div>
+  <p><strong>Ex 4 ⭐ :</strong> Un mât de 12 m est maintenu par un câble fixé au sol à 5 m du pied. Longueur du câble ?</p><div class="C"><strong>Rép :</strong> √(144+25) = √169 = <strong>13 m</strong>.</div>
+  <p><strong>Ex 5 ⭐ :</strong> Une échelle de 5 m est posée contre un mur, son pied est à 3 m du mur. À quelle hauteur touche-t-elle le mur ?</p><div class="C"><strong>Rép :</strong> √(25−9) = √16 = <strong>4 m</strong>.</div>
+  <p><strong>Ex 6 ⭐⭐ :</strong> Diagonale d'un rectangle 8×6 et d'un pavé 3×4×12.</p>
+  <div class="C"><strong>Rép :</strong> Rectangle : <strong>10 cm</strong>. Pavé : <strong>13 cm</strong>.</div>
+  <p><strong>Ex 7 :</strong> Triangle de côtés 6, 8, 11. Rectangle ?</p><div class="C"><strong>Rép :</strong> 6²+8² = 100 ≠ 121 = 11². <strong>Non</strong>.</div>
+  <p><strong>Ex 8 ⭐ :</strong> Un carré a une diagonale de 10 cm. Côté ?</p><div class="C"><strong>Rép :</strong> c² + c² = 100 → 2c² = 100 → c = √50 = <strong>5√2 ≈ 7,07 cm</strong>.</div>
+  <p><strong>Ex 9 ⭐ :</strong> Distance entre A(1,2) et B(4,6).</p><div class="C"><strong>Rép :</strong> AB = √(9+16) = <strong>5</strong>.</div>
+  <p><strong>Ex 10 ⭐⭐ :</strong> Un triangle a des côtés 3√2, 4√2 et √50. Rectangle ?</p><div class="C"><strong>Rép :</strong> (3√2)²+(4√2)² = 18+32 = 50 = (√50)². <strong>Oui, rectangle</strong>.</div>
+</div>
+
+<h2 id="c7">Chapitre 7 — Translations et rotations</h2>
+
+<h3>7.1 Translation</h3>
+<div class="d"><strong>Translation de vecteur AB⃗ :</strong> Chaque point M est envoyé sur M' tel que MM' a même direction, même sens et même longueur que AB. On note M' = t<sub>AB⃗</sub>(M).</div>
+<div class="f">Conserve : longueurs, angles, parallélisme, aires.</div>
+
+<h3>7.2 Rotation</h3>
+<div class="d"><strong>Rotation de centre O et d'angle α :</strong> Chaque point M est envoyé sur M' tel que OM = OM' et l'angle (OM, OM') = α.</div>
+<div class="f">Conserve : longueurs, angles, aires.</div>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 :</strong> A(2,3) subit une translation de vecteur (4, −1). Image ?</p><div class="C"><strong>Rép :</strong> A' = (2+4, 3−1) = <strong>(6, 2)</strong>.</div>
+  <p><strong>Ex 2 ⭐ :</strong> Quelle rotation envoie le nord sur l'est ?</p><div class="C"><strong>Rép :</strong> Rotation de <strong>90° dans le sens horaire</strong> (ou −90°).</div>
+  <p><strong>Ex 3 ⭐⭐ :</strong> Un triangle équilatéral ABC. La rotation de centre A d'angle 60° envoie B sur quel point ?</p><div class="C"><strong>Rép :</strong> Sur <strong>C</strong> (car AB = AC et l'angle BAC = 60°).</div>
+</div>
+
+<h2 id="c8">Chapitre 8 — Statistiques</h2>
+
+<h3>8.1 Moyenne pondérée</h3>
+<div class="f">x̄ = (n₁x₁ + n₂x₂ + … + n<sub>k</sub>x<sub>k</sub>) / (n₁ + n₂ + … + n<sub>k</sub>)</div>
+
+<h3>8.2 Médiane</h3>
+<div class="d"><strong>Médiane :</strong> Valeur qui partage la série ordonnée en deux moitiés de même effectif. Si n est impair : valeur du milieu. Si n est pair : moyenne des deux valeurs centrales.</div>
+
+<h3>8.3 Étendue</h3>
+<div class="f">Étendue = valeur maximale − valeur minimale</div>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 :</strong> Notes (coeff 1) : 8, 12, 15, 9, 16. Moyenne ?</p><div class="C"><strong>Rép :</strong> (8+12+15+9+16)/5 = 60/5 = <strong>12</strong>.</div>
+  <p><strong>Ex 2 :</strong> Notes pondérées : 10 (coeff 2), 14 (coeff 3), 8 (coeff 1). Moyenne ?</p><div class="C"><strong>Rép :</strong> (20+42+8)/6 = 70/6 ≈ <strong>11,67</strong>.</div>
+  <p><strong>Ex 3 ⭐ :</strong> Série ordonnée : 3, 5, 7, 8, 12, 15. Médiane ?</p><div class="C"><strong>Rép :</strong> 6 valeurs (pair), médiane = (7+8)/2 = <strong>7,5</strong>.</div>
+  <p><strong>Ex 4 ⭐⭐ :</strong> Un élève a 11, 13 et 9 aux trois premiers contrôles (coeff 1). Quelle note doit-il obtenir au 4ᵉ contrôle (coeff 2) pour avoir 12 de moyenne ?</p>
+  <div class="C"><strong>Rép :</strong> (11+13+9+2x)/(1+1+1+2) = 12 → 33+2x = 60 → 2x = 27 → x = <strong>13,5</strong>.</div>
+</div>
+
+<p style="text-align:center;margin-top:40px;color:var(--g600);font-style:italic;">Fin du programme de 4ème — Bon courage ! 💪</p>
+
+<div class="part">PARTIE 4 — COMPLÉMENTS</div>
+
+<h2 id="c9">Chapitre 9 — Cosinus d'un angle</h2>
+
+<h3>9.1 Définition</h3>
+<div class="f">Dans un triangle rectangle : cos(α) = côté adjacent / hypoténuse</div>
+
+<div class="ex"><strong>Exemple :</strong> Hypoténuse = 10, angle = 40°. Côté adjacent = 10 × cos 40° ≈ 10 × 0,766 ≈ 7,66.</div>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 :</strong> Triangle rectangle, hypoténuse 13, angle 50°. Côté adjacent ?</p><div class="C"><strong>Rép :</strong> 13 × cos 50° ≈ 13 × 0,643 ≈ <strong>8,36</strong>.</div>
+  <p><strong>Ex 2 ⭐ :</strong> Adjacent = 6, hypoténuse = 10. Trouver l'angle.</p><div class="C"><strong>Rép :</strong> cos α = 6/10 = 0,6 → α = arccos(0,6) ≈ <strong>53,1°</strong>.</div>
+  <p><strong>Ex 3 ⭐⭐ :</strong> Une rampe d'accès fait un angle de 8° avec l'horizontale et mesure 6 m. Hauteur ?</p><div class="C"><strong>Rép :</strong> h = 6 × sin 8° ≈ 6 × 0,139 ≈ <strong>0,83 m</strong>. (On utilise sin ici car h est le côté opposé.)</div>
+</div>
+
+<h2 id="c10">Chapitre 10 — Volumes : pyramide, cône, sphère</h2>
+
+<h3>10.1 Formules</h3>
+<div class="f">Pyramide : V = (1/3) × Aire base × h &nbsp;|&nbsp; Cône : V = (1/3) × πr² × h<br>
+Sphère : V = (4/3)πr³ &nbsp;|&nbsp; Aire sphère = 4πr²</div>
+
+<div class="dm"><strong>Pourquoi le 1/3 :</strong> On peut montrer que 3 pyramides identiques remplissent exactement un prisme de même base et même hauteur (pour une pyramide particulière). Par extension, V<sub>pyramide</sub> = V<sub>prisme</sub>/3 = Aire × h / 3. ∎</div>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 :</strong> Pyramide à base carrée (côté 6 cm), hauteur 10 cm. Volume ?</p><div class="C"><strong>Rép :</strong> (1/3) × 36 × 10 = <strong>120 cm³</strong>.</div>
+  <p><strong>Ex 2 :</strong> Cône de rayon 3 cm, hauteur 7 cm. Volume ?</p><div class="C"><strong>Rép :</strong> (1/3)×π×9×7 = 21π ≈ <strong>65,97 cm³</strong>.</div>
+  <p><strong>Ex 3 ⭐ :</strong> Volume d'une boule de rayon 6 cm.</p><div class="C"><strong>Rép :</strong> (4/3)×π×216 = 288π ≈ <strong>904,8 cm³</strong>.</div>
+  <p><strong>Ex 4 ⭐⭐ :</strong> Un cône et un cylindre ont même rayon 4 cm et même hauteur 9 cm. Rapport des volumes ?</p><div class="C"><strong>Rép :</strong> V<sub>cône</sub>/V<sub>cyl</sub> = (1/3)πr²h / πr²h = <strong>1/3</strong>.</div>
+</div>
+
+<h2 id="c11">Chapitre 11 — Probabilités</h2>
+
+<h3>11.1 Expériences aléatoires</h3>
+<div class="f">P(A) = nombre de cas favorables / nombre total &nbsp;|&nbsp; P(Ā) = 1 − P(A)</div>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 :</strong> On tire une carte dans un jeu de 32. P(roi) ? P(cœur) ?</p><div class="C"><strong>Rép :</strong> P(roi) = 4/32 = <strong>1/8</strong>. P(cœur) = 8/32 = <strong>1/4</strong>.</div>
+  <p><strong>Ex 2 ⭐ :</strong> On lance 2 dés. P(double) ? P(somme = 7) ?</p><div class="C"><strong>Rép :</strong> P(double) = 6/36 = <strong>1/6</strong>. P(somme 7) = 6/36 = <strong>1/6</strong>.</div>
+</div>
+
+<h2 id="c12">Chapitre 12 — Proportionnalité : vitesse et débit</h2>
+
+<h3>12.1 Vitesse</h3>
+<div class="f">v = d / t &nbsp;|&nbsp; d = v × t &nbsp;|&nbsp; t = d / v</div>
+<div class="ex"><strong>Exemple :</strong> 180 km en 3 h → v = 180/3 = 60 km/h. À 80 km/h pendant 2h30 = 2,5 h → d = 200 km.</div>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 :</strong> 240 km en 4 h. Vitesse moyenne ?</p><div class="C"><strong>Rép :</strong> <strong>60 km/h</strong>.</div>
+  <p><strong>Ex 2 ⭐ :</strong> À 90 km/h, combien de temps pour faire 315 km ?</p><div class="C"><strong>Rép :</strong> 315/90 = <strong>3,5 h = 3h30</strong>.</div>
+</div>
+
+
+
+<div class="part" style="background:#f59e0b;">SCRATCH — Algorithmes</div>
+
+<h2>Scratch/Python — Algorithmes de 4ème</h2>
+
+<h3>Programme de calcul</h3>
+<div class="d"><strong>Traduire un programme de calcul :</strong><br>
+« Choisir un nombre → multiplier par 3 → ajouter 6 → diviser par 3 → soustraire le nombre de départ »<br>
+Résultat : (3n+6)/3 − n = n+2−n = <strong>2</strong>. Toujours 2 !</div>
+
+<h3>Test de divisibilité</h3>
+<pre style="background:var(--g50);padding:16px;border-radius:8px;font-family:monospace;">
+# En Scratch : « Si (reste de n/d = 0) alors dire "divisible" »
+# En Python :
+n = int(input("Nombre : "))
+d = int(input("Diviseur : "))
+if n % d == 0:
+    print(f"{n} est divisible par {d}")
+else:
+    print(f"Non, reste = {n % d}")
+</pre>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 :</strong> Programme : n → ×2 → +5 → ×3 → −15 → ÷6. Simplifier.</p>
+  <div class="C"><strong>Rép :</strong> (3(2n+5)−15)/6 = (6n+15−15)/6 = 6n/6 = <strong>n</strong>. On retrouve le nombre de départ !</div>
+  <p><strong>Ex 2 ⭐ :</strong> Écrire un programme Scratch qui vérifie si un triangle est rectangle (entrées : 3 côtés).</p>
+  <div class="C"><strong>Rép :</strong> Trier les côtés (c le plus grand). Si c² = a² + b² alors dire « Rectangle » sinon dire « Pas rectangle ».</div>
+  <p><strong>Ex 3 ⭐⭐ :</strong> Programme conjecture de Goldbach : vérifier que tout nombre pair ≥ 4 est somme de 2 premiers.</p>
+  <div class="C"><strong>Rép :</strong> Pour n pair, tester tous les premiers p ≤ n. Si n−p est aussi premier → trouvé.</div>
+</div>
+
+</body>
+</html>

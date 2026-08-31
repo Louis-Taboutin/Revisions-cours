@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maths 6ème — Cours complet + Exercices</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+  :root{--b:#1a56db;--bl:#e8effc;--g:#047857;--gl:#ecfdf5;--o:#c2410c;--ol:#fff7ed;--r:#b91c1c;--rl:#fef2f2;--p:#7c3aed;--pl:#f5f3ff;--t:#0f766e;--tl:#f0fdfa;--g50:#f9fafb;--g200:#e5e7eb;--g600:#4b5563;--g800:#1f2937;}
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{font-family:'Inter',sans-serif;color:var(--g800);line-height:1.8;background:#fff;max-width:920px;margin:0 auto;padding:40px 30px 80px;}
+  h1{font-size:2rem;text-align:center;color:var(--b);margin-bottom:6px;}
+  .sub{text-align:center;color:var(--g600);margin-bottom:40px;}
+  h2{font-size:1.45rem;color:var(--b);border-bottom:3px solid var(--b);padding-bottom:6px;margin:50px 0 20px;}
+  h3{font-size:1.15rem;color:var(--g800);margin:26px 0 10px;padding-left:12px;border-left:4px solid var(--b);}
+  p{margin-bottom:12px;}
+  .f{background:var(--bl);border:1px solid #bfdbfe;border-radius:8px;padding:14px 20px;margin:16px 0;text-align:center;font-weight:500;}
+  .d{background:var(--gl);border-left:4px solid var(--g);border-radius:0 8px 8px 0;padding:14px 20px;margin:16px 0;} .d strong{color:var(--g);}
+  .w{background:var(--ol);border-left:4px solid var(--o);border-radius:0 8px 8px 0;padding:14px 20px;margin:16px 0;} .w strong{color:var(--o);}
+  .dm{background:var(--tl);border-left:4px solid var(--t);border-radius:0 8px 8px 0;padding:14px 20px;margin:16px 0;} .dm strong{color:var(--t);}
+  .ex{background:var(--pl);border-left:4px solid var(--p);border-radius:0 8px 8px 0;padding:14px 20px;margin:16px 0;}
+  .E{background:var(--g50);border:1px solid var(--g200);border-radius:10px;padding:20px 24px;margin:20px 0;} .E h4{color:var(--r);margin-top:0;}
+  .C{background:var(--rl);border-radius:8px;padding:14px 20px;margin-top:12px;} .C strong{color:var(--r);}
+  table{width:100%;border-collapse:collapse;margin:16px 0;font-size:.95rem;}
+  th,td{border:1px solid var(--g200);padding:10px 14px;text-align:center;}
+  th{background:var(--bl);font-weight:600;color:var(--b);}
+  .part{background:var(--b);color:#fff;text-align:center;padding:20px;border-radius:10px;margin:60px 0 30px;font-size:1.35rem;font-weight:700;}
+  @media print{.part{break-before:page;}.E{break-inside:avoid;}}
+</style>
+</head>
+<body>
+<h1>Mathématiques — 6ème</h1>
+<p class="sub">Cours complet avec démonstrations + Exercices corrigés</p>
+
+<div class="part">PARTIE 1 — NOMBRES & CALCULS</div>
+
+<h2 id="c1">Chapitre 1 — Nombres entiers</h2>
+
+<h3>1.1 Écriture des nombres</h3>
+<div class="d"><strong>Numération de position :</strong> Dans notre système décimal (base 10), chaque chiffre a une valeur qui dépend de sa position. Dans 4 527 : 4 milliers + 5 centaines + 2 dizaines + 7 unités.</div>
+
+<h3>1.2 Opérations</h3>
+<div class="d"><strong>Priorités opératoires :</strong> On effectue d'abord les <strong>parenthèses</strong>, puis les <strong>multiplications et divisions</strong> (de gauche à droite), puis les <strong>additions et soustractions</strong>.</div>
+
+<div class="ex"><strong>Exemples :</strong><br>
+3 + 4 × 5 = 3 + 20 = <strong>23</strong> (et non 35 !)<br>
+(3 + 4) × 5 = 7 × 5 = <strong>35</strong> (les parenthèses changent tout)<br>
+20 − 3 × 2 + 8 = 20 − 6 + 8 = <strong>22</strong></div>
+
+<h3>1.3 Division euclidienne</h3>
+<div class="f">a = b × q + r &nbsp;&nbsp;avec 0 ≤ r < b<br>dividende = diviseur × quotient + reste</div>
+
+<div class="dm"><strong>Explication :</strong> « Combien de fois 12 rentre dans 157 ? » 12 × 13 = 156, il reste 157 − 156 = 1. Donc 157 = 12 × 13 + 1. Le reste est toujours plus petit que le diviseur.</div>
+
+<div class="d"><strong>Divisibilité :</strong> a est divisible par b si le reste de la division de a par b est 0 (r = 0).</div>
+
+<h3>1.4 Critères de divisibilité</h3>
+<table>
+  <tr><th>Divisible par</th><th>Critère</th><th>Exemple</th></tr>
+  <tr><td>2</td><td>Chiffre des unités pair (0, 2, 4, 6, 8)</td><td>1 234 : oui (4 pair)</td></tr>
+  <tr><td>3</td><td>Somme des chiffres divisible par 3</td><td>567 : 5+6+7=18 → oui</td></tr>
+  <tr><td>4</td><td>Les 2 derniers chiffres forment un multiple de 4</td><td>1 316 : 16÷4=4 → oui</td></tr>
+  <tr><td>5</td><td>Se termine par 0 ou 5</td><td>2 345 : oui</td></tr>
+  <tr><td>9</td><td>Somme des chiffres divisible par 9</td><td>567 : 18÷9=2 → oui</td></tr>
+  <tr><td>10</td><td>Se termine par 0</td><td>2 340 : oui</td></tr>
+</table>
+
+<div class="dm"><strong>Pourquoi le critère de divisibilité par 3 fonctionne :</strong><br>
+Prenons 567 = 5×100 + 6×10 + 7. Or 100 = 99+1 et 10 = 9+1, donc :<br>
+567 = 5×(99+1) + 6×(9+1) + 7 = (5×99 + 6×9) + (5+6+7).<br>
+Le premier terme est toujours divisible par 3 (car 99 et 9 le sont). Donc 567 est divisible par 3 si et seulement si 5+6+7 = 18 l'est. ∎</div>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 :</strong> Calculer 7 + 3 × 4 − 2.</p>
+  <div class="C"><strong>Rép :</strong> 7 + 12 − 2 = <strong>17</strong>.</div>
+  <p><strong>Ex 2 :</strong> Calculer (15 − 3) × (4 + 2).</p>
+  <div class="C"><strong>Rép :</strong> 12 × 6 = <strong>72</strong>.</div>
+  <p><strong>Ex 3 :</strong> Division euclidienne de 253 par 7.</p>
+  <div class="C"><strong>Rép :</strong> 7 × 36 = 252. 253 = 7 × 36 + 1. Quotient <strong>36</strong>, reste <strong>1</strong>.</div>
+  <p><strong>Ex 4 :</strong> 2 574 est-il divisible par 2 ? par 3 ? par 9 ? par 4 ?</p>
+  <div class="C"><strong>Rép :</strong> Par 2 : oui (4 pair). Par 3 : 2+5+7+4=18, oui. Par 9 : 18÷9=2, oui. Par 4 : 74÷4=18,5 → <strong>non</strong>.</div>
+  <p><strong>Ex 5 ⭐ :</strong> Trouver tous les nombres entre 100 et 110 divisibles par 3.</p>
+  <div class="C"><strong>Rép :</strong> 102 (1+0+2=3✓), 105 (1+0+5=6✓), 108 (1+0+8=9✓). → <strong>102, 105, 108</strong>.</div>
+  <p><strong>Ex 6 ⭐ :</strong> Quel est le plus grand multiple de 7 inférieur à 200 ?</p>
+  <div class="C"><strong>Rép :</strong> 200 ÷ 7 = 28,57… Donc 7 × 28 = <strong>196</strong>.</div>
+  <p><strong>Ex 7 ⭐⭐ :</strong> Ajouter des parenthèses pour rendre vrai : 3 + 5 × 2 − 1 = 15.</p>
+  <div class="C"><strong>Rép :</strong> Sans parenthèses : 3+10−1=12 ≠ 15. Essai : (3+5) × 2 − 1 = 16−1 = <strong>15 ✓</strong>.</div>
+  <p><strong>Ex 8 :</strong> 853 ÷ 9 (division euclidienne).</p>
+  <div class="C"><strong>Rép :</strong> 9×94=846. 853 = 9×94 + 7. Q=<strong>94</strong>, r=<strong>7</strong>.</div>
+  <p><strong>Ex 9 :</strong> Calculer 5 × (8 − 3) + 4 × 2.</p>
+  <div class="C"><strong>Rép :</strong> 5×5 + 8 = 25+8 = <strong>33</strong>.</div>
+  <p><strong>Ex 10 ⭐ :</strong> Trouver le plus petit nombre divisible à la fois par 3, 4 et 5.</p>
+  <div class="C"><strong>Rép :</strong> PPCM(3,4,5) = <strong>60</strong>.</div>
+  <p><strong>Ex 11 ⭐ :</strong> Un fleuriste a 84 roses. Il veut faire des bouquets de 6. Combien de bouquets ? Reste-t-il des roses ?</p>
+  <div class="C"><strong>Rép :</strong> 84÷6 = 14 exactement. <strong>14 bouquets</strong>, 0 reste.</div>
+  <p><strong>Ex 12 ⭐⭐ :</strong> La somme de deux entiers consécutifs est 85. Lesquels ?</p>
+  <div class="C"><strong>Rép :</strong> n + (n+1) = 85 → 2n = 84 → n = 42. Nombres : <strong>42 et 43</strong>.</div>
+</div>
+
+<h2 id="c2">Chapitre 2 — Nombres décimaux</h2>
+
+<h3>2.1 Écriture décimale</h3>
+<div class="d"><strong>Nombre décimal :</strong> Nombre qui peut s'écrire avec un nombre fini de chiffres après la virgule. Exemple : 3,14 ; 0,5 ; 12,007.</div>
+
+<div class="d"><strong>Lecture de position :</strong> Dans 45,307 :<br>
+4 = chiffre des dizaines. 5 = chiffre des unités. 3 = chiffre des dixièmes. 0 = chiffre des centièmes. 7 = chiffre des millièmes.</div>
+
+<h3>2.2 Comparer et ranger</h3>
+<div class="d"><strong>Méthode :</strong> On compare d'abord les parties entières, puis les dixièmes, puis les centièmes, etc. Attention : 3,5 > 3,49 car 5 dixièmes > 4 dixièmes.</div>
+
+<div class="w"><strong>Piège classique :</strong> 3,5 > 3,49 même si 49 > 5. C'est le <strong>chiffre des dixièmes</strong> qui compte d'abord (5 > 4), pas le nombre de chiffres après la virgule.</div>
+
+<h3>2.3 Opérations avec les décimaux</h3>
+<div class="d"><strong>Multiplication par 10, 100, 1000 :</strong> On décale la virgule vers la droite. 3,45 × 100 = 345. Division par 10, 100 : on décale vers la gauche. 567 ÷ 100 = 5,67.</div>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 :</strong> Ranger : 3,06 ; 3,6 ; 3,059 ; 3,1.</p>
+  <div class="C"><strong>Rép :</strong> <strong>3,059 < 3,06 < 3,1 < 3,6</strong>.</div>
+  <p><strong>Ex 2 :</strong> 45,7 × 100 = ? &nbsp;&nbsp; 0,023 × 1000 = ? &nbsp;&nbsp; 567,8 ÷ 10 = ?</p>
+  <div class="C"><strong>Rép :</strong> <strong>4 570</strong>. <strong>23</strong>. <strong>56,78</strong>.</div>
+  <p><strong>Ex 3 ⭐ :</strong> Encadrer 7,345 au dixième près.</p>
+  <div class="C"><strong>Rép :</strong> <strong>7,3 ≤ 7,345 < 7,4</strong>.</div>
+  <p><strong>Ex 4 ⭐ :</strong> Donner un ordre de grandeur de 4,87 × 21,3.</p>
+  <div class="C"><strong>Rép :</strong> ≈ 5 × 20 = <strong>100</strong> (exact : 103,731).</div>
+  <p><strong>Ex 5 :</strong> Calculer 3,5 + 2,47 et 10 − 3,82.</p>
+  <div class="C"><strong>Rép :</strong> <strong>5,97</strong> et <strong>6,18</strong>.</div>
+  <p><strong>Ex 6 ⭐ :</strong> Intercaler un nombre décimal entre 3,41 et 3,42.</p>
+  <div class="C"><strong>Rép :</strong> Par exemple <strong>3,415</strong> (il en existe une infinité).</div>
+  <p><strong>Ex 7 ⭐⭐ :</strong> 0,1 + 0,2 = 0,3. Vrai ou faux sur une calculatrice ? Pourquoi ?</p>
+  <div class="C"><strong>Rép :</strong> Mathématiquement <strong>vrai</strong>. Mais certaines calculatrices/ordinateurs affichent 0,30000000004 à cause des erreurs d'arrondi en binaire.</div>
+</div>
+
+<h2 id="c3">Chapitre 3 — Fractions</h2>
+
+<h3>3.1 Qu'est-ce qu'une fraction ?</h3>
+<div class="d"><strong>Fraction :</strong> a/b signifie « a parts d'un tout divisé en b parts égales ». a = numérateur, b = dénominateur. 3/4 = trois quarts = 0,75.</div>
+
+<h3>3.2 Fractions égales</h3>
+<div class="f">a/b = (a×k)/(b×k) pour tout k ≠ 0 &nbsp;&nbsp;(on multiplie ou divise num et dén par le même nombre)</div>
+
+<div class="dm"><strong>Justification :</strong> Multiplier numérateur et dénominateur par k revient à multiplier par k/k = 1. Or multiplier par 1 ne change pas la valeur : a/b × k/k = (ak)/(bk) = a/b. ∎</div>
+
+<div class="ex"><strong>Simplifier :</strong> 12/18 → on divise par 6 → 2/3. 45/60 → on divise par 15 → 3/4.</div>
+
+<h3>3.3 Comparer des fractions</h3>
+<div class="d"><strong>Même dénominateur :</strong> On compare les numérateurs. 5/7 > 3/7 car 5 > 3.<br>
+<strong>Dénominateurs différents :</strong> On met au même dénominateur. 2/3 vs 3/5 → 10/15 vs 9/15 → 2/3 > 3/5.</div>
+
+<h3>3.4 Fraction d'une quantité</h3>
+<div class="f">Prendre a/b de N = N × a/b = (N × a) / b</div>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 :</strong> Simplifier 24/36 et 35/49.</p>
+  <div class="C"><strong>Rép :</strong> 24/36 = <strong>2/3</strong> (÷12). 35/49 = <strong>5/7</strong> (÷7).</div>
+  <p><strong>Ex 2 :</strong> Comparer 5/8 et 7/12 (mettre au même dénominateur).</p>
+  <div class="C"><strong>Rép :</strong> PPCM(8,12) = 24. 5/8 = 15/24. 7/12 = 14/24. 15 > 14 → <strong>5/8 > 7/12</strong>.</div>
+  <p><strong>Ex 3 :</strong> Calculer les 3/5 de 45.</p>
+  <div class="C"><strong>Rép :</strong> 45 × 3/5 = 135/5 = <strong>27</strong>.</div>
+  <p><strong>Ex 4 ⭐ :</strong> Pierre mange 1/4 d'un gâteau, Marie mange 1/3 du reste. Quelle fraction du gâteau reste-t-il ?</p>
+  <div class="C"><strong>Rép :</strong> Reste après Pierre : 3/4. Marie mange 1/3 de 3/4 = 3/12 = 1/4. Il reste 3/4 − 1/4 = <strong>1/2</strong> du gâteau.</div>
+  <p><strong>Ex 5 ⭐⭐ :</strong> Trouver une fraction entre 1/3 et 1/2.</p>
+  <div class="C"><strong>Rép :</strong> 1/3 = 4/12, 1/2 = 6/12. <strong>5/12</strong> est entre les deux.</div>
+  <p><strong>Ex 6 :</strong> Écrire 0,75 sous forme de fraction irréductible.</p>
+  <div class="C"><strong>Rép :</strong> 75/100 = <strong>3/4</strong>.</div>
+  <p><strong>Ex 7 ⭐ :</strong> Les 2/5 des 30 élèves font du sport. Combien ?</p>
+  <div class="C"><strong>Rép :</strong> 30 × 2/5 = <strong>12 élèves</strong>.</div>
+  <p><strong>Ex 8 ⭐ :</strong> Comparer 4/7 et 5/9.</p>
+  <div class="C"><strong>Rép :</strong> 4/7 = 36/63, 5/9 = 35/63. <strong>4/7 > 5/9</strong>.</div>
+</div>
+
+<div class="part">PARTIE 2 — GÉOMÉTRIE</div>
+
+<h2 id="c4">Chapitre 4 — Droites et figures de base</h2>
+
+<h3>4.1 Vocabulaire</h3>
+<div class="d"><strong>Point :</strong> Position dans le plan, noté par une lettre majuscule (A, B, C).<br>
+<strong>Droite (AB) :</strong> Illimitée des deux côtés, passe par A et B.<br>
+<strong>Segment [AB] :</strong> Portion de droite limitée par A et B. Longueur = AB.<br>
+<strong>Demi-droite [AB) :</strong> Part de A, passe par B, illimitée du côté de B.</div>
+
+<h3>4.2 Positions relatives</h3>
+<div class="d"><strong>Droites sécantes :</strong> Se coupent en un point. <strong>Droites perpendiculaires :</strong> Se coupent en formant un angle droit (90°). <strong>Droites parallèles :</strong> Ne se coupent jamais.</div>
+
+<div class="dm"><strong>Propriété :</strong> Si deux droites sont perpendiculaires à une même troisième, alors elles sont parallèles entre elles. Si d₁ ⊥ d₃ et d₂ ⊥ d₃, alors d₁ // d₂. ∎</div>
+
+<h3>4.3 Cercle</h3>
+<div class="d"><strong>Cercle de centre O et rayon r :</strong> Ensemble de tous les points M tels que OM = r.<br>
+<strong>Diamètre :</strong> Segment passant par le centre, de longueur 2r.<br>
+<strong>Corde :</strong> Segment reliant deux points du cercle. Le diamètre est la plus grande corde.</div>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 :</strong> Vrai ou faux ? a) Un segment a deux extrémités. b) Une droite a une longueur. c) Deux points distincts définissent une unique droite.</p>
+  <div class="C"><strong>Rép :</strong> a) <strong>Vrai</strong>. b) <strong>Faux</strong> (une droite est infinie). c) <strong>Vrai</strong>.</div>
+  <p><strong>Ex 2 ⭐ :</strong> Tracer un triangle ABC tel que AB = 5 cm, BC = 4 cm, AC = 6 cm. Construire le cercle passant par A et B de centre le milieu M de [AB]. Quel est le diamètre de ce cercle ?</p>
+  <div class="C"><strong>Rép :</strong> M est le milieu de [AB], donc MA = MB = 2,5 cm. Rayon = 2,5 cm, diamètre = <strong>5 cm</strong> = AB.</div>
+</div>
+
+<h2 id="c5">Chapitre 5 — Angles</h2>
+
+<h3>5.1 Mesure d'un angle</h3>
+<div class="d"><strong>Angle :</strong> Portion de plan entre deux demi-droites de même origine (le sommet). Unité : le degré (°).</div>
+<table>
+  <tr><th>Type</th><th>Mesure</th></tr>
+  <tr><td>Angle nul</td><td>0°</td></tr>
+  <tr><td>Angle aigu</td><td>entre 0° et 90°</td></tr>
+  <tr><td>Angle droit</td><td>90°</td></tr>
+  <tr><td>Angle obtus</td><td>entre 90° et 180°</td></tr>
+  <tr><td>Angle plat</td><td>180°</td></tr>
+</table>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 :</strong> Classer : 45°, 120°, 90°, 15°, 180°, 95°.</p>
+  <div class="C"><strong>Rép :</strong> Aigus : 45°, 15°. Droit : 90°. Obtus : 120°, 95°. Plat : 180°.</div>
+  <p><strong>Ex 2 ⭐ :</strong> Deux angles sont complémentaires. L'un mesure 37°. L'autre ?</p>
+  <div class="C"><strong>Rép :</strong> 90° − 37° = <strong>53°</strong>.</div>
+</div>
+
+<h2 id="c6">Chapitre 6 — Symétrie axiale</h2>
+
+<h3>6.1 Définition</h3>
+<div class="d"><strong>Symétrique de M par rapport à (d) :</strong> M' tel que (d) est la <strong>médiatrice</strong> de [MM']. Autrement dit, (d) coupe [MM'] en son milieu et perpendiculairement.</div>
+
+<h3>6.2 Propriétés conservées</h3>
+<div class="f">La symétrie axiale conserve : les longueurs, les angles, l'alignement, le parallélisme.</div>
+
+<h3>6.3 Axes de symétrie des figures</h3>
+<table>
+  <tr><th>Figure</th><th>Nombre d'axes</th></tr>
+  <tr><td>Segment</td><td>2 (médiatrice + droite support)</td></tr>
+  <tr><td>Triangle isocèle</td><td>1 (médiatrice de la base)</td></tr>
+  <tr><td>Triangle équilatéral</td><td>3</td></tr>
+  <tr><td>Rectangle</td><td>2 (médiatrices des côtés)</td></tr>
+  <tr><td>Losange</td><td>2 (les diagonales)</td></tr>
+  <tr><td>Carré</td><td>4</td></tr>
+  <tr><td>Cercle</td><td>Infinité (tous les diamètres)</td></tr>
+</table>
+
+<h3>6.4 Médiatrice</h3>
+<div class="d"><strong>Médiatrice de [AB] :</strong> Droite perpendiculaire à [AB] en son milieu. C'est l'ensemble des points équidistants de A et B.</div>
+
+<div class="dm"><strong>Démonstration :</strong> Soit M un point de la médiatrice de [AB] et I le milieu de [AB].<br>
+Les triangles MIA et MIB sont rectangles en I, avec MI commun et IA = IB. Par Pythagore : MA² = MI² + IA² = MI² + IB² = MB². Donc MA = MB. ∎</div>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 :</strong> Un triangle isocèle ABC (AB = AC) a-t-il un axe de symétrie ? Si oui, lequel ?</p>
+  <div class="C"><strong>Rép :</strong> <strong>Oui</strong>, la médiatrice de [BC] (qui passe par A) est axe de symétrie.</div>
+  <p><strong>Ex 2 ⭐ :</strong> M est sur la médiatrice de [AB] avec MA = 5 cm. Que vaut MB ?</p>
+  <div class="C"><strong>Rép :</strong> MB = MA = <strong>5 cm</strong> (propriété de la médiatrice).</div>
+  <p><strong>Ex 3 ⭐⭐ :</strong> Un losange a-t-il un centre de symétrie ? Justifier.</p>
+  <div class="C"><strong>Rép :</strong> <strong>Oui</strong>, l'intersection des diagonales. C'est aussi un parallélogramme, et tout parallélogramme a un centre de symétrie (intersection des diagonales).</div>
+</div>
+
+<h2 id="c7">Chapitre 7 — Périmètres et aires</h2>
+
+<h3>7.1 Périmètres</h3>
+<div class="f">Rectangle : P = 2(L + l) &nbsp;|&nbsp; Carré : P = 4c &nbsp;|&nbsp; Cercle : P = 2πr</div>
+
+<h3>7.2 Aires</h3>
+<div class="f">Rectangle : A = L × l &nbsp;|&nbsp; Carré : A = c²<br>
+Triangle : A = b × h / 2 &nbsp;|&nbsp; Parallélogramme : A = b × h &nbsp;|&nbsp; Disque : A = πr²</div>
+
+<div class="dm"><strong>Démonstration de l'aire du triangle :</strong><br>
+Un parallélogramme de base b et hauteur h a pour aire b × h (on peut le découper et le réassembler en rectangle). Une diagonale du parallélogramme le coupe en deux triangles identiques. Donc l'aire d'un triangle = (b × h) / 2. ∎</div>
+
+<h3>7.3 Volumes</h3>
+<div class="f">Pavé droit : V = L × l × h &nbsp;|&nbsp; Cube : V = c³</div>
+
+<div class="w"><strong>Conversions :</strong> 1 L = 1 dm³ = 1 000 cm³. 1 m³ = 1 000 L.</div>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 :</strong> Périmètre et aire d'un rectangle de 8 cm par 5 cm.</p>
+  <div class="C"><strong>Rép :</strong> P = 2(8+5) = <strong>26 cm</strong>. A = 8×5 = <strong>40 cm²</strong>.</div>
+  <p><strong>Ex 2 :</strong> Aire d'un disque de diamètre 10 cm.</p>
+  <div class="C"><strong>Rép :</strong> r = 5 cm. A = π × 25 ≈ <strong>78,54 cm²</strong>.</div>
+  <p><strong>Ex 3 :</strong> Volume d'un cube de côté 4 cm, en cm³ puis en L.</p>
+  <div class="C"><strong>Rép :</strong> V = 4³ = <strong>64 cm³</strong> = 0,064 L.</div>
+  <p><strong>Ex 4 ⭐ :</strong> Un terrain rectangulaire mesure 25 m par 40 m. On y trace un chemin de 2 m de large tout autour. Aire du chemin ?</p>
+  <div class="C"><strong>Rép :</strong> Terrain extérieur : (25+4)(40+4) = 29×44 = 1 276 m². Terrain intérieur : (25−4)(40−4) = 21×36 = 756 m². Chemin = 1 276 − 756 = Non, le chemin est autour → extérieur = (25+4)×(40+4). En fait, le chemin de 2 m de large autour : terrain total = (25+2×2)×(40+2×2) = 29×44 = 1276. Aire du chemin = 1276 − 25×40 = 1276 − 1000 = <strong>276 m²</strong>.</div>
+  <p><strong>Ex 5 ⭐ :</strong> Aire d'un triangle de base 12 cm et de hauteur 7 cm.</p>
+  <div class="C"><strong>Rép :</strong> 12 × 7 / 2 = <strong>42 cm²</strong>.</div>
+  <p><strong>Ex 6 ⭐⭐ :</strong> Combien de litres contient un aquarium de 60 cm × 30 cm × 40 cm ?</p>
+  <div class="C"><strong>Rép :</strong> V = 60 × 30 × 40 = 72 000 cm³ = <strong>72 L</strong>.</div>
+  <p><strong>Ex 7 :</strong> Périmètre d'un cercle de diamètre 14 cm.</p>
+  <div class="C"><strong>Rép :</strong> P = π × 14 ≈ <strong>43,98 cm</strong>.</div>
+  <p><strong>Ex 8 ⭐ :</strong> Aire d'un parallélogramme de base 9 cm et hauteur 6 cm.</p>
+  <div class="C"><strong>Rép :</strong> 9 × 6 = <strong>54 cm²</strong>.</div>
+  <p><strong>Ex 9 ⭐ :</strong> Un jardin carré a un périmètre de 48 m. Quelle est son aire ?</p>
+  <div class="C"><strong>Rép :</strong> Côté = 48/4 = 12 m. Aire = 12² = <strong>144 m²</strong>.</div>
+  <p><strong>Ex 10 ⭐⭐ :</strong> On découpe un quart de disque de rayon 10 cm. Aire de ce quart de disque ?</p>
+  <div class="C"><strong>Rép :</strong> Aire disque = π×100 ≈ 314,16 cm². Quart = <strong>≈ 78,54 cm²</strong>.</div>
+</div>
+
+
+<h2 id="c7b">Chapitre 7b — Durées et unités de temps</h2>
+
+<h3>Conversions de durées</h3>
+<div class="f">1 h = 60 min &nbsp;|&nbsp; 1 min = 60 s &nbsp;|&nbsp; 1 h = 3 600 s &nbsp;|&nbsp; 1 jour = 24 h</div>
+
+<div class="w"><strong>Piège :</strong> Le système horaire n'est PAS décimal. 1h30 ≠ 1,30 h. 1h30 = 1,5 h = 90 min.</div>
+
+<div class="ex"><strong>Exemples :</strong> 2h45 + 1h30 = 3h75 = <strong>4h15</strong>. Durée de 8h45 à 11h20 : de 8h45 à 11h00 = 2h15, + 20min = <strong>2h35</strong>.</div>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 :</strong> Convertir 2h15min en minutes.</p><div class="C"><strong>Rép :</strong> 2×60+15 = <strong>135 min</strong>.</div>
+  <p><strong>Ex 2 ⭐ :</strong> Un film commence à 14h40 et dure 1h55. Heure de fin ?</p><div class="C"><strong>Rép :</strong> 14h40+1h55 = 15h95 = <strong>16h35</strong>.</div>
+</div>
+
+<h2 id="c7c">Chapitre 7c — Solides et patrons</h2>
+
+<h3>Reconnaître les solides</h3>
+<div class="d"><strong>Polyèdre :</strong> Solide dont toutes les faces sont des polygones (cube, pavé, pyramide, prisme).<br>
+<strong>Non-polyèdre :</strong> Solide avec des surfaces courbes (cylindre, cône, sphère).</div>
+
+<div class="d"><strong>Patron :</strong> Figure plane qui, une fois pliée, forme le solide. Un cube a 11 patrons différents. Le patron d'un pavé droit est composé de 6 rectangles (3 paires).</div>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 :</strong> Un pavé droit a des dimensions 3, 4, 5 cm. Combien de faces, d'arêtes, de sommets ?</p><div class="C"><strong>Rép :</strong> <strong>6</strong> faces, <strong>12</strong> arêtes, <strong>8</strong> sommets.</div>
+  <p><strong>Ex 2 ⭐ :</strong> Peut-on construire un patron de cube avec 6 carrés alignés ?</p><div class="C"><strong>Rép :</strong> <strong>Non</strong>, car une fois plié, les carrés se superposeraient.</div>
+</div>
+
+<h2 id="c7d">Chapitre 7d — Probabilités (introduction)</h2>
+
+<h3>Expérience aléatoire</h3>
+<div class="d"><strong>Expérience aléatoire :</strong> On ne peut pas prévoir le résultat à l'avance (lancer un dé, tirer une carte). Un événement est <strong>certain</strong> (toujours réalisé), <strong>impossible</strong> (jamais), ou <strong>possible</strong>.</div>
+
+<div class="f">Probabilité = nombre entre 0 et 1. Plus elle est proche de 1, plus l'événement est probable.</div>
+
+<div class="d"><strong>Équiprobabilité :</strong> Quand toutes les issues ont la même probabilité. Dé équilibré : P(chaque face) = 1/6.</div>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 :</strong> On lance un dé à 6 faces. P(obtenir 3) ? P(obtenir un nombre pair) ?</p><div class="C"><strong>Rép :</strong> P(3) = <strong>1/6</strong>. P(pair) = 3/6 = <strong>1/2</strong>.</div>
+  <p><strong>Ex 2 ⭐ :</strong> Un sac contient 3 billes rouges et 7 bleues. P(rouge) ?</p><div class="C"><strong>Rép :</strong> P(R) = 3/10 = <strong>0,3</strong>.</div>
+</div>
+
+
+<div class="part">PARTIE 3 — GESTION DE DONNÉES</div>
+
+<h2 id="c8">Chapitre 8 — Proportionnalité (introduction)</h2>
+
+<h3>8.1 Reconnaître la proportionnalité</h3>
+<div class="d"><strong>Proportionnalité :</strong> Deux grandeurs sont proportionnelles si on passe de l'une à l'autre en multipliant toujours par le <strong>même nombre</strong> (coefficient de proportionnalité).</div>
+
+<div class="ex"><strong>Exemple :</strong> 3 kg de pommes coûtent 6 €. 5 kg coûtent 10 €. Coefficient = 6/3 = 10/5 = 2 €/kg. C'est proportionnel. Si 3 kg coûtaient 6 € et 5 kg coûtaient 11 €, ce ne serait pas proportionnel (6/3 ≠ 11/5).</div>
+
+<h3>8.2 Tableau de proportionnalité</h3>
+<div class="f">a/b = c/d ⟺ a × d = b × c &nbsp;&nbsp;(produit en croix)</div>
+
+<div class="ex"><strong>Exemple :</strong> 4 stylos coûtent 6 €. Combien coûtent 10 stylos ? 4/6 = 10/x → 4x = 60 → x = 15 €.</div>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 :</strong> 3 croissants coûtent 3,60 €. Combien coûtent 7 croissants ?</p>
+  <div class="C"><strong>Rép :</strong> 1 croissant = 3,60/3 = 1,20 €. 7 croissants = 7 × 1,20 = <strong>8,40 €</strong>.</div>
+  <p><strong>Ex 2 ⭐ :</strong> Une recette pour 4 personnes demande 300 g de farine. Combien pour 6 personnes ?</p>
+  <div class="C"><strong>Rép :</strong> 300/4 = 75 g par personne. 6 × 75 = <strong>450 g</strong>.</div>
+  <p><strong>Ex 3 ⭐ :</strong> Ce tableau est-il proportionnel ? <br>x : 2, 5, 8 | y : 6, 15, 24.</p>
+  <div class="C"><strong>Rép :</strong> 6/2 = 3, 15/5 = 3, 24/8 = 3. Coefficient constant = 3. <strong>Oui, proportionnel</strong>.</div>
+  <p><strong>Ex 4 :</strong> 5 kg de pommes coûtent 8 €. Combien coûtent 3 kg ?</p>
+  <div class="C"><strong>Rép :</strong> 8/5 = 1,60 €/kg. 3 × 1,60 = <strong>4,80 €</strong>.</div>
+  <p><strong>Ex 5 ⭐ :</strong> Une voiture consomme 6 L pour 100 km. Combien pour 350 km ?</p>
+  <div class="C"><strong>Rép :</strong> 6 × 350/100 = <strong>21 L</strong>.</div>
+  <p><strong>Ex 6 ⭐⭐ :</strong> Ce tableau est-il proportionnel ? x : 3, 6, 9 | y : 9, 18, 28.</p>
+  <div class="C"><strong>Rép :</strong> 9/3=3, 18/6=3, 28/9≈3,11. <strong>Non</strong> (le rapport n'est pas constant).</div>
+</div>
+
+<h2 id="c9">Chapitre 9 — Diagrammes et graphiques</h2>
+
+<h3>9.1 Types de représentation</h3>
+<div class="d"><strong>Diagramme en barres :</strong> Hauteur proportionnelle à l'effectif.<br>
+<strong>Diagramme circulaire :</strong> Angle proportionnel à l'effectif. Angle = (effectif/total) × 360°.<br>
+<strong>Graphique cartésien :</strong> Points placés avec abscisse (horizontal) et ordonnée (vertical).</div>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 :</strong> Dans une classe de 30 élèves : 12 préfèrent le foot, 8 le basket, 6 le tennis, 4 la natation. Calculer les angles pour un diagramme circulaire.</p>
+  <div class="C"><strong>Rép :</strong> Foot : 12/30 × 360 = <strong>144°</strong>. Basket : 8/30 × 360 = <strong>96°</strong>. Tennis : 6/30 × 360 = <strong>72°</strong>. Natation : 4/30 × 360 = <strong>48°</strong>. Total : 360° ✓.</div>
+  <p><strong>Ex 2 ⭐ :</strong> Lire un graphique : les coordonnées du point A sont (3, 5). Que représentent 3 et 5 ?</p>
+  <div class="C"><strong>Rép :</strong> 3 est l'<strong>abscisse</strong> (position horizontale), 5 est l'<strong>ordonnée</strong> (position verticale).</div>
+</div>
+
+<p style="text-align:center;margin-top:40px;color:var(--g600);font-style:italic;">Fin du programme de 6ème — Bon courage ! 💪</p>
+
+<div class="part" style="background:#f59e0b;">SCRATCH — Initiation à la programmation</div>
+
+<h2>Scratch — Les bases</h2>
+
+<h3>L'interface</h3>
+<div class="d"><strong>Scratch</strong> est un langage visuel : on empile des <strong>blocs</strong> colorés pour créer un programme. Le lutin (sprite) exécute les instructions sur la scène.</div>
+
+<h3>Les catégories de blocs</h3>
+<table>
+  <tr><th>Couleur</th><th>Catégorie</th><th>Exemples</th></tr>
+  <tr><td style="background:#4C97FF;color:white;">Bleu</td><td>Mouvement</td><td>avancer de 10 pas, tourner de 90°</td></tr>
+  <tr><td style="background:#9966FF;color:white;">Violet</td><td>Apparence</td><td>dire « Bonjour » pendant 2 s</td></tr>
+  <tr><td style="background:#FFBF00;">Jaune</td><td>Événements</td><td>quand drapeau vert cliqué</td></tr>
+  <tr><td style="background:#FFAB19;">Orange</td><td>Contrôle</td><td>répéter, si…alors, attendre</td></tr>
+  <tr><td style="background:#59C059;color:white;">Vert</td><td>Opérateurs</td><td>+, −, ×, ÷, =, <, ></td></tr>
+  <tr><td style="background:#FF6680;color:white;">Rose</td><td>Variables</td><td>mettre x à 0, ajouter 1 à x</td></tr>
+</table>
+
+<h3>Séquence</h3>
+<div class="d"><strong>Séquence :</strong> Les blocs s'exécutent de haut en bas, dans l'ordre.<br>
+<em>avancer de 100 pas → tourner de 90° → avancer de 100 pas</em> → trace un angle droit.</div>
+
+<h3>Boucle « Répéter »</h3>
+<div class="d"><strong>Boucle :</strong> Répète un groupe d'instructions un nombre donné de fois.<br>
+<em>Répéter 4 fois : [avancer 100, tourner 90°]</em> → trace un <strong>carré</strong>.</div>
+
+<h3>Condition « Si… alors… sinon »</h3>
+<div class="d"><strong>Condition :</strong> Exécute des blocs seulement si un test est vrai.<br>
+<em>Si (touche espace pressée ?) alors [dire « Bravo »] sinon [dire « Appuie ! »]</em></div>
+
+<div class="E">
+  <h4>✏️ Exercices Scratch</h4>
+  <p><strong>Ex 1 :</strong> Avancer 80, tourner 90°, répéter 4 fois. Quelle figure ?</p>
+  <div class="C"><strong>Rép :</strong> Un <strong>carré</strong> de côté 80.</div>
+  <p><strong>Ex 2 :</strong> Avancer 60, tourner 120°, répéter 3 fois. Quelle figure ?</p>
+  <div class="C"><strong>Rép :</strong> Un <strong>triangle équilatéral</strong> de côté 60.</div>
+  <p><strong>Ex 3 :</strong> Avancer 50, tourner 60°, répéter 6 fois. Quelle figure ?</p>
+  <div class="C"><strong>Rép :</strong> Un <strong>hexagone</strong> régulier.</div>
+  <p><strong>Ex 4 ⭐ :</strong> Quel angle tourner pour un polygone régulier à n côtés ?</p>
+  <div class="C"><strong>Rép :</strong> <strong>360°/n</strong>. Pour 5 côtés : 72°. Pour 8 : 45°. Pour 10 : 36°.</div>
+  <p><strong>Ex 5 ⭐ :</strong> Programme : x ← 1. Répéter 5 fois : x ← x × 2. Valeur finale de x ?</p>
+  <div class="C"><strong>Rép :</strong> 1→2→4→8→16→32. <strong>x = 32</strong> = 2⁵.</div>
+  <p><strong>Ex 6 ⭐⭐ :</strong> Programme spirale : Répéter 30 fois : [avancer L, tourner 91°, ajouter 2 à L] avec L = 10 au départ. Que dessine-t-on ?</p>
+  <div class="C"><strong>Rép :</strong> Une <strong>spirale carrée</strong> qui s'agrandit (le 91° au lieu de 90° décale légèrement chaque tour).</div>
+</div>
+
+</body>
+</html>

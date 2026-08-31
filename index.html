@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Révisions Maths & Physique — Collège au Lycée</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{font-family:'Inter',sans-serif;background:#0f172a;color:#e2e8f0;min-height:100vh;}
+  .hero{text-align:center;padding:60px 20px 40px;background:linear-gradient(135deg,#1e3a5f 0%,#0f172a 50%,#1a1a2e 100%);}
+  .hero h1{font-size:2.5rem;font-weight:800;background:linear-gradient(90deg,#60a5fa,#a78bfa,#f472b6);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:8px;}
+  .hero p{color:#94a3b8;font-size:1.1rem;max-width:600px;margin:0 auto;}
+  .stats{display:flex;justify-content:center;gap:40px;margin-top:24px;flex-wrap:wrap;}
+  .stat{text-align:center;} .stat .n{font-size:1.8rem;font-weight:700;color:#60a5fa;} .stat .l{font-size:.85rem;color:#64748b;}
+  .grid{max-width:1000px;margin:40px auto;padding:0 20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;}
+  .card{background:#1e293b;border-radius:16px;padding:28px;border:1px solid #334155;transition:all .2s;cursor:pointer;text-decoration:none;color:inherit;display:block;}
+  .card:hover{border-color:#60a5fa;transform:translateY(-4px);box-shadow:0 8px 30px rgba(96,165,250,.15);}
+  .card .level{font-size:.8rem;font-weight:600;text-transform:uppercase;letter-spacing:1px;margin-bottom:8px;display:inline-block;padding:4px 10px;border-radius:6px;}
+  .college .level{background:#7c3aed22;color:#a78bfa;}
+  .lycee .level{background:#05966922;color:#34d399;}
+  .pc .level{background:#dc262622;color:#f87171;}
+  .card h2{font-size:1.25rem;font-weight:700;margin-bottom:6px;color:#f1f5f9;}
+  .card p{font-size:.9rem;color:#94a3b8;line-height:1.5;margin-bottom:12px;}
+  .card .meta{display:flex;gap:16px;font-size:.8rem;color:#64748b;}
+  .card .meta span{display:flex;align-items:center;gap:4px;}
+  .section-title{max-width:1000px;margin:40px auto 0;padding:0 20px;font-size:1rem;font-weight:600;text-transform:uppercase;letter-spacing:2px;color:#64748b;}
+  footer{text-align:center;padding:40px;color:#475569;font-size:.85rem;}
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <h1>📚 Révisions Maths & Physique</h1>
+  <p>Cours complets avec démonstrations, exercices corrigés et bac blancs — du collège au lycée</p>
+  <div class="stats">
+    <div class="stat"><div class="n">7</div><div class="l">Niveaux</div></div>
+    <div class="stat"><div class="n">80+</div><div class="l">Chapitres</div></div>
+    <div class="stat"><div class="n">700+</div><div class="l">Exercices</div></div>
+    <div class="stat"><div class="n">100+</div><div class="l">Démonstrations</div></div>
+  </div>
+</div>
+
+<div class="section-title">🟣 Collège</div>
+<div class="grid">
+  <a href="6eme.html" class="card college">
+    <span class="level">6ème</span>
+    <h2>Mathématiques 6ème</h2>
+    <p>Nombres entiers & décimaux, fractions, géométrie de base, symétrie axiale, aires & volumes, proportionnalité, probabilités.</p>
+    <div class="meta"><span>📖 12 chapitres</span><span>✏️ 58 exercices</span><span>📐 8 démos</span></div>
+  </a>
+  <a href="5eme.html" class="card college">
+    <span class="level">5ème</span>
+    <h2>Mathématiques 5ème</h2>
+    <p>Nombres relatifs, fractions (opérations), proportionnalité, angles & parallèles, symétrie centrale, triangles & quadrilatères, Scratch.</p>
+    <div class="meta"><span>📖 11 chapitres</span><span>✏️ 62 exercices</span><span>📐 12 démos</span></div>
+  </a>
+  <a href="4eme.html" class="card college">
+    <span class="level">4ème</span>
+    <h2>Mathématiques 4ème</h2>
+    <p>Règle des signes, puissances, calcul littéral, équations, Pythagore, cosinus, volumes (pyramide/cône/sphère), vitesse.</p>
+    <div class="meta"><span>📖 12 chapitres</span><span>✏️ 80 exercices</span><span>📐 13 démos</span></div>
+  </a>
+  <a href="3eme.html" class="card college">
+    <span class="level">3ème</span>
+    <h2>Mathématiques 3ème</h2>
+    <p>Arithmétique, racines carrées, identités remarquables, fonctions affines, Thalès, trigonométrie, homothétie + Brevet Blanc.</p>
+    <div class="meta"><span>📖 12 chapitres</span><span>✏️ 73 exercices</span><span>📐 15 démos</span><span>📝 1 brevet blanc</span></div>
+  </a>
+</div>
+
+<div class="section-title">🟢 Lycée — Mathématiques</div>
+<div class="grid">
+  <a href="2nde.html" class="card lycee">
+    <span class="level">Seconde</span>
+    <h2>Mathématiques Seconde</h2>
+    <p>Ensembles, calcul littéral, fonctions (carrée, inverse, racine), vecteurs, droites & systèmes, statistiques, probabilités, Python + récap collège complet.</p>
+    <div class="meta"><span>📖 15 chapitres</span><span>✏️ 113 exercices</span><span>📐 32 démos</span></div>
+  </a>
+  <a href="1ere.html" class="card lycee">
+    <span class="level">Première Spé</span>
+    <h2>Mathématiques Première</h2>
+    <p>Second degré, dérivation, suites, exponentielle, trigonométrie, produit scalaire, probabilités conditionnelles, géométrie repérée.</p>
+    <div class="meta"><span>📖 10 chapitres</span><span>✏️ 58 exercices</span><span>📐 26 démos</span><span>📝 4 bac blancs</span></div>
+  </a>
+  <a href="terminale.html" class="card lycee">
+    <span class="level">Terminale Spé</span>
+    <h2>Mathématiques Terminale</h2>
+    <p>Suites & récurrence, limites, continuité, exponentielle, logarithme, intégration, équations diff., combinatoire, binomiale, géométrie 3D.</p>
+    <div class="meta"><span>📖 19 chapitres</span><span>✏️ 90 exercices</span><span>📐 23 démos</span><span>📝 4 bac blancs</span></div>
+  </a>
+</div>
+
+<div class="section-title">🔴 Lycée — Physique-Chimie</div>
+<div class="grid">
+  <a href="physique-chimie-1ere.html" class="card pc">
+    <span class="level">Première</span>
+    <h2>Physique-Chimie Première</h2>
+    <p>32 chapitres : atome, Lewis, VSEPR, mole, solutions, oxydo-réduction, Beer-Lambert, mouvement, forces, énergie, son, optique, radioactivité.</p>
+    <div class="meta"><span>📖 32 chapitres</span><span>✏️ 86 exercices</span><span>📐 35 formules</span></div>
+  </a>
+</div>
+
+<footer>
+  Cours complets avec démonstrations — Exercices progressifs ⭐ ⭐⭐ — Bac blancs corrigés<br>
+  Déployable sur Vercel en 2 minutes
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maths 3ème — Cours complet + Exercices + Brevet</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+  :root{--b:#1a56db;--bl:#e8effc;--g:#047857;--gl:#ecfdf5;--o:#c2410c;--ol:#fff7ed;--r:#b91c1c;--rl:#fef2f2;--p:#7c3aed;--pl:#f5f3ff;--t:#0f766e;--tl:#f0fdfa;--g50:#f9fafb;--g200:#e5e7eb;--g600:#4b5563;--g800:#1f2937;}
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{font-family:'Inter',sans-serif;color:var(--g800);line-height:1.8;background:#fff;max-width:920px;margin:0 auto;padding:40px 30px 80px;}
+  h1{font-size:2rem;text-align:center;color:var(--b);margin-bottom:6px;}
+  .sub{text-align:center;color:var(--g600);margin-bottom:40px;}
+  h2{font-size:1.45rem;color:var(--b);border-bottom:3px solid var(--b);padding-bottom:6px;margin:50px 0 20px;}
+  h3{font-size:1.15rem;color:var(--g800);margin:26px 0 10px;padding-left:12px;border-left:4px solid var(--b);}
+  p{margin-bottom:12px;}
+  .f{background:var(--bl);border:1px solid #bfdbfe;border-radius:8px;padding:14px 20px;margin:16px 0;text-align:center;font-weight:500;}
+  .d{background:var(--gl);border-left:4px solid var(--g);border-radius:0 8px 8px 0;padding:14px 20px;margin:16px 0;} .d strong{color:var(--g);}
+  .w{background:var(--ol);border-left:4px solid var(--o);border-radius:0 8px 8px 0;padding:14px 20px;margin:16px 0;} .w strong{color:var(--o);}
+  .dm{background:var(--tl);border-left:4px solid var(--t);border-radius:0 8px 8px 0;padding:14px 20px;margin:16px 0;} .dm strong{color:var(--t);}
+  .ex{background:var(--pl);border-left:4px solid var(--p);border-radius:0 8px 8px 0;padding:14px 20px;margin:16px 0;}
+  .E{background:var(--g50);border:1px solid var(--g200);border-radius:10px;padding:20px 24px;margin:20px 0;} .E h4{color:var(--r);margin-top:0;}
+  .C{background:var(--rl);border-radius:8px;padding:14px 20px;margin-top:12px;} .C strong{color:var(--r);}
+  table{width:100%;border-collapse:collapse;margin:16px 0;font-size:.95rem;}
+  th,td{border:1px solid var(--g200);padding:10px 14px;text-align:center;}
+  th{background:var(--bl);font-weight:600;color:var(--b);}
+  .part{background:var(--b);color:#fff;text-align:center;padding:20px;border-radius:10px;margin:60px 0 30px;font-size:1.35rem;font-weight:700;}
+  .bb{background:#fef3c7;border:2px solid #f59e0b;border-radius:10px;padding:24px;margin:30px 0;}
+  .bb h3{border-left:4px solid #f59e0b;color:#92400e;}
+  @media print{.part{break-before:page;}.E,.bb{break-inside:avoid;}}
+</style>
+</head>
+<body>
+<h1>Mathématiques — 3ème</h1>
+<p class="sub">Cours complet avec démonstrations + Exercices corrigés + Brevet Blanc</p>
+
+<div class="part">PARTIE 1 — NOMBRES & CALCULS</div>
+
+<h2 id="c1">Chapitre 1 — Arithmétique</h2>
+
+<h3>1.1 Nombres premiers</h3>
+<div class="d"><strong>Nombre premier :</strong> Entier ≥ 2 qui n'a que deux diviseurs : 1 et lui-même. Les 10 premiers : 2, 3, 5, 7, 11, 13, 17, 19, 23, 29.</div>
+
+<div class="dm"><strong>Démonstration qu'il existe une infinité de nombres premiers (Euclide) :</strong><br>
+Supposons qu'il n'y a qu'un nombre fini de premiers : p₁, p₂, …, p<sub>n</sub>. Posons N = p₁×p₂×…×p<sub>n</sub> + 1. N n'est divisible par aucun des p<sub>i</sub> (le reste est toujours 1). Donc soit N est premier, soit N a un facteur premier qui n'est pas dans la liste. Contradiction. ∎</div>
+
+<h3>1.2 Décomposition en facteurs premiers</h3>
+<div class="d"><strong>Théorème fondamental :</strong> Tout entier ≥ 2 se décompose de manière unique en produit de facteurs premiers.</div>
+
+<div class="ex"><strong>Méthode :</strong> 360 : 360 = 2 × 180 = 2 × 2 × 90 = 2² × 2 × 45 = 2³ × 45 = 2³ × 9 × 5 = <strong>2³ × 3² × 5</strong>.</div>
+
+<h3>1.3 PGCD</h3>
+<div class="f">PGCD(a, b) = produit des facteurs premiers communs avec le plus petit exposant</div>
+
+<div class="ex"><strong>Exemple :</strong> 252 = 2² × 3² × 7. 180 = 2² × 3² × 5. PGCD = 2² × 3² = <strong>36</strong>. Simplification : 252/180 = 7/5.</div>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 :</strong> 91 est-il premier ?</p><div class="C"><strong>Rép :</strong> 91 = 7 × 13. <strong>Non</strong>.</div>
+  <p><strong>Ex 2 :</strong> Décomposer 504.</p><div class="C"><strong>Rép :</strong> 504 = 2³ × 63 = 2³ × 9 × 7 = <strong>2³ × 3² × 7</strong>.</div>
+  <p><strong>Ex 3 :</strong> PGCD(120, 84).</p><div class="C"><strong>Rép :</strong> 120 = 2³×3×5. 84 = 2²×3×7. PGCD = 2²×3 = <strong>12</strong>.</div>
+  <p><strong>Ex 4 ⭐ :</strong> On veut répartir 48 roses et 36 tulipes en bouquets identiques, le plus grand nombre possible. Combien de bouquets et combien de fleurs par bouquet ?</p>
+  <div class="C"><strong>Rép :</strong> PGCD(48,36) = 12. <strong>12 bouquets</strong> de 4 roses et 3 tulipes chacun.</div>
+  <p><strong>Ex 5 ⭐⭐ :</strong> Simplifier 2 520/1 980.</p><div class="C"><strong>Rép :</strong> PGCD = 180. <strong>14/11</strong>.</div>
+  <p><strong>Ex 6 :</strong> 143 est-il premier ?</p><div class="C"><strong>Rép :</strong> 143 = 11 × 13. <strong>Non</strong>.</div>
+  <p><strong>Ex 7 :</strong> Décomposer 1 260.</p><div class="C"><strong>Rép :</strong> <strong>2² × 3² × 5 × 7</strong>.</div>
+  <p><strong>Ex 8 ⭐ :</strong> PPCM(12, 18).</p><div class="C"><strong>Rép :</strong> 12=2²×3, 18=2×3². PPCM = 2²×3² = <strong>36</strong>.</div>
+  <p><strong>Ex 9 ⭐⭐ :</strong> 168 bonbons et 126 chocolats répartis en sachets identiques les plus gros possible. Combien de sachets ? Contenu ?</p><div class="C"><strong>Rép :</strong> PGCD(168,126) = 42. <strong>42 sachets</strong> de 4 bonbons et 3 chocolats.</div>
+</div>
+
+<h2 id="c2">Chapitre 2 — Racines carrées</h2>
+
+<h3>2.1 Définition</h3>
+<div class="d"><strong>√a</strong> (pour a ≥ 0) est l'unique nombre positif dont le carré vaut a. (√a)² = a et √(a²) = |a|.</div>
+
+<h3>2.2 Propriétés</h3>
+<div class="f">√(a × b) = √a × √b &nbsp;|&nbsp; √(a/b) = √a / √b</div>
+
+<div class="w"><strong>PIÈGE MAJEUR :</strong> √(a + b) ≠ √a + √b ! Exemple : √(9 + 16) = √25 = 5 ≠ √9 + √16 = 3 + 4 = 7.</div>
+
+<h3>2.3 Simplifier</h3>
+<div class="d"><strong>Méthode :</strong> Chercher le plus grand carré parfait qui divise le nombre sous la racine.</div>
+<div class="ex"><strong>Exemples :</strong> √50 = √(25×2) = 5√2. √72 = √(36×2) = 6√2. √48 = √(16×3) = 4√3. √12 + √27 = 2√3 + 3√3 = 5√3.</div>
+
+<div class="dm"><strong>Démonstration que √2 est irrationnel :</strong><br>
+Par l'absurde : √2 = p/q irréductible → 2q² = p² → p² pair → p pair → p = 2k → 2q² = 4k² → q² = 2k² → q pair. Contradiction avec pgcd(p,q) = 1. ∎</div>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 :</strong> Simplifier √75 et √200.</p><div class="C"><strong>Rép :</strong> √75 = <strong>5√3</strong>. √200 = <strong>10√2</strong>.</div>
+  <p><strong>Ex 2 :</strong> Calculer √2 × √8.</p><div class="C"><strong>Rép :</strong> √16 = <strong>4</strong>.</div>
+  <p><strong>Ex 3 :</strong> Simplifier 3√5 + 2√5 − √5.</p><div class="C"><strong>Rép :</strong> <strong>4√5</strong>.</div>
+  <p><strong>Ex 4 ⭐ :</strong> Simplifier √12 + √27 − √48.</p><div class="C"><strong>Rép :</strong> 2√3 + 3√3 − 4√3 = <strong>√3</strong>.</div>
+  <p><strong>Ex 5 ⭐⭐ :</strong> Développer (√3 + √2)².</p><div class="C"><strong>Rép :</strong> <strong>5 + 2√6</strong>.</div>
+  <p><strong>Ex 6 :</strong> Simplifier √32 et √45.</p><div class="C"><strong>Rép :</strong> <strong>4√2</strong> et <strong>3√5</strong>.</div>
+  <p><strong>Ex 7 :</strong> Calculer √3 × √12.</p><div class="C"><strong>Rép :</strong> √36 = <strong>6</strong>.</div>
+  <p><strong>Ex 8 ⭐ :</strong> Écrire (2√5)² et √(4/9).</p><div class="C"><strong>Rép :</strong> 4×5 = <strong>20</strong>. Et <strong>2/3</strong>.</div>
+  <p><strong>Ex 9 ⭐⭐ :</strong> Développer (√5 − √2)(√5 + √2).</p><div class="C"><strong>Rép :</strong> 5 − 2 = <strong>3</strong> (différence de carrés).</div>
+</div>
+
+<h2 id="c3">Chapitre 3 — Identités remarquables</h2>
+
+<div class="f">(a + b)² = a² + 2ab + b²<br>(a − b)² = a² − 2ab + b²<br>(a + b)(a − b) = a² − b²</div>
+
+<div class="dm"><strong>Démonstration de (a+b)² :</strong> (a+b)² = (a+b)(a+b) = a² + ab + ba + b² = a² + 2ab + b². ∎</div>
+
+<div class="dm"><strong>Démonstration de (a+b)(a−b) :</strong> a² − ab + ab − b² = a² − b². ∎</div>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 :</strong> Développer (4x + 3)².</p><div class="C"><strong>Rép :</strong> 16x² + 24x + 9.</div>
+  <p><strong>Ex 2 :</strong> Développer (5x − 2)².</p><div class="C"><strong>Rép :</strong> 25x² − 20x + 4.</div>
+  <p><strong>Ex 3 :</strong> Factoriser x² − 36.</p><div class="C"><strong>Rép :</strong> <strong>(x−6)(x+6)</strong>.</div>
+  <p><strong>Ex 4 :</strong> Factoriser 9x² − 30x + 25.</p><div class="C"><strong>Rép :</strong> <strong>(3x − 5)²</strong>.</div>
+  <p><strong>Ex 5 ⭐ :</strong> Résoudre (2x−1)² = 49 (équation-produit).</p><div class="C"><strong>Rép :</strong> (2x−1)² − 49 = 0 → (2x−1−7)(2x−1+7) = 0 → (2x−8)(2x+6) = 0 → x = 4 ou x = −3.</div>
+  <p><strong>Ex 6 ⭐ :</strong> Calculer mentalement 101² et 99².</p><div class="C"><strong>Rép :</strong> 101² = (100+1)² = 10000+200+1 = <strong>10 201</strong>. 99² = (100−1)² = 10000−200+1 = <strong>9 801</strong>.</div>
+  <p><strong>Ex 7 ⭐⭐ :</strong> Calculer 47 × 53.</p><div class="C"><strong>Rép :</strong> <strong>2 491</strong>.</div>
+  <p><strong>Ex 8 :</strong> Factoriser 16x² − 1.</p><div class="C"><strong>Rép :</strong> <strong>(4x−1)(4x+1)</strong>.</div>
+  <p><strong>Ex 9 :</strong> Développer (x + √3)².</p><div class="C"><strong>Rép :</strong> <strong>x² + 2√3·x + 3</strong>.</div>
+  <p><strong>Ex 10 ⭐ :</strong> Résoudre x² − 81 = 0.</p><div class="C"><strong>Rép :</strong> (x−9)(x+9)=0 → <strong>x = 9 ou x = −9</strong>.</div>
+  <p><strong>Ex 11 ⭐⭐ :</strong> Factoriser et résoudre (x+3)² − (2x−1)² = 0.</p><div class="C"><strong>Rép :</strong> [(x+3)−(2x−1)][(x+3)+(2x−1)] = (4−x)(3x+2) = 0 → <strong>x=4 ou x=−2/3</strong>.</div>
+</div>
+
+<div class="part">PARTIE 2 — FONCTIONS</div>
+
+<h2 id="c4">Chapitre 4 — Fonctions linéaires et affines</h2>
+
+<h3>4.1 Fonction linéaire</h3>
+<div class="d"><strong>f(x) = ax</strong> : Courbe = droite passant par l'origine. a = coefficient directeur. f(1) = a permet de lire a.</div>
+
+<h3>4.2 Fonction affine</h3>
+<div class="d"><strong>f(x) = ax + b</strong> : Courbe = droite. a = pente. b = ordonnée à l'origine (valeur quand x = 0).</div>
+
+<div class="f">a = (y₂ − y₁) / (x₂ − x₁) &nbsp;(à partir de deux points)</div>
+
+<h3>4.3 Signe d'une fonction affine</h3>
+<div class="d"><strong>f(x) = ax + b = 0 ⟺ x = −b/a.</strong> Si a > 0 : f est négative avant −b/a, positive après. Si a < 0 : c'est l'inverse.</div>
+
+<div class="dm"><strong>Démonstration que f(x) = ax + b est croissante si a > 0 :</strong><br>
+Soient x₁ < x₂. f(x₂) − f(x₁) = a(x₂ − x₁). Comme a > 0 et x₂ − x₁ > 0, on a f(x₂) > f(x₁). ∎</div>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 :</strong> f(x) = 3x − 2. Calculer f(0), f(1), f(−1). Tracer la droite.</p><div class="C"><strong>Rép :</strong> f(0) = −2, f(1) = 1, f(−1) = −5. Droite passant par (0,−2) et (1,1).</div>
+  <p><strong>Ex 2 :</strong> Déterminer f(x) = ax + b sachant que f(2) = 7 et f(5) = 16.</p><div class="C"><strong>Rép :</strong> a = (16−7)/(5−2) = 3. b = 7 − 3×2 = 1. <strong>f(x) = 3x + 1</strong>.</div>
+  <p><strong>Ex 3 ⭐ :</strong> f(x) = −2x + 8. Pour quelles valeurs de x f(x) > 0 ?</p><div class="C"><strong>Rép :</strong> −2x + 8 > 0 → x < 4. <strong>S = ]−∞, 4[</strong>.</div>
+  <p><strong>Ex 4 ⭐ :</strong> Un taxi facture 3 € de prise en charge + 1,50 €/km. f(x) = ? Combien pour 12 km ?</p><div class="C"><strong>Rép :</strong> f(x) = 1,5x + 3. f(12) = 18 + 3 = <strong>21 €</strong>.</div>
+  <p><strong>Ex 5 ⭐⭐ :</strong> f(x) = 2x+1 et g(x) = −x+10. Intersection ?</p><div class="C"><strong>Rép :</strong> <strong>(3, 7)</strong>.</div>
+  <p><strong>Ex 6 :</strong> f est linéaire et f(3) = 12. Trouver f(x).</p><div class="C"><strong>Rép :</strong> a = 12/3 = 4. <strong>f(x) = 4x</strong>.</div>
+  <p><strong>Ex 7 ⭐ :</strong> Un abonnement téléphone : 15 €/mois + 0,05 €/min. f(x) pour x minutes ? f(120) ?</p><div class="C"><strong>Rép :</strong> f(x) = 0,05x + 15. f(120) = 6+15 = <strong>21 €</strong>.</div>
+  <p><strong>Ex 8 ⭐ :</strong> f(x) = 3x − 6. Antécédent de 0 ? de 12 ?</p><div class="C"><strong>Rép :</strong> f(x)=0 → x=2. f(x)=12 → 3x=18 → x=6. Antécédents : <strong>2 et 6</strong>.</div>
+  <p><strong>Ex 9 ⭐⭐ :</strong> Offre A : 30 € + 0,20 €/km. Offre B : 0,50 €/km (pas de fixe). À partir de combien de km A est plus avantageuse ?</p><div class="C"><strong>Rép :</strong> 30+0,2x < 0,5x → 30 < 0,3x → x > 100. <strong>A est mieux à partir de 100 km</strong>.</div>
+</div>
+
+<div class="part">PARTIE 3 — GÉOMÉTRIE</div>
+
+<h2 id="c5">Chapitre 5 — Théorème de Thalès</h2>
+
+<h3>5.1 Énoncé</h3>
+<div class="d"><strong>Thalès :</strong> Si (MN) est parallèle à (BC) avec M ∈ [AB] et N ∈ [AC], alors :<br>
+<strong>AM/AB = AN/AC = MN/BC</strong></div>
+
+<h3>5.2 Réciproque</h3>
+<div class="d"><strong>Réciproque :</strong> Si AM/AB = AN/AC (avec les points dans le bon ordre), alors <strong>(MN) // (BC)</strong>.</div>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 :</strong> (MN)//(BC). AM = 3, AB = 5, AC = 10. Calculer AN.</p><div class="C"><strong>Rép :</strong> 3/5 = AN/10 → AN = <strong>6</strong>.</div>
+  <p><strong>Ex 2 :</strong> (MN)//(BC). AM = 4, MB = 6, MN = 3. Calculer BC.</p><div class="C"><strong>Rép :</strong> AB = 10. AM/AB = MN/BC → 4/10 = 3/BC → BC = <strong>7,5</strong>.</div>
+  <p><strong>Ex 3 ⭐ :</strong> AM = 6, AB = 9, AN = 8, AC = 12. (MN) // (BC) ?</p><div class="C"><strong>Rép :</strong> AM/AB = 6/9 = 2/3. AN/AC = 8/12 = 2/3. Rapports égaux → <strong>oui, (MN) // (BC)</strong>.</div>
+  <p><strong>Ex 4 ⭐⭐ :</strong> Arbre → ombre 12m. Bâton 1,5m → ombre 2m. Hauteur arbre ?</p>
+  <div class="C"><strong>Rép :</strong> <strong>9 m</strong>.</div>
+  <p><strong>Ex 5 :</strong> (MN)//(BC). AM=2, AB=8, AC=12. AN ?</p><div class="C"><strong>Rép :</strong> 2/8 = AN/12 → AN = <strong>3</strong>.</div>
+  <p><strong>Ex 6 ⭐ :</strong> AM=3, AB=7, AN=4,5, AC=10,5. (MN)//(BC) ?</p><div class="C"><strong>Rép :</strong> AM/AB = 3/7. AN/AC = 4,5/10,5 = 3/7. Égaux → <strong>oui</strong>.</div>
+  <p><strong>Ex 7 ⭐⭐ :</strong> Config papillon : OA=4, OB=6, OC=5, OD=7,5. (AB)//(CD) ?</p><div class="C"><strong>Rép :</strong> OA/OC = 4/5. OB/OD = 6/7,5 = 4/5. Égaux → <strong>oui, (AB)//(CD)</strong>.</div>
+</div>
+
+<h2 id="c6">Chapitre 6 — Trigonométrie</h2>
+
+<h3>6.1 Définitions</h3>
+<div class="f">cos(α) = adjacent / hypoténuse &nbsp;|&nbsp; sin(α) = opposé / hypoténuse &nbsp;|&nbsp; tan(α) = opposé / adjacent</div>
+<div class="f">Moyen mnémotechnique : <strong>SOH-CAH-TOA</strong></div>
+
+<h3>6.2 Valeurs remarquables</h3>
+<table>
+  <tr><th>Angle</th><td>0°</td><td>30°</td><td>45°</td><td>60°</td><td>90°</td></tr>
+  <tr><th>cos</th><td>1</td><td>√3/2</td><td>√2/2</td><td>1/2</td><td>0</td></tr>
+  <tr><th>sin</th><td>0</td><td>1/2</td><td>√2/2</td><td>√3/2</td><td>1</td></tr>
+  <tr><th>tan</th><td>0</td><td>√3/3</td><td>1</td><td>√3</td><td>—</td></tr>
+</table>
+
+<h3>6.3 Formule fondamentale</h3>
+<div class="f">cos²(α) + sin²(α) = 1</div>
+<div class="dm"><strong>Démonstration :</strong> Pythagore dans le triangle rectangle : adj² + opp² = hyp². On divise par hyp² : (adj/hyp)² + (opp/hyp)² = 1 → cos²α + sin²α = 1. ∎</div>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 :</strong> Triangle rectangle, hypoténuse = 10, angle = 30°. Calculer les deux côtés.</p>
+  <div class="C"><strong>Rép :</strong> Opposé = 10 × sin 30° = 10 × 0,5 = <strong>5</strong>. Adjacent = 10 × cos 30° = 10 × √3/2 ≈ <strong>8,66</strong>.</div>
+  <p><strong>Ex 2 :</strong> Triangle rectangle, adjacent = 8, opposé = 6. Calculer l'angle et l'hypoténuse.</p>
+  <div class="C"><strong>Rép :</strong> tan α = 6/8 = 0,75 → α = arctan(0,75) ≈ <strong>36,87°</strong>. Hypoténuse = √(64+36) = <strong>10</strong>.</div>
+  <p><strong>Ex 3 ⭐ :</strong> cos α = 3/5. Calculer sin α et tan α.</p>
+  <div class="C"><strong>Rép :</strong> sin²α = 1 − 9/25 = 16/25 → sin α = <strong>4/5</strong>. tan α = sin/cos = (4/5)/(3/5) = <strong>4/3</strong>.</div>
+  <p><strong>Ex 4 ⭐ :</strong> Du haut d'une falaise de 50 m, on voit un bateau sous un angle de dépression de 25°. Distance horizontale du bateau ?</p>
+  <div class="C"><strong>Rép :</strong> tan 25° = 50/d → d = 50/tan 25° = 50/0,4663 ≈ <strong>107,2 m</strong>.</div>
+  <p><strong>Ex 5 ⭐⭐ :</strong> Montrer que tan α = sin α / cos α.</p>
+  <div class="C"><strong>Rép :</strong> (opp/hyp) / (adj/hyp) = opp/adj = tan α. ∎</div>
+  <p><strong>Ex 6 :</strong> sin α = 0,6. Calculer cos α (α aigu).</p><div class="C"><strong>Rép :</strong> cos²α = 1−0,36 = 0,64 → cos α = <strong>0,8</strong>.</div>
+  <p><strong>Ex 7 ⭐ :</strong> Triangle rect., adj = 5, hyp = 13. Opposé ? Angle ?</p><div class="C"><strong>Rép :</strong> opp = √(169−25) = √144 = <strong>12</strong>. cos α = 5/13 → α ≈ <strong>67,4°</strong>.</div>
+  <p><strong>Ex 8 ⭐ :</strong> Un toit fait un angle de 35° avec l'horizontale. Largeur de la maison = 8 m. Hauteur du toit ?</p><div class="C"><strong>Rép :</strong> Demi-largeur = 4 m (adjacent). h = 4 × tan 35° ≈ 4×0,70 = <strong>2,80 m</strong>.</div>
+  <p><strong>Ex 9 ⭐⭐ :</strong> Montrer que 1 + tan²α = 1/cos²α.</p><div class="C"><strong>Rép :</strong> 1+sin²α/cos²α = (cos²α+sin²α)/cos²α = 1/cos²α. ∎</div>
+</div>
+
+<h2 id="c7">Chapitre 7 — Homothétie et agrandissement/réduction</h2>
+
+<h3>7.1 Définition</h3>
+<div class="d"><strong>Homothétie de centre O et rapport k :</strong> M' = H(M) tel que OM⃗' = k × OM⃗. Si |k| > 1 : agrandissement. Si |k| < 1 : réduction. Si k < 0 : inversion.</div>
+
+<h3>7.2 Effet sur les longueurs et aires</h3>
+<div class="f">Longueurs × |k| &nbsp;|&nbsp; Aires × k² &nbsp;|&nbsp; Volumes × |k|³</div>
+
+<div class="dm"><strong>Démonstration pour les aires :</strong> Un carré de côté a a une aire a². Après homothétie de rapport k, le côté devient ka et l'aire (ka)² = k²a². Le facteur est k². ∎</div>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 :</strong> Homothétie de rapport 3. Un segment de 4 cm donne un segment de ?</p><div class="C"><strong>Rép :</strong> 4 × 3 = <strong>12 cm</strong>.</div>
+  <p><strong>Ex 2 ⭐ :</strong> On agrandit une photo de rapport 2. Son aire est multipliée par ?</p><div class="C"><strong>Rép :</strong> 2² = <strong>4</strong>.</div>
+  <p><strong>Ex 3 ⭐⭐ :</strong> Une maquette au 1/50. Le bâtiment réel a un volume de 1 000 m³. Volume de la maquette ?</p><div class="C"><strong>Rép :</strong> V<sub>maq</sub> = 1000 × (1/50)³ = 1000/125 000 = <strong>0,008 m³ = 8 dm³ = 8 L</strong>.</div>
+</div>
+
+<div class="part">PARTIE 4 — PROBABILITÉS & STATISTIQUES</div>
+
+<h2 id="c8">Chapitre 8 — Probabilités</h2>
+
+<h3>8.1 Vocabulaire</h3>
+<div class="d"><strong>Expérience aléatoire :</strong> Issue imprévisible. <strong>Univers Ω :</strong> Toutes les issues possibles. <strong>Événement :</strong> Sous-ensemble de Ω.</div>
+
+<h3>8.2 Calcul</h3>
+<div class="f">P(A) = nombre de cas favorables / nombre de cas possibles &nbsp;(équiprobabilité)<br>
+P(Ā) = 1 − P(A)</div>
+
+<div class="dm"><strong>Démonstration de P(Ā) = 1 − P(A) :</strong><br>
+A et Ā sont incompatibles et A ∪ Ā = Ω. Donc P(A) + P(Ā) = P(Ω) = 1. ∎</div>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 :</strong> On lance un dé. P(pair) ? P(≥5) ?</p><div class="C"><strong>Rép :</strong> P(pair) = 3/6 = <strong>1/2</strong>. P(≥5) = 2/6 = <strong>1/3</strong>.</div>
+  <p><strong>Ex 2 :</strong> On tire une carte dans un jeu de 52. P(as) ? P(cœur) ?</p><div class="C"><strong>Rép :</strong> P(as) = 4/52 = <strong>1/13</strong>. P(cœur) = 13/52 = <strong>1/4</strong>.</div>
+  <p><strong>Ex 3 ⭐ :</strong> On lance 2 dés. P(somme = 7) ? P(somme ≥ 10) ?</p><div class="C"><strong>Rép :</strong> 36 cas. Somme 7 : 6 cas → <strong>1/6</strong>. Somme ≥ 10 : (4,6)(5,5)(5,6)(6,4)(6,5)(6,6) = 6 cas → <strong>1/6</strong>.</div>
+  <p><strong>Ex 4 ⭐⭐ :</strong> 3 pièces. P(au moins 2 piles) ?</p><div class="C"><strong>Rép :</strong> <strong>1/2</strong>.</div>
+  <p><strong>Ex 5 :</strong> Sac : 4 rouges, 3 bleues, 2 vertes. P(bleue) ? P(pas rouge) ?</p><div class="C"><strong>Rép :</strong> P(B) = <strong>3/9 = 1/3</strong>. P(pas R) = <strong>5/9</strong>.</div>
+  <p><strong>Ex 6 ⭐ :</strong> On lance un dé. A = « multiple de 3 ». B = « pair ». P(A∪B) ?</p><div class="C"><strong>Rép :</strong> A={3,6}, B={2,4,6}. A∩B={6}. P(A∪B) = 2/6+3/6−1/6 = <strong>4/6 = 2/3</strong>.</div>
+  <p><strong>Ex 7 ⭐⭐ :</strong> On tire 2 cartes successivement (sans remise) dans un jeu de 52. P(2 as) ?</p><div class="C"><strong>Rép :</strong> P = (4/52) × (3/51) = 12/2652 = <strong>1/221</strong>.</div>
+</div>
+
+
+<h2 id="c8b">Chapitre 8b — Inéquations</h2>
+
+<h3>Résolution</h3>
+<div class="f">ax + b ≤ c → même méthode que les équations, mais on <strong>inverse</strong> le signe si on ×÷ par un nombre négatif.</div>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 :</strong> 3x − 7 ≤ 8.</p><div class="C"><strong>Rép :</strong> 3x ≤ 15 → <strong>x ≤ 5</strong>.</div>
+  <p><strong>Ex 2 :</strong> −2x + 3 > 9.</p><div class="C"><strong>Rép :</strong> −2x > 6 → <strong>x < −3</strong> (on inverse !).</div>
+  <p><strong>Ex 3 ⭐ :</strong> Un forfait A coûte 20€ + 0,10€/min. Un forfait B coûte 0,30€/min. À partir de combien de minutes A est-il plus avantageux ?</p><div class="C"><strong>Rép :</strong> 20+0,1x < 0,3x → 20 < 0,2x → x > 100. <strong>A est mieux à partir de 100 min</strong>.</div>
+</div>
+
+<h2 id="c8c">Chapitre 8c — Statistiques</h2>
+
+<h3>Médiane et quartiles</h3>
+<div class="f">Médiane = valeur qui sépare la série ordonnée en deux moitiés<br>
+Q₁ = médiane de la 1ʳᵉ moitié (25 %) &nbsp;|&nbsp; Q₃ = médiane de la 2ᵉ moitié (75 %)<br>
+Écart interquartile = Q₃ − Q₁</div>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 :</strong> Série : 2, 5, 7, 8, 9, 12, 15, 18, 20. Médiane ? Q₁ ? Q₃ ?</p><div class="C"><strong>Rép :</strong> 9 valeurs → médiane = 5ᵉ = <strong>9</strong>. Q₁ = méd. de {2,5,7,8} = (5+7)/2 = <strong>6</strong>. Q₃ = méd. de {12,15,18,20} = (15+18)/2 = <strong>16,5</strong>.</div>
+  <p><strong>Ex 2 ⭐ :</strong> Deux classes ont la même moyenne (12) mais classe A a un écart interquartile de 4 et classe B de 10. Laquelle est la plus homogène ?</p><div class="C"><strong>Rép :</strong> <strong>Classe A</strong> (écart plus petit → notes plus resserrées).</div>
+</div>
+
+<h2 id="c8d">Chapitre 8d — Volumes (compléments)</h2>
+
+<div class="f">Pyramide : V = (1/3) × Aire base × h &nbsp;|&nbsp; Cône : V = (1/3)πr²h<br>
+Sphère : V = (4/3)πr³ &nbsp;|&nbsp; Aire sphère = 4πr²</div>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 :</strong> Boule de rayon 3 cm. Volume ? Aire ?</p><div class="C"><strong>Rép :</strong> V = (4/3)π×27 = 36π ≈ <strong>113,1 cm³</strong>. A = 4π×9 = 36π ≈ <strong>113,1 cm²</strong>.</div>
+  <p><strong>Ex 2 ⭐ :</strong> On agrandit une sphère de rapport 2. Son volume est multiplié par ?</p><div class="C"><strong>Rép :</strong> 2³ = <strong>8</strong>.</div>
+</div>
+
+<h2 id="c8e">Chapitre 8e — Algorithmique (Python/Scratch)</h2>
+
+<div class="d"><strong>Algorithme :</strong> Suite d'instructions pour résoudre un problème. En 3ᵉ on utilise Scratch ou Python.</div>
+
+<pre style="background:var(--g50);padding:16px;border-radius:8px;font-family:monospace;margin:12px 0;">
+# Trouver le plus petit n tel que 2^n > 1000
+n = 0
+while 2**n <= 1000:
+    n = n + 1
+print(n)    # affiche 10
+</pre>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 :</strong> Que fait ce programme Scratch : « Mettre x à 1. Répéter 5 fois : mettre x à x × 2 » ?</p><div class="C"><strong>Rép :</strong> x = 1, 2, 4, 8, 16, 32. Il calcule <strong>2⁵ = 32</strong>.</div>
+  <p><strong>Ex 2 ⭐ :</strong> Écrire un algorithme qui calcule la somme 1 + 2 + 3 + … + 100.</p><div class="C"><strong>Rép :</strong> S = 0. Pour i de 1 à 100 : S = S + i. Résultat : <strong>5 050</strong>.</div>
+</div>
+
+
+<div class="part">BREVET BLANC</div>
+
+<div class="bb">
+<h3>📝 Brevet Blanc — 2h (100 points)</h3>
+
+<p><strong>Exercice 1 (20 pts) :</strong> Décomposer 756 en facteurs premiers. PGCD(756, 540). Simplifier 756/540.</p>
+<div class="C"><strong>Correction :</strong> 756 = 2² × 3³ × 7. 540 = 2² × 3³ × 5. PGCD = 2² × 3³ = 108. 756/540 = <strong>7/5</strong>.</div>
+
+<p><strong>Exercice 2 (15 pts) :</strong> Développer (3x − 4)² puis factoriser 25x² − 20x + 4.</p>
+<div class="C"><strong>Correction :</strong> (3x−4)² = 9x² − 24x + 16. 25x² − 20x + 4 = <strong>(5x − 2)²</strong>.</div>
+
+<p><strong>Exercice 3 (20 pts) :</strong> Triangle rectangle ABC en A, AB = 8, angle B = 35°. Calculer AC et BC.</p>
+<div class="C"><strong>Correction :</strong> tan 35° = AC/AB → AC = 8 × tan 35° ≈ 8 × 0,7002 ≈ <strong>5,6</strong>. cos 35° = AB/BC → BC = 8/cos 35° ≈ 8/0,8192 ≈ <strong>9,77</strong>.</div>
+
+<p><strong>Exercice 4 (20 pts) :</strong> (MN)//(BC), AM = 6, AB = 15, BC = 10. Calculer MN. Si de plus AN = 8, calculer AC.</p>
+<div class="C"><strong>Correction :</strong> AM/AB = MN/BC → 6/15 = MN/10 → MN = <strong>4</strong>. AM/AB = AN/AC → 6/15 = 8/AC → AC = <strong>20</strong>.</div>
+
+<p><strong>Exercice 5 (15 pts) :</strong> f(x) = −3x + 12. Résoudre f(x) = 0, f(x) > 0. Tracer la droite.</p>
+<div class="C"><strong>Correction :</strong> f(x) = 0 → x = <strong>4</strong>. f(x) > 0 → −3x > −12 → <strong>x < 4</strong>. Droite décroissante passant par (0,12) et (4,0).</div>
+
+<p><strong>Exercice 6 (10 pts) :</strong> Simplifier √50 + 3√2 − √18. Puis calculer (√5 − 1)².</p>
+<div class="C"><strong>Correction :</strong> 5√2 + 3√2 − 3√2 = <strong>5√2</strong>. (√5−1)² = 5 − 2√5 + 1 = <strong>6 − 2√5</strong>.</div>
+</div>
+
+<p style="text-align:center;margin-top:40px;color:var(--g600);font-style:italic;">Bon courage pour le brevet ! 💪</p>
+
+<div class="part" style="background:#f59e0b;">SCRATCH / PYTHON — Programmation</div>
+
+<h2>Algorithmes de 3ème</h2>
+
+<h3>Fonctions en Python</h3>
+<pre style="background:var(--g50);padding:16px;border-radius:8px;font-family:monospace;">
+def f(x):
+    return 3*x - 5
+
+# Tableau de valeurs
+for x in range(-3, 6):
+    print(f"f({x}) = {f(x)}")
+
+# Trouver l'antécédent de 0
+# f(x) = 0  →  3x - 5 = 0  →  x = 5/3
+</pre>
+
+<h3>Simulation de probabilités</h3>
+<pre style="background:var(--g50);padding:16px;border-radius:8px;font-family:monospace;">
+from random import randint
+
+# Simuler 10000 lancers de 2 dés
+N = 10000
+nb_sept = 0
+for _ in range(N):
+    if randint(1,6) + randint(1,6) == 7:
+        nb_sept += 1
+print(f"Fréquence somme=7 : {nb_sept/N:.3f}")  # ≈ 0.167
+</pre>
+
+<h3>Suite de Syracuse</h3>
+<pre style="background:var(--g50);padding:16px;border-radius:8px;font-family:monospace;">
+def syracuse(n):
+    suite = [n]
+    while n != 1:
+        if n % 2 == 0:
+            n = n // 2
+        else:
+            n = 3*n + 1
+        suite.append(n)
+    return suite
+
+print(syracuse(7))  # [7, 22, 11, 34, 17, 52, 26, 13, 40, 20, 10, 5, 16, 8, 4, 2, 1]
+</pre>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 :</strong> Écrire une fonction Python qui prend un nombre et dit s'il est premier.</p>
+  <div class="C"><strong>Rép :</strong><pre style="background:var(--rl);padding:12px;border-radius:8px;font-family:monospace;">def est_premier(n):
+    if n < 2: return False
+    for d in range(2, int(n**0.5)+1):
+        if n % d == 0: return False
+    return True</pre></div>
+  <p><strong>Ex 2 :</strong> Écrire une fonction qui décompose n en facteurs premiers.</p>
+  <div class="C"><strong>Rép :</strong><pre style="background:var(--rl);padding:12px;border-radius:8px;font-family:monospace;">def decompose(n):
+    facteurs = []
+    d = 2
+    while d * d <= n:
+        while n % d == 0:
+            facteurs.append(d)
+            n //= d
+        d += 1
+    if n > 1: facteurs.append(n)
+    return facteurs</pre></div>
+  <p><strong>Ex 3 ⭐ :</strong> Simuler 10 000 tirages de 3 pièces et estimer P(au moins 2 piles).</p>
+  <div class="C"><strong>Rép :</strong><pre style="background:var(--rl);padding:12px;border-radius:8px;font-family:monospace;">from random import randint
+c = 0
+for _ in range(10000):
+    piles = sum(randint(0,1) for _ in range(3))
+    if piles >= 2: c += 1
+print(c/10000)  # ≈ 0.50</pre></div>
+  <p><strong>Ex 4 ⭐⭐ :</strong> PGCD par l'algorithme d'Euclide en Python.</p>
+  <div class="C"><strong>Rép :</strong><pre style="background:var(--rl);padding:12px;border-radius:8px;font-family:monospace;">def pgcd(a, b):
+    while b != 0:
+        a, b = b, a % b
+    return a</pre></div>
+</div>
+
+</body>
+</html>

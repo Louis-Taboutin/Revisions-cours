@@ -1,0 +1,1060 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maths Seconde — Cours complet + Exercices</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+  :root{--b:#1a56db;--bl:#e8effc;--g:#047857;--gl:#ecfdf5;--o:#c2410c;--ol:#fff7ed;--r:#b91c1c;--rl:#fef2f2;--p:#7c3aed;--pl:#f5f3ff;--t:#0f766e;--tl:#f0fdfa;--g50:#f9fafb;--g200:#e5e7eb;--g600:#4b5563;--g800:#1f2937;}
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{font-family:'Inter',sans-serif;color:var(--g800);line-height:1.8;background:#fff;max-width:920px;margin:0 auto;padding:40px 30px 80px;}
+  h1{font-size:2rem;text-align:center;color:var(--b);margin-bottom:6px;}
+  .sub{text-align:center;color:var(--g600);margin-bottom:40px;}
+  h2{font-size:1.45rem;color:var(--b);border-bottom:3px solid var(--b);padding-bottom:6px;margin:50px 0 20px;}
+  h3{font-size:1.15rem;color:var(--g800);margin:26px 0 10px;padding-left:12px;border-left:4px solid var(--b);}
+  p{margin-bottom:12px;}
+  .f{background:var(--bl);border:1px solid #bfdbfe;border-radius:8px;padding:14px 20px;margin:16px 0;text-align:center;font-weight:500;}
+  .d{background:var(--gl);border-left:4px solid var(--g);border-radius:0 8px 8px 0;padding:14px 20px;margin:16px 0;} .d strong{color:var(--g);}
+  .w{background:var(--ol);border-left:4px solid var(--o);border-radius:0 8px 8px 0;padding:14px 20px;margin:16px 0;} .w strong{color:var(--o);}
+  .dm{background:var(--tl);border-left:4px solid var(--t);border-radius:0 8px 8px 0;padding:14px 20px;margin:16px 0;} .dm strong{color:var(--t);}
+  .ex{background:var(--pl);border-left:4px solid var(--p);border-radius:0 8px 8px 0;padding:14px 20px;margin:16px 0;}
+  .E{background:var(--g50);border:1px solid var(--g200);border-radius:10px;padding:20px 24px;margin:20px 0;} .E h4{color:var(--r);margin-top:0;}
+  .C{background:var(--rl);border-radius:8px;padding:14px 20px;margin-top:12px;} .C strong{color:var(--r);}
+  table{width:100%;border-collapse:collapse;margin:16px 0;font-size:.95rem;}
+  th,td{border:1px solid var(--g200);padding:10px 14px;text-align:center;}
+  th{background:var(--bl);font-weight:600;color:var(--b);}
+  ul,ol{margin:8px 0 12px 24px;} li{margin-bottom:6px;}
+  .toc{background:var(--g50);border:1px solid var(--g200);border-radius:10px;padding:24px 30px;margin-bottom:40px;}
+  .toc h3{border:none;padding:0;margin-top:0;}
+  .toc ol{list-style:none;padding-left:0;} .toc>ol>li{font-weight:600;margin-bottom:6px;}
+  .toc ol ol{padding-left:20px;margin:4px 0;} .toc ol ol li{font-weight:400;font-size:.93rem;}
+  .toc a{color:var(--b);text-decoration:none;}
+  .part{background:var(--b);color:#fff;text-align:center;padding:20px;border-radius:10px;margin:60px 0 30px;font-size:1.35rem;font-weight:700;}
+  @media print{.part{break-before:page;}.E{break-inside:avoid;}}
+</style>
+</head>
+<body>
+
+<h1>Mathématiques — Seconde</h1>
+<p class="sub">Cours complet avec démonstrations + Exercices corrigés — Programme intégral</p>
+
+<div class="toc">
+<h3>📋 Sommaire</h3>
+<ol>
+  <li>NOMBRES & CALCULS
+    <ol>
+      <li><a href="#c1">Ensembles de nombres & Intervalles</a></li>
+      <li><a href="#c2">Calcul littéral & Identités remarquables</a></li>
+      <li><a href="#c3">Équations & Inéquations</a></li>
+      <li><a href="#c4">Proportions, pourcentages & Évolutions</a></li>
+    </ol>
+  </li>
+  <li>FONCTIONS
+    <ol>
+      <li><a href="#c5">Notion de fonction</a></li>
+      <li><a href="#c6">Fonctions de référence</a></li>
+      <li><a href="#c7">Études de fonctions & Tableau de variations</a></li>
+      <li><a href="#c8">Résolution graphique</a></li>
+    </ol>
+  </li>
+  <li>GÉOMÉTRIE
+    <ol>
+      <li><a href="#c9">Vecteurs du plan</a></li>
+      <li><a href="#c10">Repérage & Coordonnées</a></li>
+      <li><a href="#c11">Équations de droites & Systèmes</a></li>
+    </ol>
+  </li>
+  <li>STATISTIQUES & PROBABILITÉS
+    <ol>
+      <li><a href="#c12">Statistiques descriptives</a></li>
+      <li><a href="#c13">Probabilités</a></li>
+      <li><a href="#c14">Échantillonnage</a></li>
+    </ol>
+  </li>
+  <li>ALGORITHMIQUE
+    <ol>
+      <li><a href="#c15">Algorithmique & Python</a></li>
+    </ol>
+  </li>
+</ol>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════ -->
+
+
+<div class="part" style="background:#7c3aed;">PRÉREQUIS — Tout le programme du collège, niveau par niveau</div>
+
+<!-- ═══════════════════════════════════════ -->
+<!-- 6ÈME -->
+<!-- ═══════════════════════════════════════ -->
+<h2 id="r6" style="color:#7c3aed;border-color:#7c3aed;">🟣 NIVEAU 6ème</h2>
+
+<h3>6ème — Nombres & Calculs</h3>
+
+<div class="d"><strong>Nombres entiers et décimaux :</strong> Un nombre décimal a une partie entière et une partie décimale. Exemple : 45,307 → partie entière = 45, partie décimale = 0,307. Chiffre des dizaines = 4, chiffre des dixièmes = 3, chiffre des centièmes = 0.</div>
+
+<div class="f">Ordre de grandeur : on arrondit chaque nombre pour estimer un résultat.<br>Ex : 398 × 21 ≈ 400 × 20 = 8 000 (résultat exact : 8 358).</div>
+
+<div class="d"><strong>Division euclidienne :</strong> a = b × q + r avec 0 ≤ r < b.<br>
+Exemple : 157 = 12 × 13 + 1. Quotient = 13, reste = 1.</div>
+
+<div class="d"><strong>Critères de divisibilité :</strong><br>
+Par 2 : chiffre des unités pair. Par 5 : termine par 0 ou 5. Par 3 : somme des chiffres divisible par 3. Par 9 : somme des chiffres divisible par 9. Par 4 : les deux derniers chiffres forment un multiple de 4.</div>
+
+<div class="d"><strong>Fractions — Introduction :</strong> La fraction a/b représente a parts d'un tout divisé en b parts égales. 3/4 = trois quarts. Fractions égales : a/b = (a×k)/(b×k). Exemple : 2/3 = 6/9 = 10/15.</div>
+
+<div class="E">
+  <h4>✏️ Exercices 6ème — Nombres</h4>
+  <p><strong>Ex 1 :</strong> Calculer 456 ÷ 12 (division euclidienne).</p>
+  <div class="C"><strong>Rép :</strong> 456 = 12 × 38 + 0. Quotient = <strong>38</strong>, reste = 0 (divisible).</div>
+  <p><strong>Ex 2 :</strong> 2 346 est-il divisible par 3 ? par 9 ?</p>
+  <div class="C"><strong>Rép :</strong> Somme : 2+3+4+6 = 15. 15 divisible par 3 → <strong>oui par 3</strong>. 15 non divisible par 9 → <strong>non par 9</strong>.</div>
+  <p><strong>Ex 3 :</strong> Simplifier 12/18 et 45/60.</p>
+  <div class="C"><strong>Rép :</strong> 12/18 = 2/3 (÷6). 45/60 = 3/4 (÷15).</div>
+  <p><strong>Ex 4 ⭐ :</strong> Ranger dans l'ordre croissant : 3/4, 2/3, 5/6.</p>
+  <div class="C"><strong>Rép :</strong> Dénominateur commun 12 : 9/12, 8/12, 10/12. Ordre : <strong>2/3 < 3/4 < 5/6</strong>.</div>
+</div>
+
+<h3>6ème — Géométrie</h3>
+
+<div class="d"><strong>Droites, segments, demi-droites :</strong> Une droite est illimitée des deux côtés. Un segment [AB] est limité par A et B. Une demi-droite [AB) part de A et passe par B sans s'arrêter.</div>
+
+<div class="d"><strong>Cercle :</strong> Ensemble des points à distance r (rayon) du centre O. Diamètre = 2r.</div>
+
+<div class="f">Périmètre du cercle = 2πr &nbsp;|&nbsp; Aire du disque = πr²</div>
+
+<div class="d"><strong>Médiatrice :</strong> Droite perpendiculaire à un segment en son milieu. Tout point de la médiatrice de [AB] est équidistant de A et B.</div>
+
+<div class="d"><strong>Symétrie axiale :</strong> Le symétrique de M par rapport à une droite (d) est le point M' tel que (d) est la médiatrice de [MM']. Les longueurs et les angles sont conservés.</div>
+
+<div class="f">Aire du rectangle = L × l &nbsp;|&nbsp; Aire du triangle = b × h / 2 &nbsp;|&nbsp; Aire du parallélogramme = b × h</div>
+
+<div class="f">Volume du pavé droit = L × l × h &nbsp;|&nbsp; Volume du cube = c³</div>
+
+<div class="E">
+  <h4>✏️ Exercices 6ème — Géométrie</h4>
+  <p><strong>Ex 1 :</strong> Périmètre et aire d'un cercle de rayon 7 cm.</p>
+  <div class="C"><strong>Rép :</strong> P = 2π×7 = 14π ≈ <strong>43,98 cm</strong>. A = π×49 ≈ <strong>153,94 cm²</strong>.</div>
+  <p><strong>Ex 2 :</strong> Aire d'un triangle de base 8 cm et hauteur 5 cm.</p>
+  <div class="C"><strong>Rép :</strong> A = 8×5/2 = <strong>20 cm²</strong>.</div>
+  <p><strong>Ex 3 ⭐ :</strong> Volume d'un pavé droit de dimensions 4 cm, 6 cm, 3 cm. Le convertir en litres.</p>
+  <div class="C"><strong>Rép :</strong> V = 4×6×3 = <strong>72 cm³</strong> = 0,072 L (car 1 L = 1 000 cm³).</div>
+</div>
+
+<!-- ═══════════════════════════════════════ -->
+<!-- 5ÈME -->
+<!-- ═══════════════════════════════════════ -->
+<h2 id="r5" style="color:#7c3aed;border-color:#7c3aed;">🟣 NIVEAU 5ème</h2>
+
+<h3>5ème — Nombres relatifs</h3>
+
+<div class="d"><strong>Nombres relatifs :</strong> Nombres positifs et négatifs. Repérés sur une droite graduée. |−7| = 7 (distance à zéro).</div>
+
+<div class="f">Addition : (+3) + (−5) = −2 &nbsp;|&nbsp; (−4) + (−3) = −7 &nbsp;|&nbsp; (−6) + (+8) = +2<br>
+Règle : même signe → on additionne, on garde le signe. Signes différents → on soustrait, on garde le signe du plus grand.</div>
+
+<div class="f">Soustraction = addition de l'opposé : a − b = a + (−b)<br>
+(+5) − (+8) = (+5) + (−8) = −3 &nbsp;|&nbsp; (−3) − (−7) = (−3) + (+7) = +4</div>
+
+<h3>5ème — Fractions (opérations)</h3>
+
+<div class="f">Addition/Soustraction : même dénominateur obligatoire<br>
+a/n + b/n = (a+b)/n &nbsp;|&nbsp; a/b + c/d = (ad+bc)/(bd)</div>
+
+<div class="ex"><strong>Exemples :</strong> 2/5 + 3/5 = 5/5 = 1. 1/3 + 1/4 = 4/12 + 3/12 = 7/12. 5/6 − 1/3 = 5/6 − 2/6 = 3/6 = 1/2.</div>
+
+<h3>5ème — Proportionnalité</h3>
+
+<div class="d"><strong>Proportionnalité :</strong> Deux grandeurs sont proportionnelles si le rapport entre elles est constant (coefficient de proportionnalité).</div>
+
+<div class="f">Tableau de proportionnalité : a/b = c/d ⟺ a×d = b×c &nbsp;(produit en croix)</div>
+
+<div class="d"><strong>Pourcentage :</strong> t % de N = (t/100) × N. Exemple : 15 % de 240 = 0,15 × 240 = 36.</div>
+
+<div class="d"><strong>Échelle :</strong> Échelle = distance sur le plan / distance réelle. Ex : échelle 1/50 000 → 1 cm sur la carte = 500 m en réalité.</div>
+
+<h3>5ème — Géométrie</h3>
+
+<div class="d"><strong>Angles :</strong> Aigu < 90° ; Droit = 90° ; Obtus > 90° ; Plat = 180°. Angles complémentaires : somme = 90°. Angles supplémentaires : somme = 180°.</div>
+
+<div class="d"><strong>Angles alternes-internes :</strong> Si deux droites sont parallèles et coupées par une sécante, les angles alternes-internes sont égaux.</div>
+
+<div class="d"><strong>Somme des angles d'un triangle = 180°.</strong></div>
+
+<div class="d"><strong>Symétrie centrale :</strong> Le symétrique de M par rapport au point O est le point M' tel que O est le milieu de [MM']. Un parallélogramme admet un centre de symétrie (intersection des diagonales).</div>
+
+<div class="f">Aire du triangle = b×h/2 &nbsp;|&nbsp; Aire du losange = d₁×d₂/2 &nbsp;|&nbsp; Aire du trapèze = (B+b)×h/2</div>
+
+<div class="f">Volume du prisme droit = Aire de base × hauteur<br>Volume du cylindre = πr²h</div>
+
+<div class="E">
+  <h4>✏️ Exercices 5ème</h4>
+  <p><strong>Ex 1 :</strong> Calculer (−8) + (+3) − (−5).</p>
+  <div class="C"><strong>Rép :</strong> −8 + 3 + 5 = <strong>0</strong>.</div>
+  <p><strong>Ex 2 :</strong> 3/4 − 2/3 = ?</p>
+  <div class="C"><strong>Rép :</strong> 9/12 − 8/12 = <strong>1/12</strong>.</div>
+  <p><strong>Ex 3 :</strong> Un article coûte 65 €. Il est soldé à −20 %. Prix soldé ?</p>
+  <div class="C"><strong>Rép :</strong> 20 % de 65 = 13. Prix = 65 − 13 = <strong>52 €</strong>.</div>
+  <p><strong>Ex 4 ⭐ :</strong> Angles d'un triangle : 47° et 63°. Le troisième angle ?</p>
+  <div class="C"><strong>Rép :</strong> 180 − 47 − 63 = <strong>70°</strong>.</div>
+  <p><strong>Ex 5 ⭐ :</strong> Volume d'un cylindre de rayon 3 cm et hauteur 10 cm.</p>
+  <div class="C"><strong>Rép :</strong> V = π × 9 × 10 = 90π ≈ <strong>282,7 cm³</strong>.</div>
+  <p><strong>Ex 6 ⭐ :</strong> Sur une carte au 1/25 000, deux villes sont distantes de 8 cm. Distance réelle ?</p>
+  <div class="C"><strong>Rép :</strong> 8 × 25 000 = 200 000 cm = <strong>2 km</strong>.</div>
+</div>
+
+<!-- ═══════════════════════════════════════ -->
+<!-- 4ÈME -->
+<!-- ═══════════════════════════════════════ -->
+<h2 id="r4" style="color:#7c3aed;border-color:#7c3aed;">🟣 NIVEAU 4ème</h2>
+
+<h3>4ème — Nombres relatifs (multiplication & division)</h3>
+
+<div class="f">Règle des signes :<br>
+(+) × (+) = (+) &nbsp;|&nbsp; (−) × (−) = (+) &nbsp;|&nbsp; (+) × (−) = (−) &nbsp;|&nbsp; (−) × (+) = (−)<br>
+Même signe → produit positif. Signes différents → produit négatif.</div>
+
+<div class="ex"><strong>Exemples :</strong> (−3) × (−5) = +15. (−4) × 7 = −28. (−2)³ = (−2)×(−2)×(−2) = −8.</div>
+
+<h3>4ème — Fractions (multiplication & division)</h3>
+
+<div class="f">Multiplication : a/b × c/d = (a×c)/(b×d)<br>Division : a/b ÷ c/d = a/b × d/c</div>
+
+<div class="ex"><strong>Exemples :</strong> 3/5 × 10/9 = 30/45 = 2/3. 5/6 ÷ 2/3 = 5/6 × 3/2 = 15/12 = 5/4.</div>
+
+<h3>4ème — Puissances</h3>
+
+<div class="f">a<sup>n</sup> = a × a × … × a (n fois) &nbsp;|&nbsp; a<sup>0</sup> = 1 &nbsp;|&nbsp; a<sup>−n</sup> = 1/a<sup>n</sup></div>
+<div class="f">a<sup>n</sup> × a<sup>m</sup> = a<sup>n+m</sup> &nbsp;|&nbsp; a<sup>n</sup>/a<sup>m</sup> = a<sup>n−m</sup> &nbsp;|&nbsp; (a<sup>n</sup>)<sup>m</sup> = a<sup>n×m</sup> &nbsp;|&nbsp; (ab)<sup>n</sup> = a<sup>n</sup>b<sup>n</sup></div>
+
+<div class="d"><strong>Notation scientifique :</strong> a × 10<sup>n</sup> avec 1 ≤ a < 10.<br>
+Exemples : 32 000 = 3,2 × 10⁴. 0,0045 = 4,5 × 10<sup>−3</sup>.</div>
+
+<h3>4ème — Calcul littéral</h3>
+
+<div class="f">Simple distributivité : k(a + b) = ka + kb<br>Double distributivité : (a+b)(c+d) = ac + ad + bc + bd</div>
+
+<div class="d"><strong>Réduire une expression :</strong> Regrouper les termes de même nature.<br>
+3x + 5 − 7x + 2 = (3x − 7x) + (5 + 2) = −4x + 7.</div>
+
+<div class="d"><strong>Factoriser :</strong> Trouver le facteur commun.<br>
+6x + 15 = 3(2x + 5). 4x² − 12x = 4x(x − 3).</div>
+
+<h3>4ème — Équations</h3>
+
+<div class="d"><strong>Résoudre ax + b = c :</strong> Isoler x en effectuant les mêmes opérations des deux côtés.</div>
+
+<div class="ex"><strong>Exemple :</strong> 3x − 7 = 2x + 5 → 3x − 2x = 5 + 7 → x = 12.</div>
+
+<h3>4ème — Géométrie : Théorème de Pythagore</h3>
+
+<div class="d"><strong>Théorème de Pythagore :</strong> Dans un triangle <strong>rectangle</strong>, le carré de l'hypoténuse est égal à la somme des carrés des deux autres côtés : <strong>BC² = AB² + AC²</strong> (l'angle droit est en A).</div>
+
+<div class="d"><strong>Réciproque :</strong> Si BC² = AB² + AC², alors le triangle est rectangle en A.</div>
+
+<div class="ex"><strong>Calculer un côté :</strong> Triangle rectangle, côtés 6 et 8. Hypoténuse = √(36+64) = √100 = 10.<br>
+<strong>Calculer l'autre côté :</strong> Hypoténuse 13, un côté 5. Autre côté = √(169−25) = √144 = 12.</div>
+
+<h3>4ème — Géométrie : Translations & Rotations</h3>
+
+<div class="d"><strong>Translation :</strong> Déplacement de tous les points dans la même direction, même sens, même distance (défini par un vecteur). Conserve les longueurs, les angles et le parallélisme.</div>
+
+<div class="d"><strong>Rotation :</strong> Transformation qui tourne tous les points d'un même angle autour d'un centre fixe. Conserve les longueurs et les angles.</div>
+
+<h3>4ème — Statistiques</h3>
+
+<div class="f">Moyenne = Σ(valeurs × effectifs) / effectif total<br>Médiane = valeur qui sépare la série ordonnée en deux moitiés<br>Étendue = max − min</div>
+
+<div class="E">
+  <h4>✏️ Exercices 4ème</h4>
+  <p><strong>Ex 1 :</strong> Calculer (−3)² et (−2)⁴ et (−1)⁷.</p>
+  <div class="C"><strong>Rép :</strong> (−3)² = <strong>9</strong>. (−2)⁴ = <strong>16</strong>. (−1)⁷ = <strong>−1</strong> (exposant impair → négatif).</div>
+  <p><strong>Ex 2 :</strong> Écrire en notation scientifique : 6 700 000 et 0,000 089.</p>
+  <div class="C"><strong>Rép :</strong> <strong>6,7 × 10⁶</strong> et <strong>8,9 × 10<sup>−5</sup></strong>.</div>
+  <p><strong>Ex 3 :</strong> Développer et réduire (3x + 2)(x − 5).</p>
+  <div class="C"><strong>Rép :</strong> 3x² − 15x + 2x − 10 = <strong>3x² − 13x − 10</strong>.</div>
+  <p><strong>Ex 4 :</strong> Résoudre 5(x − 2) = 3x + 4.</p>
+  <div class="C"><strong>Rép :</strong> 5x − 10 = 3x + 4 → 2x = 14 → <strong>x = 7</strong>.</div>
+  <p><strong>Ex 5 ⭐ :</strong> Un triangle a des côtés de 9 cm, 12 cm et 15 cm. Est-il rectangle ?</p>
+  <div class="C"><strong>Rép :</strong> 9² + 12² = 81 + 144 = 225 = 15². <strong>Oui, rectangle</strong> (hypoténuse = 15).</div>
+  <p><strong>Ex 6 ⭐ :</strong> Simplifier 2³ × 2⁵ / 2⁴ puis (3²)³ × 3⁻⁴.</p>
+  <div class="C"><strong>Rép :</strong> 2<sup>3+5−4</sup> = <strong>2⁴ = 16</strong>. 3<sup>6−4</sup> = <strong>3² = 9</strong>.</div>
+  <p><strong>Ex 7 ⭐ :</strong> Factoriser 15x² − 10x + 25x − 20 (grouper les termes).</p>
+  <div class="C"><strong>Rép :</strong> 5x(3x − 2) + 5(5x − 4)… En fait, groupons autrement : (15x² + 25x) + (−10x − 20) = 5x(3x+5) − 10(x+2). Pas de facteur commun évident. Essayons : 15x² + 15x − 20 (réduit) = 5(3x² + 3x − 4). <strong>5(3x² + 3x − 4)</strong>.</div>
+  <p><strong>Ex 8 ⭐⭐ :</strong> Un mât de 5 m projette une ombre de 12 m au sol. Un hauban relie le sommet du mât au bout de l'ombre. Longueur du hauban ?</p>
+  <div class="C"><strong>Rép :</strong> Triangle rectangle (mât vertical, ombre horizontale). Hauban = √(5² + 12²) = √(25 + 144) = √169 = <strong>13 m</strong>.</div>
+</div>
+
+<!-- ═══════════════════════════════════════ -->
+<!-- 3ÈME -->
+<!-- ═══════════════════════════════════════ -->
+<h2 id="r3" style="color:#7c3aed;border-color:#7c3aed;">🟣 NIVEAU 3ème</h2>
+
+<h3>3ème — Arithmétique</h3>
+
+<div class="d"><strong>Nombres premiers :</strong> Un nombre est premier s'il n'a que 1 et lui-même comme diviseurs. Les premiers : 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31…</div>
+
+<div class="d"><strong>Décomposition en facteurs premiers :</strong> Tout entier ≥ 2 s'écrit de façon unique comme produit de nombres premiers.<br>
+Ex : 360 = 2³ × 3² × 5. 84 = 2² × 3 × 7.</div>
+
+<div class="d"><strong>PGCD :</strong> Plus grand diviseur commun. Sert à simplifier les fractions.<br>
+PGCD(84, 360) : 84 = 2² × 3 × 7 et 360 = 2³ × 3² × 5 → PGCD = 2² × 3 = 12.<br>
+Donc 84/360 = 7/30.</div>
+
+<h3>3ème — Racines carrées</h3>
+
+<div class="f">√(a×b) = √a × √b &nbsp;|&nbsp; √(a/b) = √a/√b &nbsp;|&nbsp; (√a)² = a &nbsp;|&nbsp; √(a²) = |a|</div>
+
+<div class="w"><strong>Piège fondamental :</strong> √(a + b) ≠ √a + √b !<br>√(9 + 16) = √25 = 5 ≠ √9 + √16 = 3 + 4 = 7.</div>
+
+<div class="d"><strong>Simplifier une racine :</strong> Chercher le plus grand carré parfait qui divise le nombre sous la racine.<br>
+√50 = √(25 × 2) = 5√2. √72 = √(36 × 2) = 6√2. √48 = √(16 × 3) = 4√3.</div>
+
+<h3>3ème — Calcul littéral avancé</h3>
+
+<div class="f">Identités remarquables :<br>
+(a + b)² = a² + 2ab + b²<br>
+(a − b)² = a² − 2ab + b²<br>
+(a + b)(a − b) = a² − b²</div>
+
+<div class="ex"><strong>Développer :</strong> (3x + 5)² = 9x² + 30x + 25. (x − 7)² = x² − 14x + 49. (2x + 1)(2x − 1) = 4x² − 1.<br>
+<strong>Factoriser :</strong> x² − 25 = (x − 5)(x + 5). 9x² + 6x + 1 = (3x + 1)².</div>
+
+<h3>3ème — Équations & Inéquations</h3>
+
+<div class="d"><strong>Équation-produit :</strong> A × B = 0 ⟺ A = 0 ou B = 0.<br>
+(2x − 6)(x + 4) = 0 → x = 3 ou x = −4.</div>
+
+<div class="d"><strong>Inéquations :</strong> Quand on multiplie ou divise par un nombre <strong>négatif</strong>, on <strong>inverse</strong> l'inégalité.<br>
+−3x ≥ 12 → x ≤ −4.</div>
+
+<h3>3ème — Fonctions (introduction)</h3>
+
+<div class="d"><strong>Fonction :</strong> Processus qui à un nombre x associe un unique nombre f(x). On lit sur un graphique : image = ordonnée, antécédent = abscisse.</div>
+
+<div class="d"><strong>Fonction linéaire :</strong> f(x) = ax. Courbe = droite passant par l'origine. a = coefficient directeur.</div>
+
+<div class="d"><strong>Fonction affine :</strong> f(x) = ax + b. Courbe = droite. a = pente, b = ordonnée à l'origine.</div>
+
+<div class="ex"><strong>Exemple :</strong> f(x) = 2x − 3. f(0) = −3 (ordonnée à l'origine). f(1) = −1. f(4) = 5. La droite passe par (0, −3) et (1, −1).</div>
+
+<h3>3ème — Géométrie : Théorème de Thalès</h3>
+
+<div class="d"><strong>Thalès :</strong> Si deux droites sont coupées par des parallèles, les rapports de longueurs sont proportionnels.<br>
+Si (MN) // (BC) dans un triangle ABC avec M ∈ [AB] et N ∈ [AC] :<br>
+<strong>AM/AB = AN/AC = MN/BC</strong></div>
+
+<div class="ex"><strong>Exemple :</strong> AM = 3, AB = 5, AN = 4. AC = ? AM/AB = AN/AC → 3/5 = 4/AC → AC = 20/3 ≈ 6,67.</div>
+
+<div class="d"><strong>Réciproque de Thalès :</strong> Si AM/AB = AN/AC et que les points sont dans le bon ordre, alors (MN) // (BC).</div>
+
+<h3>3ème — Géométrie : Trigonométrie</h3>
+
+<div class="f">Dans un triangle <strong>rectangle</strong> :<br>
+cos(α) = côté adjacent / hypoténuse<br>
+sin(α) = côté opposé / hypoténuse<br>
+tan(α) = côté opposé / côté adjacent = sin(α)/cos(α)</div>
+
+<div class="ex"><strong>Moyen mnémotechnique : SOH-CAH-TOA</strong><br>
+<strong>S</strong>in = <strong>O</strong>pposé / <strong>H</strong>ypoténuse. <strong>C</strong>os = <strong>A</strong>djacent / <strong>H</strong>ypoténuse. <strong>T</strong>an = <strong>O</strong>pposé / <strong>A</strong>djacent.</div>
+
+<div class="ex"><strong>Exemple :</strong> Triangle rectangle, hypoténuse = 10, angle = 30°. Côté opposé = 10 × sin 30° = 10 × 0,5 = 5. Côté adjacent = 10 × cos 30° = 10 × 0,866 = 8,66.</div>
+
+<h3>3ème — Probabilités</h3>
+
+<div class="d"><strong>Probabilité d'un événement :</strong> Nombre entre 0 et 1 (ou 0 % et 100 %). P(Ω) = 1. P(∅) = 0. P(Ā) = 1 − P(A).</div>
+
+<div class="d"><strong>Équiprobabilité :</strong> P(A) = nombre de cas favorables / nombre total de cas.</div>
+
+<h3>3ème — Statistiques avancées</h3>
+
+<div class="f">Médiane = valeur qui sépare la série en deux moitiés<br>
+Quartiles : Q₁ (25 %), Q₃ (75 %). Écart interquartile = Q₃ − Q₁.</div>
+
+<h3>3ème — Transformations du plan</h3>
+
+<div class="d"><strong>Homothétie :</strong> Transformation de centre O et de rapport k. L'image M' de M vérifie OM' = k × OM. Si k > 1 : agrandissement. Si 0 < k < 1 : réduction. Si k < 0 : inversion.</div>
+
+<div class="E">
+  <h4>✏️ Exercices 3ème</h4>
+  <p><strong>Ex 1 :</strong> Décomposer 180 en facteurs premiers.</p>
+  <div class="C"><strong>Rép :</strong> 180 = 2 × 90 = 2 × 2 × 45 = 4 × 45 = 2² × 9 × 5 = <strong>2² × 3² × 5</strong>.</div>
+  <p><strong>Ex 2 :</strong> Simplifier √200 et √108.</p>
+  <div class="C"><strong>Rép :</strong> √200 = √(100×2) = <strong>10√2</strong>. √108 = √(36×3) = <strong>6√3</strong>.</div>
+  <p><strong>Ex 3 :</strong> Factoriser 4x² − 49.</p>
+  <div class="C"><strong>Rép :</strong> (2x)² − 7² = <strong>(2x − 7)(2x + 7)</strong>.</div>
+  <p><strong>Ex 4 :</strong> Résoudre (3x − 6)(2x + 10) = 0.</p>
+  <div class="C"><strong>Rép :</strong> 3x − 6 = 0 → x = 2. 2x + 10 = 0 → x = −5. S = {<strong>2, −5</strong>}.</div>
+  <p><strong>Ex 5 ⭐ :</strong> Triangle ABC, angle droit en A. AB = 7, AC = 24. Calculer BC, sin B, cos B, tan B.</p>
+  <div class="C"><strong>Rép :</strong> BC = √(49 + 576) = √625 = <strong>25</strong>. sin B = AC/BC = 24/25 = <strong>0,96</strong>. cos B = AB/BC = 7/25 = <strong>0,28</strong>. tan B = AC/AB = 24/7 ≈ <strong>3,43</strong>.</div>
+  <p><strong>Ex 6 ⭐ :</strong> Thalès : (MN) // (BC), AM = 4, AB = 10, AC = 15. Calculer AN et MN si BC = 12.</p>
+  <div class="C"><strong>Rép :</strong> AM/AB = AN/AC → 4/10 = AN/15 → AN = 60/10 = <strong>6</strong>. MN/BC = AM/AB → MN/12 = 4/10 → MN = 48/10 = <strong>4,8</strong>.</div>
+  <p><strong>Ex 7 ⭐ :</strong> PGCD de 252 et 180. Simplifier 252/180.</p>
+  <div class="C"><strong>Rép :</strong> 252 = 2² × 3² × 7. 180 = 2² × 3² × 5. PGCD = 2² × 3² = <strong>36</strong>. 252/180 = <strong>7/5</strong>.</div>
+  <p><strong>Ex 8 ⭐⭐ :</strong> On lance un dé équilibré deux fois. Quelle est la probabilité d'obtenir une somme ≥ 10 ?</p>
+  <div class="C"><strong>Rép :</strong> 36 issues. Somme ≥ 10 : (4,6),(5,5),(5,6),(6,4),(6,5),(6,6) = 6 cas. P = 6/36 = <strong>1/6</strong>.</div>
+  <p><strong>Ex 9 ⭐⭐ :</strong> Triangle rectangle, angle α en B tel que tan α = 3/4. Si l'hypoténuse mesure 10, calculer les deux côtés.</p>
+  <div class="C"><strong>Rép :</strong> tan α = opposé/adjacent = 3/4. Le triangle 3-4-5 a cette propriété (hypoténuse = 5). Facteur d'échelle = 10/5 = 2. Côtés : <strong>6</strong> (opposé) et <strong>8</strong> (adjacent). Vérification : 6² + 8² = 100 = 10². ✓</div>
+  <p><strong>Ex 10 ⭐⭐ :</strong> Montrer que √3 est irrationnel (même méthode que √2).</p>
+  <div class="C"><strong>Rép :</strong> Par l'absurde : si √3 = p/q irréductible, alors 3q² = p², donc p² est divisible par 3, donc p est divisible par 3 (p = 3k). Alors 3q² = 9k², q² = 3k², q est divisible par 3. Contradiction avec pgcd(p,q) = 1. Donc <strong>√3 ∉ ℚ</strong>. ∎</div>
+</div>
+
+
+<div class="part">PARTIE 1 — NOMBRES & CALCULS</div>
+<!-- ═══════════════════════════════════════════════════════ -->
+
+<h2 id="c1">Chapitre 1 — Ensembles de nombres & Intervalles</h2>
+
+<h3>1.1 Les ensembles de nombres</h3>
+<div class="d"><strong>Ensembles :</strong><br>
+<strong>ℕ</strong> = {0, 1, 2, 3, …} (entiers naturels)<br>
+<strong>ℤ</strong> = {…, −2, −1, 0, 1, 2, …} (entiers relatifs)<br>
+<strong>𝔻</strong> = nombres décimaux (a/10<sup>n</sup>), ex : 3,14 = 314/100<br>
+<strong>ℚ</strong> = nombres rationnels (a/b avec b ≠ 0), ex : 1/3, −7/4<br>
+<strong>ℝ</strong> = tous les nombres réels (rationnels + irrationnels comme √2, π)
+</div>
+<div class="f">ℕ ⊂ ℤ ⊂ 𝔻 ⊂ ℚ ⊂ ℝ</div>
+
+<div class="dm"><strong>Démonstration que √2 est irrationnel :</strong><br>
+Par l'absurde : supposons √2 = p/q avec p/q irréductible (pgcd(p,q) = 1).<br>
+Alors 2 = p²/q², donc p² = 2q². Donc p² est pair, donc p est pair : p = 2k.<br>
+Alors (2k)² = 2q² → 4k² = 2q² → q² = 2k² → q² pair → q pair.<br>
+Contradiction : p et q sont tous deux pairs, donc p/q n'est pas irréductible. <strong>√2 ∉ ℚ</strong>. ∎</div>
+
+<h3>1.2 Intervalles</h3>
+<table>
+  <tr><th>Notation</th><th>Signification</th><th>Représentation</th></tr>
+  <tr><td>[a, b]</td><td>a ≤ x ≤ b</td><td>Fermé (bornes incluses)</td></tr>
+  <tr><td>]a, b[</td><td>a < x < b</td><td>Ouvert (bornes exclues)</td></tr>
+  <tr><td>[a, b[</td><td>a ≤ x < b</td><td>Semi-ouvert</td></tr>
+  <tr><td>]a, +∞[</td><td>x > a</td><td>Ouvert à droite, infini</td></tr>
+  <tr><td>]−∞, b]</td><td>x ≤ b</td><td>Infini à gauche</td></tr>
+</table>
+
+<h3>1.3 Valeur absolue</h3>
+<div class="d"><strong>Définition :</strong> |x| = x si x ≥ 0 et |x| = −x si x < 0. C'est la <strong>distance de x à 0</strong> sur la droite des réels.</div>
+<div class="f">|x − a| ≤ r &nbsp;⟺&nbsp; a − r ≤ x ≤ a + r &nbsp;⟺&nbsp; x ∈ [a−r, a+r]</div>
+
+<div class="dm"><strong>Démonstration de |x − a| ≤ r ⟺ x ∈ [a−r, a+r] :</strong><br>
+|x − a| ≤ r ⟺ −r ≤ x − a ≤ r (définition de la valeur absolue) ⟺ a − r ≤ x ≤ a + r. ∎</div>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 :</strong> À quel ensemble appartient chaque nombre : 7 ; −3 ; 2/5 ; √3 ; 3,14 ; π ?</p>
+  <div class="C"><strong>Correction :</strong> 7 ∈ ℕ. −3 ∈ ℤ. 2/5 ∈ ℚ (pas dans 𝔻 car 2/5 = 0,4 ∈ 𝔻 en fait). √3 ∈ ℝ\ℚ (irrationnel). 3,14 ∈ 𝔻. π ∈ ℝ\ℚ.</div>
+  <p><strong>Ex 2 ⭐ :</strong> Résoudre |2x − 3| ≤ 5.</p>
+  <div class="C"><strong>Correction :</strong> −5 ≤ 2x − 3 ≤ 5 → −2 ≤ 2x ≤ 8 → <strong>−1 ≤ x ≤ 4</strong>. S = [−1, 4].</div>
+  <p><strong>Ex 3 ⭐⭐ :</strong> Résoudre |x + 1| > |x − 3|. Interpréter géométriquement.</p>
+  <div class="C"><strong>Correction :</strong> |x+1| est la distance de x à −1, |x−3| est la distance de x à 3. On cherche les x plus proches de 3 que de −1, donc les x au-delà du milieu de −1 et 3, c'est-à-dire x > (−1+3)/2 = 1. S = <strong>]1, +∞[</strong>. Algébriquement : on élève au carré (les deux côtés sont positifs) : (x+1)² > (x−3)² → x²+2x+1 > x²−6x+9 → 8x > 8 → x > 1. ✓</div>
+  <p><strong>Ex 4 :</strong> Écrire sous forme d'intervalle : x > −2 et x ≤ 5. Puis : x < 1 ou x ≥ 4.</p>
+  <div class="C"><strong>Correction :</strong> ]−2, 5]. Et ]−∞, 1[ ∪ [4, +∞[.</div>
+  <p><strong>Ex 5 ⭐ :</strong> Montrer que 1/3 n'est pas un nombre décimal.</p>
+  <div class="C"><strong>Correction :</strong> Si 1/3 ∈ 𝔻, alors 1/3 = a/10<sup>n</sup> pour certains entiers a et n. Donc 10<sup>n</sup> = 3a, ce qui signifie que 3 divise 10<sup>n</sup>. Or 10<sup>n</sup> = 2<sup>n</sup>×5<sup>n</sup>, et 3 ne divise ni 2<sup>n</sup> ni 5<sup>n</sup>. Contradiction. Donc <strong>1/3 ∉ 𝔻</strong>.</div>
+  <p><strong>Ex 6 ⭐⭐ :</strong> Résoudre |3x − 6| = |x + 2|.</p>
+  <div class="C"><strong>Correction :</strong> |A| = |B| ⟺ A = B ou A = −B. Cas 1 : 3x−6 = x+2 → 2x = 8 → x = 4. Cas 2 : 3x−6 = −(x+2) → 3x−6 = −x−2 → 4x = 4 → x = 1. S = {<strong>1, 4</strong>}.</div>
+</div>
+
+<h2 id="c2">Chapitre 2 — Calcul littéral & Identités remarquables</h2>
+
+<h3>2.1 Développer</h3>
+<p>Développer = transformer un produit en somme, en utilisant la distributivité : a(b + c) = ab + ac et (a + b)(c + d) = ac + ad + bc + bd.</p>
+
+<h3>2.2 Les trois identités remarquables</h3>
+<div class="f">(a + b)² = a² + 2ab + b²<br>(a − b)² = a² − 2ab + b²<br>(a + b)(a − b) = a² − b²</div>
+
+<div class="dm"><strong>Démonstration de (a+b)² = a² + 2ab + b² :</strong><br>
+(a+b)² = (a+b)(a+b) = a·a + a·b + b·a + b·b = a² + ab + ab + b² = a² + 2ab + b². ∎</div>
+
+<div class="dm"><strong>Démonstration de (a+b)(a−b) = a² − b² :</strong><br>
+(a+b)(a−b) = a·a − a·b + b·a − b·b = a² − ab + ab − b² = a² − b². ∎</div>
+
+<h3>2.3 Factoriser</h3>
+<p>Factoriser = transformer une somme en produit. On cherche un <strong>facteur commun</strong> ou on reconnaît une identité remarquable.</p>
+
+<div class="ex"><strong>Exemples :</strong><br>
+3x² + 6x = 3x(x + 2) &nbsp;(facteur commun 3x)<br>
+x² − 9 = (x − 3)(x + 3) &nbsp;(différence de carrés)<br>
+4x² + 12x + 9 = (2x + 3)² &nbsp;(carré parfait)<br>
+x² − 10x + 25 = (x − 5)² &nbsp;(carré parfait)</div>
+
+<div class="w"><strong>Comment reconnaître un carré parfait :</strong> a² + 2ab + b² → vérifier que le terme du milieu = 2 × √(premier) × √(dernier). Ex : 4x² + 12x + 9 → 2 × 2x × 3 = 12x ✓.</div>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 :</strong> Développer et réduire (3x − 2)².</p>
+  <div class="C"><strong>Correction :</strong> (3x)² − 2·3x·2 + 2² = <strong>9x² − 12x + 4</strong>.</div>
+  <p><strong>Ex 2 :</strong> Factoriser x² − 16, puis 25x² − 30x + 9.</p>
+  <div class="C"><strong>Correction :</strong> x² − 16 = x² − 4² = <strong>(x−4)(x+4)</strong>. 25x² − 30x + 9 = (5x)² − 2·5x·3 + 3² = <strong>(5x − 3)²</strong>.</div>
+  <p><strong>Ex 3 ⭐ :</strong> Factoriser A = (2x+1)² − (x−3)².</p>
+  <div class="C"><strong>Correction :</strong> Différence de carrés : A = [(2x+1)−(x−3)][(2x+1)+(x−3)] = (x+4)(3x−2). <strong>A = (x+4)(3x−2)</strong>.</div>
+  <p><strong>Ex 4 ⭐⭐ :</strong> Montrer que pour tout entier n : n² + (n+1)² + (n+2)² − 2 est divisible par 3.</p>
+  <div class="C"><strong>Correction :</strong> S = n² + n² + 2n + 1 + n² + 4n + 4 − 2 = 3n² + 6n + 3 = 3(n² + 2n + 1) = <strong>3(n+1)²</strong>. C'est bien un multiple de 3. ∎</div>
+  <p><strong>Ex 5 :</strong> Développer (5x + 2)(3x − 7).</p>
+  <div class="C"><strong>Correction :</strong> 15x² − 35x + 6x − 14 = <strong>15x² − 29x − 14</strong>.</div>
+  <p><strong>Ex 6 ⭐ :</strong> Factoriser B = 4x² − 12x + 9 − (2x − 3)(x + 5).</p>
+  <div class="C"><strong>Correction :</strong> 4x²−12x+9 = (2x−3)². Donc B = (2x−3)² − (2x−3)(x+5) = (2x−3)[(2x−3)−(x+5)] = (2x−3)(x−8). <strong>B = (2x−3)(x−8)</strong>.</div>
+  <p><strong>Ex 7 ⭐ :</strong> Développer (2x + 3)³ en utilisant (a+b)³ = a³ + 3a²b + 3ab² + b³.</p>
+  <div class="C"><strong>Correction :</strong> (2x)³ + 3(2x)²(3) + 3(2x)(9) + 27 = <strong>8x³ + 36x² + 54x + 27</strong>.</div>
+  <p><strong>Ex 8 ⭐⭐ :</strong> Montrer que (n+1)² − n² = 2n + 1 et en déduire que la somme des n premiers nombres impairs vaut n².</p>
+  <div class="C"><strong>Correction :</strong> (n+1)² − n² = n²+2n+1−n² = 2n+1 ✓. Les nombres impairs sont 1, 3, 5, …, 2n−1. Or 2k−1 = k² − (k−1)² (identité ci-dessus). En sommant de k=1 à n : Σ(2k−1) = n² − 0² = <strong>n²</strong>. Ex : 1+3+5+7 = 4² = 16. ✓</div>
+</div>
+
+<h2 id="c3">Chapitre 3 — Équations & Inéquations</h2>
+
+<h3>3.1 Équations du premier degré</h3>
+<div class="f">ax + b = 0 &nbsp;⟺&nbsp; x = −b/a &nbsp;&nbsp;(si a ≠ 0)</div>
+
+<h3>3.2 Équations-produit</h3>
+<div class="d"><strong>Propriété :</strong> Un produit de facteurs est nul si et seulement si au moins un des facteurs est nul : A × B = 0 ⟺ A = 0 ou B = 0.</div>
+
+<div class="ex"><strong>Exemple :</strong> (2x − 6)(x + 4) = 0 ⟺ 2x − 6 = 0 ou x + 4 = 0 ⟺ x = 3 ou x = −4.</div>
+
+<h3>3.3 Inéquations du premier degré</h3>
+<div class="w"><strong>Règle cruciale :</strong> Quand on multiplie ou divise par un nombre <strong>négatif</strong>, on <strong>inverse</strong> le sens de l'inégalité. −2x > 6 ⟺ x < −3.</div>
+
+<h3>3.4 Tableau de signes</h3>
+<p>Pour étudier le signe d'un produit ou d'un quotient, on dresse un tableau de signes de chaque facteur, puis on utilise la règle des signes.</p>
+
+<div class="dm"><strong>Méthode du tableau de signes :</strong><br>
+Pour résoudre (2x−3)(4−x) ≥ 0 :<br>
+1. Racines : 2x−3 = 0 → x = 3/2 et 4−x = 0 → x = 4.<br>
+2. On place les racines sur une ligne, par ordre croissant : 3/2 et 4.<br>
+3. On étudie le signe de chaque facteur dans chaque intervalle.<br>
+4. On applique la règle des signes (+×+ = +, +×− = −, etc.). ∎</div>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 :</strong> Résoudre (2x−1)(x+3) = 0 et (x²−4)(3x+6) = 0.</p>
+  <div class="C"><strong>Correction :</strong> (2x−1)(x+3) = 0 → x = 1/2 ou x = −3. (x²−4)(3x+6) = 0 → (x−2)(x+2)·3(x+2) = 0 → x = 2 ou x = −2. S = {<strong>−2, 2</strong>}.</div>
+  <p><strong>Ex 2 ⭐ :</strong> Résoudre (3−x)(2x+1) > 0 par un tableau de signes.</p>
+  <div class="C"><strong>Correction :</strong> Racines : x = 3 et x = −1/2. 3−x > 0 si x < 3. 2x+1 > 0 si x > −1/2. Tableau : produit > 0 sur <strong>]−1/2, 3[</strong>.</div>
+  <p><strong>Ex 3 ⭐⭐ :</strong> Résoudre (x−1)/(x+2) ≤ 0 (attention aux valeurs interdites).</p>
+  <div class="C"><strong>Correction :</strong> x ≠ −2 (dénominateur non nul). Racines : x = 1 et x = −2. Tableau de signes : numérateur (x−1) négatif si x < 1, dénominateur (x+2) négatif si x < −2. Quotient ≤ 0 ⟺ <strong>x ∈ ]−2, 1]</strong> (on exclut −2, on inclut 1 car ≤).</div>
+  <p><strong>Ex 4 :</strong> Résoudre 5(2x − 3) = 3(x + 4) − 1.</p>
+  <div class="C"><strong>Correction :</strong> 10x − 15 = 3x + 12 − 1 → 7x = 26 → <strong>x = 26/7</strong>.</div>
+  <p><strong>Ex 5 ⭐ :</strong> Résoudre x² − 5x + 6 = 0 par factorisation (sans discriminant).</p>
+  <div class="C"><strong>Correction :</strong> On cherche deux nombres de somme 5 et produit 6 : 2 et 3. x² − 5x + 6 = (x−2)(x−3) = 0 → <strong>x = 2 ou x = 3</strong>.</div>
+  <p><strong>Ex 6 ⭐ :</strong> Résoudre (x²−1)(2x+6) ≥ 0 par tableau de signes.</p>
+  <div class="C"><strong>Correction :</strong> (x−1)(x+1)·2(x+3) ≥ 0. Racines : −3, −1, 1. Tableau :<br>
+  x < −3 : (−)(−)(−) = − ; −3 < x < −1 : (−)(−)(+) = + ; −1 < x < 1 : (−)(+)(+) = − ; x > 1 : (+)(+)(+) = +. S = <strong>{−3} ∪ [−1, −1] ∪ … </strong>→ S = [−3, −1] ∪ [1, +∞[.</div>
+  <p><strong>Ex 7 ⭐⭐ :</strong> Résoudre (2x+1)/(x−3) > 1.</p>
+  <div class="C"><strong>Correction :</strong> On ramène à 0 : (2x+1)/(x−3) − 1 > 0 → (2x+1−x+3)/(x−3) > 0 → (x+4)/(x−3) > 0. Racines : −4 et 3. Tableau : positif sur ]−∞, −4[ ∪ ]3, +∞[. Valeur interdite x = 3 exclue. <strong>S = ]−∞, −4[ ∪ ]3, +∞[</strong>.</div>
+</div>
+
+<h2 id="c4">Chapitre 4 — Proportions, pourcentages & Évolutions</h2>
+
+<h3>4.1 Proportions</h3>
+<div class="f">Proportion = effectif partiel / effectif total &nbsp;&nbsp;(toujours entre 0 et 1, ou 0 % et 100 %)</div>
+
+<h3>4.2 Évolution en pourcentage</h3>
+<div class="d"><strong>Taux d'évolution :</strong> t = (V<sub>f</sub> − V<sub>i</sub>) / V<sub>i</sub> &nbsp;&nbsp;(positif = hausse, négatif = baisse).</div>
+<div class="f">Coefficient multiplicateur : CM = 1 + t<br>V<sub>f</sub> = V<sub>i</sub> × CM</div>
+
+<div class="ex"><strong>Exemples :</strong> Hausse de 20 % → CM = 1,20. Baisse de 15 % → CM = 0,85. Hausse de 5 % puis baisse de 5 % → CM = 1,05 × 0,95 = 0,9975 ≠ 1 (on ne revient pas au prix initial !).</div>
+
+<h3>4.3 Évolutions successives</h3>
+<div class="f">CM<sub>global</sub> = CM₁ × CM₂ × … × CM<sub>n</sub></div>
+
+<h3>4.4 Évolution réciproque</h3>
+<div class="f">CM<sub>réciproque</sub> = 1 / CM<sub>direct</sub></div>
+
+<div class="dm"><strong>Démonstration :</strong> Si V<sub>f</sub> = V<sub>i</sub> × CM, alors V<sub>i</sub> = V<sub>f</sub> / CM = V<sub>f</sub> × (1/CM). ∎</div>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 :</strong> Un article coûte 80 €. Il augmente de 15 %. Nouveau prix ?</p>
+  <div class="C"><strong>Correction :</strong> CM = 1,15. 80 × 1,15 = <strong>92 €</strong>.</div>
+  <p><strong>Ex 2 ⭐ :</strong> Un prix passe de 120 € à 96 €. Quel est le taux d'évolution ?</p>
+  <div class="C"><strong>Correction :</strong> t = (96−120)/120 = −24/120 = <strong>−0,20 = −20 %</strong> (baisse de 20 %).</div>
+  <p><strong>Ex 3 ⭐⭐ :</strong> Après une hausse de 25 %, quelle baisse faut-il appliquer pour revenir au prix initial ?</p>
+  <div class="C"><strong>Correction :</strong> CM hausse = 1,25. CM réciproque = 1/1,25 = 0,80. Taux = 0,80 − 1 = −0,20 = <strong>−20 %</strong>. Il faut une baisse de 20 % (et non 25 % !).</div>
+  <p><strong>Ex 4 :</strong> Un article coûte 45 € après une réduction de 10 %. Quel était le prix initial ?</p>
+  <div class="C"><strong>Correction :</strong> CM = 0,90. Prix initial = 45 / 0,90 = <strong>50 €</strong>.</div>
+  <p><strong>Ex 5 ⭐ :</strong> Un placement rapporte 3 % par an. Quel capital obtient-on en plaçant 5 000 € pendant 8 ans ?</p>
+  <div class="C"><strong>Correction :</strong> CM annuel = 1,03. Capital = 5000 × 1,03⁸ = 5000 × 1,2668 ≈ <strong>6 333,85 €</strong>.</div>
+  <p><strong>Ex 6 ⭐⭐ :</strong> Un article augmente de 10 %, puis de 20 %, puis baisse de 25 %. Quel est le taux d'évolution global ?</p>
+  <div class="C"><strong>Correction :</strong> CM = 1,10 × 1,20 × 0,75 = 0,99. Taux global = 0,99 − 1 = <strong>−1 %</strong>. Une baisse globale de 1 %.</div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════ -->
+<div class="part">PARTIE 2 — FONCTIONS</div>
+<!-- ═══════════════════════════════════════════════════════ -->
+
+<h2 id="c5">Chapitre 5 — Notion de fonction</h2>
+
+<h3>5.1 Vocabulaire</h3>
+<div class="d"><strong>Fonction :</strong> Processus qui à chaque nombre x de son <strong>ensemble de définition</strong> D<sub>f</sub> associe un unique nombre f(x) (l'<strong>image</strong> de x). x est un <strong>antécédent</strong> de f(x).</div>
+
+<h3>5.2 Courbe représentative</h3>
+<p>La courbe de f est l'ensemble des points M(x, f(x)) pour x ∈ D<sub>f</sub>. Lire f(a) = b sur la courbe : on part de x = a sur l'axe horizontal, on monte jusqu'à la courbe, puis on lit b sur l'axe vertical.</p>
+
+<h3>5.3 Variations</h3>
+<div class="d"><strong>f croissante sur I :</strong> Pour tous a, b ∈ I, si a < b alors f(a) ≤ f(b). (Les images sont dans le même ordre que les antécédents.)<br>
+<strong>f décroissante sur I :</strong> Si a < b alors f(a) ≥ f(b). (L'ordre est inversé.)</div>
+
+<h3>5.4 Maximum et minimum</h3>
+<div class="d"><strong>Maximum :</strong> f admet un maximum M sur I si M = f(a) pour un a ∈ I, et f(x) ≤ M pour tout x ∈ I.<br>
+<strong>Minimum :</strong> f admet un minimum m si m = f(a) et f(x) ≥ m pour tout x ∈ I.</div>
+
+<h3>5.5 Parité</h3>
+<div class="f">f paire : f(−x) = f(x) (symétrie / axe Oy)<br>f impaire : f(−x) = −f(x) (symétrie / origine O)</div>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 :</strong> f(x) = x² − 4x + 3. Calculer f(0), f(1), f(2), f(5). Quels sont les antécédents de 0 ?</p>
+  <div class="C"><strong>Correction :</strong> f(0) = 3, f(1) = 0, f(2) = −1, f(5) = 8. Antécédents de 0 : f(x) = 0 → x² − 4x + 3 = 0 → (x−1)(x−3) = 0 → <strong>x = 1 ou x = 3</strong>.</div>
+  <p><strong>Ex 2 ⭐ :</strong> f(x) = x³. Montrer que f est impaire.</p>
+  <div class="C"><strong>Correction :</strong> f(−x) = (−x)³ = −x³ = −f(x). Donc f est <strong>impaire</strong>. ✓</div>
+  <p><strong>Ex 3 ⭐⭐ :</strong> f(x) = |x − 2| + |x + 1|. Montrer que le minimum de f est 3, atteint pour x ∈ [−1, 2].</p>
+  <div class="C"><strong>Correction :</strong> |x−2| est la distance de x à 2, |x+1| la distance à −1. Leur somme est la somme des distances aux points −1 et 2. Par l'inégalité triangulaire, cette somme est ≥ distance(−1, 2) = 3. Égalité quand x est entre −1 et 2. Donc min = <strong>3</strong> pour x ∈ [−1, 2].</div>
+  <p><strong>Ex 4 :</strong> f(x) = 3x² − 12x + 5. Déterminer f(0), f(2), f(−1). La fonction semble-t-elle avoir un minimum ?</p>
+  <div class="C"><strong>Correction :</strong> f(0) = 5. f(2) = 12−24+5 = −7. f(−1) = 3+12+5 = 20. f(2) est le plus petit → minimum probablement autour de x = 2.</div>
+  <p><strong>Ex 5 ⭐ :</strong> Montrer que f(x) = x² + 1 est paire et que g(x) = x³ − x est impaire.</p>
+  <div class="C"><strong>Correction :</strong> f(−x) = (−x)² + 1 = x² + 1 = f(x) → <strong>paire</strong>. g(−x) = (−x)³ − (−x) = −x³ + x = −(x³ − x) = −g(x) → <strong>impaire</strong>.</div>
+  <p><strong>Ex 6 ⭐⭐ :</strong> f(x) = 2x + 3. Résoudre f(x) = x (point fixe). Résoudre f(f(x)) = x.</p>
+  <div class="C"><strong>Correction :</strong> f(x) = x → 2x+3 = x → x = −3. f(f(x)) = f(2x+3) = 2(2x+3)+3 = 4x+9. 4x+9 = x → 3x = −9 → x = −3. Le seul point fixe de f∘f est le même que celui de f : <strong>x = −3</strong>.</div>
+</div>
+
+<h2 id="c6">Chapitre 6 — Fonctions de référence</h2>
+
+<h3>6.1 Fonction affine f(x) = ax + b</h3>
+<div class="d"><strong>Propriétés :</strong> Courbe = droite. a = coefficient directeur (pente). b = ordonnée à l'origine. Si a > 0 : croissante. Si a < 0 : décroissante. Si a = 0 : constante.</div>
+
+<div class="dm"><strong>Démonstration que f(x) = ax + b est croissante si a > 0 :</strong><br>
+Soient x₁ < x₂. f(x₂) − f(x₁) = a(x₂ − x₁). Comme a > 0 et x₂ − x₁ > 0, on a f(x₂) − f(x₁) > 0, soit f(x₁) < f(x₂). ∎</div>
+
+<h3>6.2 Fonction carrée f(x) = x²</h3>
+<div class="d"><strong>Propriétés :</strong> Courbe = parabole, sommet en O. f est <strong>décroissante sur ]−∞, 0]</strong> et <strong>croissante sur [0, +∞[</strong>. Minimum = 0 en x = 0. f est <strong>paire</strong> (f(−x) = f(x)).</div>
+
+<div class="dm"><strong>Démonstration de la croissance sur [0, +∞[ :</strong><br>
+Soient 0 ≤ x₁ < x₂. f(x₂) − f(x₁) = x₂² − x₁² = (x₂ − x₁)(x₂ + x₁).<br>
+Or x₂ − x₁ > 0 (car x₁ < x₂) et x₂ + x₁ > 0 (car x₁, x₂ ≥ 0). Donc f(x₂) − f(x₁) > 0. ∎</div>
+
+<h3>6.3 Fonction inverse f(x) = 1/x</h3>
+<div class="d"><strong>Propriétés :</strong> D<sub>f</sub> = ℝ\{0}. f est <strong>décroissante sur ]−∞, 0[</strong> et <strong>décroissante sur ]0, +∞[</strong>. f est <strong>impaire</strong>. Asymptotes : x = 0 (verticale) et y = 0 (horizontale).</div>
+
+<div class="dm"><strong>Démonstration de la décroissance sur ]0, +∞[ :</strong><br>
+Soient 0 < x₁ < x₂. f(x₂) − f(x₁) = 1/x₂ − 1/x₁ = (x₁ − x₂)/(x₁x₂).<br>
+Numérateur : x₁ − x₂ < 0. Dénominateur : x₁x₂ > 0. Quotient < 0. Donc f(x₂) < f(x₁) : f est décroissante. ∎</div>
+
+<h3>6.4 Fonction cube f(x) = x³</h3>
+<div class="d"><strong>Propriétés :</strong> f est <strong>croissante sur ℝ</strong>. f est <strong>impaire</strong>.</div>
+
+<h3>6.5 Fonction racine carrée f(x) = √x</h3>
+<div class="d"><strong>Propriétés :</strong> D<sub>f</sub> = [0, +∞[. f est <strong>croissante sur [0, +∞[</strong>. f(0) = 0, f(1) = 1, f(4) = 2.</div>
+
+<div class="dm"><strong>Démonstration de la croissance de √x :</strong><br>
+Soient 0 ≤ x₁ < x₂. √x₂ − √x₁ = (x₂ − x₁)/(√x₂ + √x₁).<br>
+Numérateur > 0, dénominateur > 0, donc √x₂ − √x₁ > 0 : √x₂ > √x₁. ∎</div>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 :</strong> Comparer sans calculatrice : √7 et √11, puis 1/3 et 1/5.</p>
+  <div class="C"><strong>Correction :</strong> √ est croissante et 7 < 11 → <strong>√7 < √11</strong>. 1/x est décroissante sur ]0,+∞[ et 3 < 5 → <strong>1/3 > 1/5</strong>.</div>
+  <p><strong>Ex 2 ⭐ :</strong> Résoudre x² ≤ 9 en utilisant les variations de x².</p>
+  <div class="C"><strong>Correction :</strong> x² ≤ 9 ⟺ x² − 9 ≤ 0 ⟺ (x−3)(x+3) ≤ 0. Par le tableau de signes : <strong>x ∈ [−3, 3]</strong>. Ou bien : |x| ≤ 3.</div>
+  <p><strong>Ex 3 ⭐⭐ :</strong> Résoudre √(2x−1) = x − 2 (attention aux conditions).</p>
+  <div class="C"><strong>Correction :</strong> Conditions : 2x−1 ≥ 0 → x ≥ 1/2. Et x − 2 ≥ 0 → x ≥ 2 (car √ ≥ 0). On élève au carré : 2x−1 = (x−2)² = x²−4x+4 → x²−6x+5 = 0 → (x−1)(x−5) = 0 → x = 1 ou x = 5. Vérification avec x ≥ 2 : x = 1 rejeté. x = 5 : √9 = 3 = 5−2 ✓. S = {<strong>5</strong>}.</div>
+  <p><strong>Ex 4 :</strong> Ranger dans l'ordre croissant : √50, 7, √48, 3√6.</p>
+  <div class="C"><strong>Correction :</strong> √48 ≈ 6,93. √50 ≈ 7,07. 3√6 ≈ 7,35. 7 = 7. Ordre : <strong>√48 < 7 < √50 < 3√6</strong>.</div>
+  <p><strong>Ex 5 ⭐ :</strong> Résoudre 1/x > 2 pour x > 0.</p>
+  <div class="C"><strong>Correction :</strong> 1/x > 2 ⟺ 1/x − 2 > 0 ⟺ (1−2x)/x > 0. Pour x > 0 : signe du quotient = signe de 1−2x. 1−2x > 0 ⟺ x < 1/2. Avec x > 0 : <strong>S = ]0, 1/2[</strong>.</div>
+  <p><strong>Ex 6 ⭐⭐ :</strong> Montrer que pour tous x₁, x₂ > 0 : √(x₁x₂) ≤ (x₁+x₂)/2 (inégalité arithmético-géométrique).</p>
+  <div class="C"><strong>Correction :</strong> On veut montrer (x₁+x₂)/2 − √(x₁x₂) ≥ 0. Posons a = √x₁, b = √x₂. (a²+b²)/2 − ab = (a² − 2ab + b²)/2 = (a−b)²/2 ≥ 0 car un carré est toujours ≥ 0. Égalité ⟺ a = b ⟺ x₁ = x₂. ∎</div>
+</div>
+
+<h2 id="c7">Chapitre 7 — Études de fonctions & Tableau de variations</h2>
+
+<h3>7.1 Tableau de variations</h3>
+<p>Le tableau de variations résume les intervalles de croissance et de décroissance d'une fonction, avec les extremums. On utilise des flèches montantes (↗) et descendantes (↘).</p>
+
+<h3>7.2 Fonctions associées</h3>
+<table>
+  <tr><th>Transformation</th><th>Effet sur la courbe</th></tr>
+  <tr><td>f(x) + k</td><td>Translation verticale de k</td></tr>
+  <tr><td>f(x + k)</td><td>Translation horizontale de −k</td></tr>
+  <tr><td>−f(x)</td><td>Symétrie / axe Ox</td></tr>
+  <tr><td>f(−x)</td><td>Symétrie / axe Oy</td></tr>
+  <tr><td>a·f(x)</td><td>Dilatation verticale de facteur |a|</td></tr>
+</table>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 ⭐ :</strong> f(x) = −(x−3)² + 4. Dresser le tableau de variations sans calcul de dérivée.</p>
+  <div class="C"><strong>Correction :</strong> f(x) = −u² + 4 avec u = x−3. La fonction u² est décroissante pour u < 0 (x < 3) et croissante pour u > 0 (x > 3). Le signe − inverse : f est <strong>croissante sur ]−∞, 3]</strong>, <strong>décroissante sur [3, +∞[</strong>. Maximum f(3) = <strong>4</strong>.</div>
+  <p><strong>Ex 2 ⭐⭐ :</strong> f(x) = 2/(x+1) − 3 pour x > −1. Variations, asymptotes.</p>
+  <div class="C"><strong>Correction :</strong> f(x) = 2 × g(x+1) − 3 avec g(x) = 1/x. g est décroissante sur ]0,+∞[, donc g(x+1) aussi (pour x > −1), donc 2g(x+1) aussi, donc f aussi. <strong>f décroissante sur ]−1, +∞[</strong>. Asymptote verticale x = −1, asymptote horizontale y = −3 (quand x → +∞, 2/(x+1) → 0).</div>
+  <p><strong>Ex 3 :</strong> f(x) = (x−1)² + 3. Sans calcul, donner le minimum et les variations.</p>
+  <div class="C"><strong>Correction :</strong> (x−1)² ≥ 0, donc f(x) ≥ 3. Minimum = <strong>3</strong> en x = 1. Décroissante sur ]−∞, 1], croissante sur [1, +∞[.</div>
+  <p><strong>Ex 4 ⭐ :</strong> Dresser le tableau de variations de f(x) = −2(x+3)² + 8.</p>
+  <div class="C"><strong>Correction :</strong> −2(x+3)² ≤ 0, donc f(x) ≤ 8. Maximum = <strong>8</strong> en x = −3. Croissante sur ]−∞, −3], décroissante sur [−3, +∞[.</div>
+</div>
+
+<h2 id="c8">Chapitre 8 — Résolution graphique</h2>
+
+<h3>8.1 Résoudre f(x) = k graphiquement</h3>
+<p>On trace la droite horizontale y = k et on lit les abscisses des points d'intersection avec la courbe de f.</p>
+
+<h3>8.2 Résoudre f(x) = g(x) graphiquement</h3>
+<p>On lit les abscisses des points d'intersection des deux courbes.</p>
+
+<h3>8.3 Résoudre f(x) ≥ g(x) graphiquement</h3>
+<p>On cherche les intervalles où la courbe de f est <strong>au-dessus</strong> de celle de g.</p>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 ⭐ :</strong> f(x) = x² et g(x) = 2x + 3. Résoudre f(x) = g(x) algébriquement et vérifier graphiquement.</p>
+  <div class="C"><strong>Correction :</strong> x² = 2x + 3 → x² − 2x − 3 = 0 → (x−3)(x+1) = 0 → <strong>x = 3 ou x = −1</strong>. Graphiquement : la parabole et la droite se coupent en x = −1 et x = 3. ✓</div>
+  <p><strong>Ex 2 ⭐⭐ :</strong> f(x) = x² − 4x + 3 ≤ 0. Résoudre graphiquement et algébriquement.</p>
+  <div class="C"><strong>Correction :</strong> Algébriquement : x²−4x+3 = (x−1)(x−3). Tableau de signes : négatif entre 1 et 3. <strong>S = [1, 3]</strong>. Graphiquement : la parabole est sous l'axe Ox entre ses racines 1 et 3.</div>
+  <p><strong>Ex 3 ⭐ :</strong> f(x) = x² et g(x) = x + 2. Résoudre f(x) > g(x).</p>
+  <div class="C"><strong>Correction :</strong> x² > x+2 → x²−x−2 > 0 → (x−2)(x+1) > 0. Positif à l'extérieur des racines : <strong>S = ]−∞, −1[ ∪ ]2, +∞[</strong>.</div>
+  <p><strong>Ex 4 ⭐⭐ :</strong> Combien de solutions a l'équation x³ = 2x + 1 ? Donner un encadrement de la plus grande.</p>
+  <div class="C"><strong>Correction :</strong> On pose f(x) = x³ et g(x) = 2x+1. f(0) = 0, g(0) = 1, f < g. f(2) = 8, g(2) = 5, f > g. f(−1) = −1, g(−1) = −1, intersection ! Donc x = −1 est solution. f(x)−g(x) = x³−2x−1 = (x+1)(x²−x−1). x²−x−1 = 0 → x = (1±√5)/2. Les 3 solutions sont <strong>−1, (1−√5)/2 ≈ −0,62, (1+√5)/2 ≈ 1,62</strong>.</div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════ -->
+<div class="part">PARTIE 3 — GÉOMÉTRIE</div>
+<!-- ═══════════════════════════════════════════════════════ -->
+
+<h2 id="c9">Chapitre 9 — Vecteurs du plan</h2>
+
+<h3>9.1 Définition</h3>
+<div class="d"><strong>Vecteur :</strong> Objet défini par une <strong>direction</strong>, un <strong>sens</strong> et une <strong>norme</strong> (longueur). On note AB⃗ le vecteur du point A vers le point B.</div>
+
+<h3>9.2 Égalité de vecteurs</h3>
+<div class="f">AB⃗ = CD⃗ ⟺ ABDC est un parallélogramme</div>
+
+<h3>9.3 Opérations</h3>
+<div class="f">AB⃗ + BC⃗ = AC⃗ &nbsp;(relation de Chasles)<br>k · AB⃗ = vecteur même direction, norme multipliée par |k|, sens inversé si k < 0</div>
+
+<h3>9.4 Colinéarité</h3>
+<div class="d"><strong>Deux vecteurs u⃗ et v⃗ sont colinéaires</strong> si l'un est un multiple de l'autre : u⃗ = k · v⃗ pour un réel k. Cela signifie qu'ils ont la <strong>même direction</strong>.</div>
+<div class="f">u⃗(x,y) et v⃗(x',y') colinéaires ⟺ xy' − x'y = 0 &nbsp;&nbsp;(déterminant nul)</div>
+
+<div class="dm"><strong>Démonstration du critère de colinéarité :</strong><br>
+u⃗ = k·v⃗ ⟹ (x,y) = (kx', ky') ⟹ x = kx' et y = ky'.<br>
+Donc xy' = kx'y' et x'y = x'ky' = kx'y'. Donc xy' − x'y = 0.<br>
+Réciproquement, si xy' − x'y = 0 et v⃗ ≠ 0⃗ (disons x' ≠ 0), alors y/y' = x/x' = k → u⃗ = kv⃗. ∎</div>
+
+<h3>9.5 Applications</h3>
+<p>Trois points A, B, C sont <strong>alignés</strong> ⟺ AB⃗ et AC⃗ sont colinéaires. ABCD est un <strong>parallélogramme</strong> ⟺ AB⃗ = DC⃗.</p>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 :</strong> A(1,3), B(4,7), C(7,11). Les points sont-ils alignés ?</p>
+  <div class="C"><strong>Correction :</strong> AB⃗ = (3,4), AC⃗ = (6,8). Déterminant : 3×8 − 4×6 = 24 − 24 = 0. <strong>Oui, alignés</strong>.</div>
+  <p><strong>Ex 2 ⭐ :</strong> A(2,1), B(5,3), C(3,5). Trouver D pour que ABCD soit un parallélogramme.</p>
+  <div class="C"><strong>Correction :</strong> AB⃗ = DC⃗. AB⃗ = (3,2). D = C − AB⃗ = (3−3, 5−2) = <strong>(0, 3)</strong>. Vérification : DC⃗ = (3,2) = AB⃗. ✓</div>
+  <p><strong>Ex 3 ⭐⭐ :</strong> Montrer que les milieux des diagonales d'un parallélogramme coïncident.</p>
+  <div class="C"><strong>Correction :</strong> Soit ABCD un parallélogramme : AB⃗ = DC⃗. Milieu de AC : M₁ = (A+C)/2. Milieu de BD : M₂ = (B+D)/2. On veut montrer M₁ = M₂, soit A+C = B+D. Or AB⃗ = DC⃗ ⟹ B−A = C−D ⟹ B+D = A+C. ✓ Les milieux des diagonales sont confondus. ∎</div>
+  <p><strong>Ex 4 :</strong> Simplifier AB⃗ + BC⃗ + CD⃗ en utilisant la relation de Chasles.</p>
+  <div class="C"><strong>Correction :</strong> AB⃗ + BC⃗ = AC⃗ (Chasles). AC⃗ + CD⃗ = <strong>AD⃗</strong>.</div>
+  <p><strong>Ex 5 ⭐ :</strong> G est le centre de gravité de ABC : OG⃗ = (OA⃗+OB⃗+OC⃗)/3. Si A(1,4), B(5,2), C(3,6), calculer G.</p>
+  <div class="C"><strong>Correction :</strong> G = ((1+5+3)/3, (4+2+6)/3) = <strong>(3, 4)</strong>.</div>
+  <p><strong>Ex 6 ⭐⭐ :</strong> Montrer que si AB⃗ et AC⃗ ne sont pas colinéaires, et si M est tel que AM⃗ = ½AB⃗ + ½AC⃗, alors M est le milieu de [BC].</p>
+  <div class="C"><strong>Correction :</strong> AM⃗ = ½AB⃗ + ½AC⃗ = ½(AB⃗+AC⃗). Or le milieu I de [BC] vérifie AI⃗ = ½(AB⃗+AC⃗) (car AI⃗ = AB⃗ + BI⃗ = AB⃗ + ½BC⃗ = AB⃗ + ½(AC⃗−AB⃗) = ½AB⃗ + ½AC⃗). Donc AM⃗ = AI⃗, soit <strong>M = I</strong> = milieu de [BC]. ∎</div>
+</div>
+
+<h2 id="c10">Chapitre 10 — Repérage & Coordonnées</h2>
+
+<h3>10.1 Coordonnées d'un vecteur</h3>
+<div class="f">AB⃗ = (x<sub>B</sub> − x<sub>A</sub>, y<sub>B</sub> − y<sub>A</sub>)</div>
+
+<h3>10.2 Milieu d'un segment</h3>
+<div class="f">I = ((x<sub>A</sub>+x<sub>B</sub>)/2, (y<sub>A</sub>+y<sub>B</sub>)/2)</div>
+
+<h3>10.3 Distance entre deux points</h3>
+<div class="f">AB = √((x<sub>B</sub>−x<sub>A</sub>)² + (y<sub>B</sub>−y<sub>A</sub>)²)</div>
+
+<div class="dm"><strong>Démonstration (Pythagore) :</strong> On forme le triangle rectangle ABH avec H(x<sub>B</sub>, y<sub>A</sub>). AH = |x<sub>B</sub>−x<sub>A</sub>|, BH = |y<sub>B</sub>−y<sub>A</sub>|. Par Pythagore : AB² = AH² + BH² = (x<sub>B</sub>−x<sub>A</sub>)² + (y<sub>B</sub>−y<sub>A</sub>)². ∎</div>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 :</strong> A(1,−2), B(4,2). Calculer AB, le milieu I, et les coordonnées de AB⃗.</p>
+  <div class="C"><strong>Correction :</strong> AB⃗ = (3,4). AB = √(9+16) = <strong>5</strong>. I = (5/2, 0) = <strong>(2,5 ; 0)</strong>.</div>
+  <p><strong>Ex 2 ⭐⭐ :</strong> A(−1,3), B(3,1), C(5,5). Montrer que ABC est isocèle rectangle.</p>
+  <div class="C"><strong>Correction :</strong> AB = √(16+4) = √20. AC = √(36+4) = √40. BC = √(4+16) = √20. AB = BC = √20 → <strong>isocèle en B</strong>. AB² + BC² = 20 + 20 = 40 = AC² → rectangle en B (Pythagore). <strong>Isocèle rectangle en B</strong>. ✓</div>
+  <p><strong>Ex 3 :</strong> A(2,−1), B(8,7). Calculer AB et le milieu I de [AB].</p>
+  <div class="C"><strong>Correction :</strong> AB = √(36+64) = √100 = <strong>10</strong>. I = (5, 3).</div>
+  <p><strong>Ex 4 ⭐ :</strong> A(0,0), B(6,0), C(6,8). Nature du triangle ? Calculer son aire.</p>
+  <div class="C"><strong>Correction :</strong> AB = 6, BC = 8, AC = √(36+64) = 10. AB² + BC² = 36+64 = 100 = AC² → <strong>rectangle en B</strong>. Aire = ½ × 6 × 8 = <strong>24</strong>.</div>
+  <p><strong>Ex 5 ⭐⭐ :</strong> Trouver le point C sur l'axe des abscisses tel que le triangle ABC soit isocèle en C, avec A(1,4) et B(5,2).</p>
+  <div class="C"><strong>Correction :</strong> C(x,0). CA = CB ⟹ CA² = CB². (x−1)²+16 = (x−5)²+4. x²−2x+1+16 = x²−10x+25+4. 8x = 12. x = 3/2. <strong>C(3/2, 0)</strong>.</div>
+</div>
+
+<h2 id="c11">Chapitre 11 — Équations de droites & Systèmes</h2>
+
+<h3>11.1 Équation réduite</h3>
+<div class="f">y = mx + p &nbsp;&nbsp;(m = pente, p = ordonnée à l'origine)</div>
+<div class="f">m = (y<sub>B</sub> − y<sub>A</sub>) / (x<sub>B</sub> − x<sub>A</sub>) &nbsp;&nbsp;(coefficient directeur)</div>
+
+<h3>11.2 Équation cartésienne</h3>
+<div class="f">ax + by + c = 0</div>
+
+<h3>11.3 Positions relatives de deux droites</h3>
+<div class="d"><strong>Deux droites y = m₁x + p₁ et y = m₂x + p₂ :</strong><br>
+— <strong>Parallèles</strong> ⟺ m₁ = m₂ (et p₁ ≠ p₂ si distinctes).<br>
+— <strong>Sécantes</strong> ⟺ m₁ ≠ m₂. Point d'intersection : résoudre le système.</div>
+
+<h3>11.4 Systèmes de 2 équations à 2 inconnues</h3>
+<p>Méthodes : <strong>substitution</strong> (exprimer une variable en fonction de l'autre) ou <strong>combinaison</strong> (additionner des multiples des équations pour éliminer une variable).</p>
+
+<div class="dm"><strong>Méthode de substitution illustrée :</strong><br>
+Système : {2x + y = 7 ; x − y = 2}.<br>
+De la 2ᵉ équation : x = y + 2. On substitue dans la 1ʳᵉ : 2(y+2) + y = 7 → 3y + 4 = 7 → y = 1. Puis x = 1 + 2 = 3. Solution : (3, 1). ∎</div>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 :</strong> Déterminer l'équation de la droite passant par A(2,5) et B(6,−3).</p>
+  <div class="C"><strong>Correction :</strong> m = (−3−5)/(6−2) = −8/4 = −2. y = −2x + p. Avec A : 5 = −4 + p → p = 9. <strong>y = −2x + 9</strong>.</div>
+  <p><strong>Ex 2 ⭐ :</strong> Résoudre {3x − 2y = 1 ; x + 4y = 9} par combinaison.</p>
+  <div class="C"><strong>Correction :</strong> On multiplie la 2ᵉ par 3 : 3x + 12y = 27. On soustrait la 1ʳᵉ : (3x+12y)−(3x−2y) = 27−1 → 14y = 26 → y = 13/7. x = 9 − 4(13/7) = (63−52)/7 = 11/7. Solution : <strong>(11/7, 13/7)</strong>.</div>
+  <p><strong>Ex 3 ⭐⭐ :</strong> Montrer que les droites D₁ : 2x − 3y + 1 = 0, D₂ : 4x − 6y + 5 = 0 et D₃ : x + y − 2 = 0 forment un triangle (aucune parallèle commune aux trois).</p>
+  <div class="C"><strong>Correction :</strong> D₁ et D₂ : vecteurs directeurs (3,2) et (6,4) = 2×(3,2) → <strong>parallèles</strong> (et distinctes car 1 ≠ 5/2). D₁ et D₃ : (3,2) et (−1,1), déterminant = 3+2 = 5 ≠ 0 → sécantes. D₂ et D₃ : pareil, sécantes. Comme D₁ ∥ D₂ et les deux coupent D₃, on n'a <strong>pas de triangle</strong> mais deux parallèles coupées par une sécante (un « rail »). Correction de l'exercice : il faut trois droites deux à deux sécantes pour former un triangle.</div>
+  <p><strong>Ex 4 :</strong> Déterminer l'équation de la droite passant par A(0,3) et parallèle à y = 2x − 1.</p>
+  <div class="C"><strong>Correction :</strong> Même pente m = 2. y = 2x + p avec A : 3 = 0 + p → <strong>y = 2x + 3</strong>.</div>
+  <p><strong>Ex 5 ⭐ :</strong> Résoudre {x + y = 10 ; x − y = 4}.</p>
+  <div class="C"><strong>Correction :</strong> Addition : 2x = 14 → x = 7. Soustraction : 2y = 6 → y = 3. Solution : <strong>(7, 3)</strong>.</div>
+  <p><strong>Ex 6 ⭐⭐ :</strong> Trois amis achètent : 2 cafés + 1 jus = 7 € et 1 café + 3 jus = 11 €. Prix d'un café et d'un jus ?</p>
+  <div class="C"><strong>Correction :</strong> {2c + j = 7 ; c + 3j = 11}. De la 1ʳᵉ : j = 7−2c. Dans la 2ᵉ : c + 3(7−2c) = 11 → c + 21 − 6c = 11 → −5c = −10 → c = 2. j = 7−4 = 3. Café = <strong>2 €</strong>, jus = <strong>3 €</strong>.</div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════ -->
+<div class="part">PARTIE 4 — STATISTIQUES & PROBABILITÉS</div>
+<!-- ═══════════════════════════════════════════════════════ -->
+
+<h2 id="c12">Chapitre 12 — Statistiques descriptives</h2>
+
+<h3>12.1 Indicateurs de position</h3>
+<div class="d"><strong>Moyenne :</strong> x̄ = (Σ n<sub>i</sub>x<sub>i</sub>) / N &nbsp;&nbsp;(somme pondérée des valeurs / effectif total).<br>
+<strong>Médiane :</strong> Valeur qui partage la série ordonnée en deux moitiés égales.</div>
+
+<h3>12.2 Indicateurs de dispersion</h3>
+<div class="d"><strong>Étendue :</strong> max − min.<br>
+<strong>Quartiles :</strong> Q₁ (25 % des valeurs en dessous), Q₃ (75 % en dessous). Écart interquartile = Q₃ − Q₁.<br>
+<strong>Variance :</strong> V = (Σ n<sub>i</sub>(x<sub>i</sub> − x̄)²) / N = (Σ n<sub>i</sub>x<sub>i</sub>²)/N − x̄²<br>
+<strong>Écart-type :</strong> σ = √V</div>
+
+<div class="dm"><strong>Démonstration de V = E(X²) − [E(X)]² :</strong><br>
+V = (1/N)Σ n<sub>i</sub>(x<sub>i</sub>−x̄)² = (1/N)Σ n<sub>i</sub>(x<sub>i</sub>²−2x<sub>i</sub>x̄+x̄²)<br>
+= (1/N)Σ n<sub>i</sub>x<sub>i</sub>² − 2x̄·(1/N)Σ n<sub>i</sub>x<sub>i</sub> + x̄²·(1/N)Σ n<sub>i</sub><br>
+= (Σ n<sub>i</sub>x<sub>i</sub>²/N) − 2x̄² + x̄² = <strong>(Σ n<sub>i</sub>x<sub>i</sub>²/N) − x̄²</strong>. ∎</div>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 :</strong> Notes : 8, 12, 14, 14, 15, 17, 18. Calculer la moyenne, la médiane, Q₁, Q₃.</p>
+  <div class="C"><strong>Correction :</strong> x̄ = (8+12+14+14+15+17+18)/7 = 98/7 = <strong>14</strong>. Médiane (4ᵉ valeur sur 7) = <strong>14</strong>. Q₁ = 2ᵉ valeur = <strong>12</strong>. Q₃ = 6ᵉ valeur = <strong>17</strong>. Écart interquartile = 17−12 = 5.</div>
+  <p><strong>Ex 2 ⭐⭐ :</strong> Série : valeur 10 (effectif 3), 12 (eff. 5), 15 (eff. 4), 20 (eff. 2). Calculer la moyenne et l'écart-type.</p>
+  <div class="C"><strong>Correction :</strong> N = 14. Σnx = 30+60+60+40 = 190. x̄ = 190/14 ≈ <strong>13,57</strong>. Σnx² = 300+720+900+800 = 2720. V = 2720/14 − 13,57² = 194,29 − 184,14 = 10,15. σ = √10,15 ≈ <strong>3,19</strong>.</div>
+  <p><strong>Ex 3 :</strong> Notes ordonnées : 5, 7, 8, 9, 10, 11, 13, 14, 16. Médiane ? Q₁ ? Q₃ ?</p>
+  <div class="C"><strong>Correction :</strong> 9 valeurs → médiane = 5ᵉ valeur = <strong>10</strong>. Q₁ = médiane de la moitié inférieure (5,7,8,9) → (7+8)/2 = <strong>7,5</strong>. Q₃ = médiane de la moitié supérieure (11,13,14,16) → (13+14)/2 = <strong>13,5</strong>.</div>
+  <p><strong>Ex 4 ⭐ :</strong> Deux classes : A (moyenne 12, écart-type 2) et B (moyenne 12, écart-type 5). Laquelle est la plus homogène ?</p>
+  <div class="C"><strong>Correction :</strong> Même moyenne, mais σ<sub>A</sub> = 2 < σ<sub>B</sub> = 5. La classe <strong>A est plus homogène</strong> (notes plus resserrées autour de la moyenne).</div>
+</div>
+
+<h2 id="c13">Chapitre 13 — Probabilités</h2>
+
+<h3>13.1 Vocabulaire</h3>
+<div class="d"><strong>Expérience aléatoire :</strong> Issue imprévisible.<br>
+<strong>Univers Ω :</strong> Ensemble de toutes les issues possibles.<br>
+<strong>Événement :</strong> Sous-ensemble de Ω.<br>
+<strong>Événement élémentaire :</strong> Issue unique.<br>
+<strong>Événement contraire :</strong> Ā = « A ne se réalise pas ».</div>
+
+<h3>13.2 Axiomes</h3>
+<div class="f">0 ≤ P(A) ≤ 1 &nbsp;|&nbsp; P(Ω) = 1 &nbsp;|&nbsp; P(Ā) = 1 − P(A)</div>
+<div class="f">P(A ∪ B) = P(A) + P(B) − P(A ∩ B)</div>
+<p>Si A et B sont <strong>incompatibles</strong> (A ∩ B = ∅) : P(A ∪ B) = P(A) + P(B).</p>
+
+<h3>13.3 Équiprobabilité</h3>
+<div class="f">Si toutes les issues sont équiprobables : P(A) = nombre de cas favorables / nombre de cas possibles</div>
+
+<div class="dm"><strong>Démonstration de P(Ā) = 1 − P(A) :</strong><br>
+A ∪ Ā = Ω et A ∩ Ā = ∅. Donc P(A ∪ Ā) = P(A) + P(Ā) = P(Ω) = 1. D'où P(Ā) = 1 − P(A). ∎</div>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 :</strong> On lance deux dés. Quelle est la probabilité que la somme soit 7 ?</p>
+  <div class="C"><strong>Correction :</strong> 36 issues équiprobables. Somme = 7 : (1,6),(2,5),(3,4),(4,3),(5,2),(6,1) = 6 cas. P = 6/36 = <strong>1/6</strong>.</div>
+  <p><strong>Ex 2 ⭐ :</strong> On tire une carte d'un jeu de 52. A = « cœur », B = « roi ». Calculer P(A), P(B), P(A∩B), P(A∪B).</p>
+  <div class="C"><strong>Correction :</strong> P(A) = 13/52 = 1/4. P(B) = 4/52 = 1/13. P(A∩B) = P(roi de cœur) = 1/52. P(A∪B) = 1/4 + 1/13 − 1/52 = 13/52 + 4/52 − 1/52 = <strong>16/52 = 4/13</strong>.</div>
+  <p><strong>Ex 3 ⭐⭐ :</strong> On lance 3 pièces. Quelle est la probabilité d'obtenir au moins un pile ?</p>
+  <div class="C"><strong>Correction :</strong> Méthode du complémentaire. P(aucun pile) = P(3 faces) = (1/2)³ = 1/8. P(au moins 1 pile) = 1 − 1/8 = <strong>7/8</strong>.</div>
+  <p><strong>Ex 4 :</strong> On tire une boule dans un sac contenant 5 rouges, 3 bleues, 2 vertes. P(rouge) ? P(pas verte) ?</p>
+  <div class="C"><strong>Correction :</strong> P(R) = 5/10 = <strong>1/2</strong>. P(pas verte) = 1 − P(V) = 1 − 2/10 = <strong>4/5</strong>.</div>
+  <p><strong>Ex 5 ⭐ :</strong> On lance 2 dés. A = « somme paire », B = « au moins un 6 ». Calculer P(A), P(B), P(A∩B).</p>
+  <div class="C"><strong>Correction :</strong> P(A) = 18/36 = <strong>1/2</strong> (somme paire : pair+pair ou impair+impair). P(B) = 1−P(aucun 6) = 1−(5/6)² = 1−25/36 = <strong>11/36</strong>. A∩B = « somme paire et au moins un 6 » : (6,2),(2,6),(6,4),(4,6),(6,6) = 5 cas. P(A∩B) = <strong>5/36</strong>.</div>
+  <p><strong>Ex 6 ⭐⭐ :</strong> Un code PIN est composé de 4 chiffres (0−9). Combien de codes possibles ? Probabilité de le deviner au hasard ? Si on sait que tous les chiffres sont distincts ?</p>
+  <div class="C"><strong>Correction :</strong> Codes possibles : 10⁴ = <strong>10 000</strong>. P(deviner) = <strong>1/10 000 = 0,01 %</strong>. Avec chiffres distincts : 10×9×8×7 = 5 040 codes. P = <strong>1/5 040 ≈ 0,02 %</strong>.</div>
+</div>
+
+<h2 id="c14">Chapitre 14 — Échantillonnage</h2>
+
+<h3>14.1 Fluctuation d'échantillonnage</h3>
+<div class="d"><strong>Idée :</strong> Quand on répète n fois une expérience de probabilité p, la fréquence observée f fluctue autour de p. Plus n est grand, plus f se rapproche de p.</div>
+
+<h3>14.2 Intervalle de fluctuation (niveau seconde)</h3>
+<div class="f">Pour n ≥ 25 et 0,2 ≤ p ≤ 0,8 : I = [p − 1/√n &nbsp;;&nbsp; p + 1/√n]</div>
+<p>Si la fréquence observée est dans I, on ne rejette pas l'hypothèse p. Si elle est hors de I, on peut douter de la valeur p.</p>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 :</strong> Un dé est-il truqué ? On le lance 100 fois et on obtient 22 fois le 6 (p théorique = 1/6 ≈ 0,167). Intervalle de fluctuation ?</p>
+  <div class="C"><strong>Correction :</strong> I = [0,167 − 1/10 ; 0,167 + 1/10] = [0,067 ; 0,267]. Fréquence observée = 22/100 = 0,22 ∈ I → <strong>on ne peut pas conclure</strong> que le dé est truqué.</div>
+  <p><strong>Ex 2 ⭐ :</strong> Sur 400 naissances dans un hôpital, on observe 220 filles (p théorique = 0,5). Est-ce significatif ?</p>
+  <div class="C"><strong>Correction :</strong> I = [0,5 − 1/20 ; 0,5 + 1/20] = [0,45 ; 0,55]. f = 220/400 = 0,55. La fréquence est à la <strong>frontière</strong> de l'intervalle. C'est limite, mais pas clairement significatif au niveau de ce test simplifié.</div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════ -->
+<div class="part">PARTIE 5 — ALGORITHMIQUE & PYTHON</div>
+<!-- ═══════════════════════════════════════════════════════ -->
+
+<h2 id="c15">Chapitre 15 — Algorithmique & Python</h2>
+
+<h3>15.1 Variables et affectation</h3>
+<pre style="background:var(--g50);padding:16px;border-radius:8px;font-family:monospace;margin:12px 0;">
+x = 5          # affectation
+y = x + 3      # y vaut 8
+x = x + 1      # x vaut maintenant 6
+</pre>
+
+<h3>15.2 Structures conditionnelles</h3>
+<pre style="background:var(--g50);padding:16px;border-radius:8px;font-family:monospace;margin:12px 0;">
+if x > 0:
+    print("positif")
+elif x == 0:
+    print("nul")
+else:
+    print("négatif")
+</pre>
+
+<h3>15.3 Boucles</h3>
+<pre style="background:var(--g50);padding:16px;border-radius:8px;font-family:monospace;margin:12px 0;">
+# Boucle for (nombre d'itérations connu)
+S = 0
+for i in range(1, 101):    # i de 1 à 100
+    S = S + i
+print(S)                    # affiche 5050
+
+# Boucle while (condition d'arrêt)
+n = 1
+while 2**n < 1000:
+    n = n + 1
+print(n)                    # plus petit n tel que 2^n >= 1000
+</pre>
+
+<h3>15.4 Fonctions</h3>
+<pre style="background:var(--g50);padding:16px;border-radius:8px;font-family:monospace;margin:12px 0;">
+def f(x):
+    return x**2 - 3*x + 2
+
+print(f(5))    # affiche 12
+</pre>
+
+<h3>15.5 Algorithmes classiques de seconde</h3>
+
+<div class="d"><strong>Recherche de seuil :</strong> « À partir de quel rang u<sub>n</sub> > 1000 ? »</div>
+<pre style="background:var(--g50);padding:16px;border-radius:8px;font-family:monospace;margin:12px 0;">
+u = 1       # u_0
+n = 0
+while u <= 1000:
+    u = u * 1.05    # suite géométrique q = 1.05
+    n = n + 1
+print(n)            # premier rang où u > 1000
+</pre>
+
+<div class="d"><strong>Calcul de moyenne :</strong></div>
+<pre style="background:var(--g50);padding:16px;border-radius:8px;font-family:monospace;margin:12px 0;">
+notes = [12, 15, 8, 14, 17, 11]
+moyenne = sum(notes) / len(notes)
+print(moyenne)
+</pre>
+
+<div class="d"><strong>Simulation : lancer de dé</strong></div>
+<pre style="background:var(--g50);padding:16px;border-radius:8px;font-family:monospace;margin:12px 0;">
+from random import randint
+
+nb_six = 0
+N = 10000
+for i in range(N):
+    if randint(1, 6) == 6:
+        nb_six += 1
+print(nb_six / N)    # fréquence ≈ 1/6 ≈ 0.167
+</pre>
+
+<div class="E">
+  <h4>✏️ Exercices</h4>
+  <p><strong>Ex 1 :</strong> Écrire un programme qui affiche la table de multiplication de 7.</p>
+  <div class="C"><strong>Correction :</strong><pre style="background:var(--rl);padding:12px;border-radius:8px;font-family:monospace;">for i in range(1, 11):
+    print(f"7 x {i} = {7*i}")</pre></div>
+  <p><strong>Ex 2 ⭐ :</strong> Écrire une fonction qui dit si un nombre est premier.</p>
+  <div class="C"><strong>Correction :</strong><pre style="background:var(--rl);padding:12px;border-radius:8px;font-family:monospace;">def est_premier(n):
+    if n < 2:
+        return False
+    for i in range(2, int(n**0.5) + 1):
+        if n % i == 0:
+            return False
+    return True</pre></div>
+  <p><strong>Ex 3 ⭐⭐ :</strong> Écrire un programme qui calcule la somme 1 + 1/2 + 1/3 + … + 1/n et trouve le plus petit n tel que cette somme dépasse 10.</p>
+  <div class="C"><strong>Correction :</strong><pre style="background:var(--rl);padding:12px;border-radius:8px;font-family:monospace;">S = 0
+n = 0
+while S <= 10:
+    n += 1
+    S += 1/n
+print(n, S)    # n = 12367, S ≈ 10.0002</pre></div>
+  <p><strong>Ex 4 :</strong> Écrire une fonction Python qui renvoie le maximum d'une liste.</p>
+  <div class="C"><strong>Correction :</strong><pre style="background:var(--rl);padding:12px;border-radius:8px;font-family:monospace;">def maximum(L):
+    m = L[0]
+    for x in L:
+        if x > m:
+            m = x
+    return m</pre></div>
+  <p><strong>Ex 5 ⭐ :</strong> Écrire un programme qui affiche tous les diviseurs d'un entier n.</p>
+  <div class="C"><strong>Correction :</strong><pre style="background:var(--rl);padding:12px;border-radius:8px;font-family:monospace;">n = int(input("n = "))
+for i in range(1, n+1):
+    if n % i == 0:
+        print(i)</pre></div>
+  <p><strong>Ex 6 ⭐⭐ :</strong> Écrire un programme qui simule 10 000 lancers de 2 dés et affiche la fréquence de chaque somme (2 à 12).</p>
+  <div class="C"><strong>Correction :</strong><pre style="background:var(--rl);padding:12px;border-radius:8px;font-family:monospace;">from random import randint
+freq = [0]*13
+N = 10000
+for _ in range(N):
+    s = randint(1,6) + randint(1,6)
+    freq[s] += 1
+for s in range(2, 13):
+    print(f"Somme {s}: {freq[s]/N:.3f}")</pre></div>
+</div>
+
+<!-- ═══════════════ FICHE MÉMO ═══════════════ -->
+<div class="part">FICHE MÉMO — Les 20 formules de seconde</div>
+
+<table>
+  <tr><th>#</th><th>Formule</th><th>Domaine</th></tr>
+  <tr><td>1</td><td>(a+b)² = a² + 2ab + b²</td><td>Identité remarquable</td></tr>
+  <tr><td>2</td><td>(a−b)² = a² − 2ab + b²</td><td>Identité remarquable</td></tr>
+  <tr><td>3</td><td>(a+b)(a−b) = a² − b²</td><td>Identité remarquable</td></tr>
+  <tr><td>4</td><td>CM = 1 + t</td><td>Coefficient multiplicateur</td></tr>
+  <tr><td>5</td><td>m = (y<sub>B</sub>−y<sub>A</sub>)/(x<sub>B</sub>−x<sub>A</sub>)</td><td>Pente d'une droite</td></tr>
+  <tr><td>6</td><td>y = mx + p</td><td>Équation réduite</td></tr>
+  <tr><td>7</td><td>AB = √((Δx)²+(Δy)²)</td><td>Distance</td></tr>
+  <tr><td>8</td><td>I = ((x<sub>A</sub>+x<sub>B</sub>)/2, …)</td><td>Milieu</td></tr>
+  <tr><td>9</td><td>xy'−x'y = 0</td><td>Colinéarité</td></tr>
+  <tr><td>10</td><td>AB⃗ + BC⃗ = AC⃗</td><td>Relation de Chasles</td></tr>
+  <tr><td>11</td><td>x̄ = Σn<sub>i</sub>x<sub>i</sub>/N</td><td>Moyenne</td></tr>
+  <tr><td>12</td><td>V = Σn<sub>i</sub>x<sub>i</sub>²/N − x̄²</td><td>Variance</td></tr>
+  <tr><td>13</td><td>σ = √V</td><td>Écart-type</td></tr>
+  <tr><td>14</td><td>P(Ā) = 1 − P(A)</td><td>Événement contraire</td></tr>
+  <tr><td>15</td><td>P(A∪B) = P(A)+P(B)−P(A∩B)</td><td>Réunion</td></tr>
+  <tr><td>16</td><td>|x−a| ≤ r ⟺ x ∈ [a−r,a+r]</td><td>Valeur absolue</td></tr>
+  <tr><td>17</td><td>f affine croissante ⟺ a > 0</td><td>Fonction affine</td></tr>
+  <tr><td>18</td><td>x² croissante sur [0,+∞[</td><td>Fonction carrée</td></tr>
+  <tr><td>19</td><td>1/x décroissante sur ]0,+∞[</td><td>Fonction inverse</td></tr>
+  <tr><td>20</td><td>I = [p−1/√n ; p+1/√n]</td><td>Intervalle fluctuation</td></tr>
+</table>
+
+<p style="text-align:center;margin-top:40px;color:var(--g600);font-style:italic;">Bon courage ! 💪</p>
+
+</body>
+</html>
